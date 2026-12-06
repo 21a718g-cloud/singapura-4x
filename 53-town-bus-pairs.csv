@@ -1,0 +1,2806 @@
+month,day_type,days,origin_code,origin,destination_code,destination,monthly_bus_legs,mean_per_day
+2026-10,weekday,22,AM,Ang Mo Kio,AM,Ang Mo Kio,2106364,95743.8182
+2026-10,weekday,22,AM,Ang Mo Kio,BD,Bedok,30764,1398.3636
+2026-10,weekday,22,AM,Ang Mo Kio,BK,Bukit Batok,1326,60.2727
+2026-10,weekday,22,AM,Ang Mo Kio,BM,Bukit Merah,4842,220.0909
+2026-10,weekday,22,AM,Ang Mo Kio,BS,Bishan,325629,14801.3182
+2026-10,weekday,22,AM,Ang Mo Kio,BT,Bukit Timah,12461,566.4091
+2026-10,weekday,22,AM,Ang Mo Kio,CC,Central Water Catchment,10914,496.0909
+2026-10,weekday,22,AM,Ang Mo Kio,CH,Changi,1825,82.9545
+2026-10,weekday,22,AM,Ang Mo Kio,CL,Clementi,2269,103.1364
+2026-10,weekday,22,AM,Ang Mo Kio,DT,Downtown Core,14485,658.4091
+2026-10,weekday,22,AM,Ang Mo Kio,GL,Geylang,27063,1230.1364
+2026-10,weekday,22,AM,Ang Mo Kio,HG,Hougang,264080,12003.6364
+2026-10,weekday,22,AM,Ang Mo Kio,KL,Kallang,27204,1236.5455
+2026-10,weekday,22,AM,Ang Mo Kio,MD,Mandai,5122,232.8182
+2026-10,weekday,22,AM,Ang Mo Kio,MP,Marine Parade,912,41.4545
+2026-10,weekday,22,AM,Ang Mo Kio,MU,Museum,4710,214.0909
+2026-10,weekday,22,AM,Ang Mo Kio,NT,Newton,136,6.1818
+2026-10,weekday,22,AM,Ang Mo Kio,NV,Novena,14636,665.2727
+2026-10,weekday,22,AM,Ang Mo Kio,OR,Orchard,1361,61.8636
+2026-10,weekday,22,AM,Ang Mo Kio,OT,Outram,2509,114.0455
+2026-10,weekday,22,AM,Ang Mo Kio,PG,Punggol,12546,570.2727
+2026-10,weekday,22,AM,Ang Mo Kio,PL,Paya Lebar,2979,135.4091
+2026-10,weekday,22,AM,Ang Mo Kio,PR,Pasir Ris,8272,376.0000
+2026-10,weekday,22,AM,Ang Mo Kio,QT,Queenstown,3641,165.5000
+2026-10,weekday,22,AM,Ang Mo Kio,RC,Rochor,18071,821.4091
+2026-10,weekday,22,AM,Ang Mo Kio,RV,River Valley,239,10.8636
+2026-10,weekday,22,AM,Ang Mo Kio,SB,Sembawang,6156,279.8182
+2026-10,weekday,22,AM,Ang Mo Kio,SE,Sengkang,155924,7087.4545
+2026-10,weekday,22,AM,Ang Mo Kio,SG,Serangoon,376443,17111.0455
+2026-10,weekday,22,AM,Ang Mo Kio,SL,Seletar,6462,293.7273
+2026-10,weekday,22,AM,Ang Mo Kio,SR,Singapore River,784,35.6364
+2026-10,weekday,22,AM,Ang Mo Kio,TM,Tampines,7926,360.2727
+2026-10,weekday,22,AM,Ang Mo Kio,TN,Tanglin,2072,94.1818
+2026-10,weekday,22,AM,Ang Mo Kio,TP,Toa Payoh,53731,2442.3182
+2026-10,weekday,22,AM,Ang Mo Kio,WD,Woodlands,1783,81.0455
+2026-10,weekday,22,AM,Ang Mo Kio,YS,Yishun,129052,5866.0000
+2026-10,weekday,22,BD,Bedok,AM,Ang Mo Kio,14718,669.0000
+2026-10,weekday,22,BD,Bedok,BD,Bedok,3449684,156803.8182
+2026-10,weekday,22,BD,Bedok,BK,Bukit Batok,281,12.7727
+2026-10,weekday,22,BD,Bedok,BL,Boon Lay,30,1.3636
+2026-10,weekday,22,BD,Bedok,BM,Bukit Merah,14943,679.2273
+2026-10,weekday,22,BD,Bedok,BP,Bukit Panjang,62,2.8182
+2026-10,weekday,22,BD,Bedok,BS,Bishan,2757,125.3182
+2026-10,weekday,22,BD,Bedok,BT,Bukit Timah,1101,50.0455
+2026-10,weekday,22,BD,Bedok,CB,Changi Bay,3,0.1364
+2026-10,weekday,22,BD,Bedok,CH,Changi,100729,4578.5909
+2026-10,weekday,22,BD,Bedok,CK,Choa Chu Kang,464,21.0909
+2026-10,weekday,22,BD,Bedok,CL,Clementi,2132,96.9091
+2026-10,weekday,22,BD,Bedok,DT,Downtown Core,39014,1773.3636
+2026-10,weekday,22,BD,Bedok,GL,Geylang,422484,19203.8182
+2026-10,weekday,22,BD,Bedok,HG,Hougang,67435,3065.2273
+2026-10,weekday,22,BD,Bedok,JE,Jurong East,687,31.2273
+2026-10,weekday,22,BD,Bedok,JW,Jurong West,939,42.6818
+2026-10,weekday,22,BD,Bedok,KL,Kallang,48761,2216.4091
+2026-10,weekday,22,BD,Bedok,MP,Marine Parade,227775,10353.4091
+2026-10,weekday,22,BD,Bedok,MU,Museum,5282,240.0909
+2026-10,weekday,22,BD,Bedok,NT,Newton,4004,182.0000
+2026-10,weekday,22,BD,Bedok,NV,Novena,27721,1260.0455
+2026-10,weekday,22,BD,Bedok,OR,Orchard,12677,576.2273
+2026-10,weekday,22,BD,Bedok,OT,Outram,6636,301.6364
+2026-10,weekday,22,BD,Bedok,PG,Punggol,141,6.4091
+2026-10,weekday,22,BD,Bedok,PL,Paya Lebar,37932,1724.1818
+2026-10,weekday,22,BD,Bedok,PR,Pasir Ris,64571,2935.0455
+2026-10,weekday,22,BD,Bedok,QT,Queenstown,6800,309.0909
+2026-10,weekday,22,BD,Bedok,RC,Rochor,18268,830.3636
+2026-10,weekday,22,BD,Bedok,RV,River Valley,3054,138.8182
+2026-10,weekday,22,BD,Bedok,SE,Sengkang,16910,768.6364
+2026-10,weekday,22,BD,Bedok,SG,Serangoon,25420,1155.4545
+2026-10,weekday,22,BD,Bedok,SL,Seletar,2406,109.3636
+2026-10,weekday,22,BD,Bedok,SR,Singapore River,4129,187.6818
+2026-10,weekday,22,BD,Bedok,TM,Tampines,594051,27002.3182
+2026-10,weekday,22,BD,Bedok,TN,Tanglin,1833,83.3182
+2026-10,weekday,22,BD,Bedok,TP,Toa Payoh,42438,1929.0000
+2026-10,weekday,22,BD,Bedok,WD,Woodlands,9170,416.8182
+2026-10,weekday,22,BD,Bedok,YS,Yishun,3697,168.0455
+2026-10,weekday,22,BK,Bukit Batok,AM,Ang Mo Kio,1654,75.1818
+2026-10,weekday,22,BK,Bukit Batok,BD,Bedok,38,1.7273
+2026-10,weekday,22,BK,Bukit Batok,BK,Bukit Batok,1772976,80589.8182
+2026-10,weekday,22,BK,Bukit Batok,BL,Boon Lay,1982,90.0909
+2026-10,weekday,22,BK,Bukit Batok,BM,Bukit Merah,20624,937.4545
+2026-10,weekday,22,BK,Bukit Batok,BP,Bukit Panjang,100378,4562.6364
+2026-10,weekday,22,BK,Bukit Batok,BS,Bishan,2552,116.0000
+2026-10,weekday,22,BK,Bukit Batok,BT,Bukit Timah,176029,8001.3182
+2026-10,weekday,22,BK,Bukit Batok,CC,Central Water Catchment,1545,70.2273
+2026-10,weekday,22,BK,Bukit Batok,CK,Choa Chu Kang,141242,6420.0909
+2026-10,weekday,22,BK,Bukit Batok,CL,Clementi,117654,5347.9091
+2026-10,weekday,22,BK,Bukit Batok,DT,Downtown Core,13568,616.7273
+2026-10,weekday,22,BK,Bukit Batok,GL,Geylang,101,4.5909
+2026-10,weekday,22,BK,Bukit Batok,JE,Jurong East,277695,12622.5000
+2026-10,weekday,22,BK,Bukit Batok,JW,Jurong West,109258,4966.2727
+2026-10,weekday,22,BK,Bukit Batok,KL,Kallang,12282,558.2727
+2026-10,weekday,22,BK,Bukit Batok,LK,Lim Chu Kang,10,0.4545
+2026-10,weekday,22,BK,Bukit Batok,MU,Museum,3225,146.5909
+2026-10,weekday,22,BK,Bukit Batok,NV,Novena,2805,127.5000
+2026-10,weekday,22,BK,Bukit Batok,OR,Orchard,9402,427.3636
+2026-10,weekday,22,BK,Bukit Batok,OT,Outram,1226,55.7273
+2026-10,weekday,22,BK,Bukit Batok,PN,Pioneer,193,8.7727
+2026-10,weekday,22,BK,Bukit Batok,QT,Queenstown,40951,1861.4091
+2026-10,weekday,22,BK,Bukit Batok,RC,Rochor,43,1.9545
+2026-10,weekday,22,BK,Bukit Batok,SG,Serangoon,2420,110.0000
+2026-10,weekday,22,BK,Bukit Batok,SK,Sungei Kadut,28178,1280.8182
+2026-10,weekday,22,BK,Bukit Batok,SR,Singapore River,478,21.7273
+2026-10,weekday,22,BK,Bukit Batok,TH,Tengah,157197,7145.3182
+2026-10,weekday,22,BK,Bukit Batok,TN,Tanglin,5152,234.1818
+2026-10,weekday,22,BK,Bukit Batok,TP,Toa Payoh,37985,1726.5909
+2026-10,weekday,22,BK,Bukit Batok,WC,Western Water Catchment,953,43.3182
+2026-10,weekday,22,BK,Bukit Batok,WD,Woodlands,31030,1410.4545
+2026-10,weekday,22,BK,Bukit Batok,YS,Yishun,604,27.4545
+2026-10,weekday,22,BL,Boon Lay,BL,Boon Lay,6870,312.2727
+2026-10,weekday,22,BL,Boon Lay,JE,Jurong East,1340,60.9091
+2026-10,weekday,22,BL,Boon Lay,JW,Jurong West,137234,6237.9091
+2026-10,weekday,22,BL,Boon Lay,PN,Pioneer,3774,171.5455
+2026-10,weekday,22,BL,Boon Lay,TS,Tuas,15,0.6818
+2026-10,weekday,22,BM,Bukit Merah,AM,Ang Mo Kio,5255,238.8636
+2026-10,weekday,22,BM,Bukit Merah,BD,Bedok,13534,615.1818
+2026-10,weekday,22,BM,Bukit Merah,BK,Bukit Batok,18490,840.4545
+2026-10,weekday,22,BM,Bukit Merah,BL,Boon Lay,253,11.5000
+2026-10,weekday,22,BM,Bukit Merah,BM,Bukit Merah,2277681,103530.9545
+2026-10,weekday,22,BM,Bukit Merah,BP,Bukit Panjang,5953,270.5909
+2026-10,weekday,22,BM,Bukit Merah,BS,Bishan,5173,235.1364
+2026-10,weekday,22,BM,Bukit Merah,BT,Bukit Timah,33763,1534.6818
+2026-10,weekday,22,BM,Bukit Merah,CC,Central Water Catchment,2073,94.2273
+2026-10,weekday,22,BM,Bukit Merah,CH,Changi,146,6.6364
+2026-10,weekday,22,BM,Bukit Merah,CK,Choa Chu Kang,4977,226.2273
+2026-10,weekday,22,BM,Bukit Merah,CL,Clementi,67205,3054.7727
+2026-10,weekday,22,BM,Bukit Merah,DT,Downtown Core,99618,4528.0909
+2026-10,weekday,22,BM,Bukit Merah,GL,Geylang,30089,1367.6818
+2026-10,weekday,22,BM,Bukit Merah,HG,Hougang,3085,140.2273
+2026-10,weekday,22,BM,Bukit Merah,JE,Jurong East,28562,1298.2727
+2026-10,weekday,22,BM,Bukit Merah,JW,Jurong West,8341,379.1364
+2026-10,weekday,22,BM,Bukit Merah,KL,Kallang,36974,1680.6364
+2026-10,weekday,22,BM,Bukit Merah,MD,Mandai,71,3.2273
+2026-10,weekday,22,BM,Bukit Merah,MP,Marine Parade,4666,212.0909
+2026-10,weekday,22,BM,Bukit Merah,MU,Museum,47602,2163.7273
+2026-10,weekday,22,BM,Bukit Merah,NT,Newton,6269,284.9545
+2026-10,weekday,22,BM,Bukit Merah,NV,Novena,19549,888.5909
+2026-10,weekday,22,BM,Bukit Merah,OR,Orchard,65275,2967.0455
+2026-10,weekday,22,BM,Bukit Merah,OT,Outram,215445,9792.9545
+2026-10,weekday,22,BM,Bukit Merah,PR,Pasir Ris,766,34.8182
+2026-10,weekday,22,BM,Bukit Merah,QT,Queenstown,441801,20081.8636
+2026-10,weekday,22,BM,Bukit Merah,RC,Rochor,50534,2297.0000
+2026-10,weekday,22,BM,Bukit Merah,RV,River Valley,31795,1445.2273
+2026-10,weekday,22,BM,Bukit Merah,SB,Sembawang,106,4.8182
+2026-10,weekday,22,BM,Bukit Merah,SE,Sengkang,228,10.3636
+2026-10,weekday,22,BM,Bukit Merah,SG,Serangoon,2569,116.7727
+2026-10,weekday,22,BM,Bukit Merah,SI,Southern Islands,18143,824.6818
+2026-10,weekday,22,BM,Bukit Merah,SK,Sungei Kadut,866,39.3636
+2026-10,weekday,22,BM,Bukit Merah,SR,Singapore River,58885,2676.5909
+2026-10,weekday,22,BM,Bukit Merah,TH,Tengah,3187,144.8636
+2026-10,weekday,22,BM,Bukit Merah,TM,Tampines,1981,90.0455
+2026-10,weekday,22,BM,Bukit Merah,TN,Tanglin,49215,2237.0455
+2026-10,weekday,22,BM,Bukit Merah,TP,Toa Payoh,12212,555.0909
+2026-10,weekday,22,BM,Bukit Merah,WD,Woodlands,2545,115.6818
+2026-10,weekday,22,BM,Bukit Merah,YS,Yishun,7457,338.9545
+2026-10,weekday,22,BP,Bukit Panjang,AM,Ang Mo Kio,288,13.0909
+2026-10,weekday,22,BP,Bukit Panjang,BD,Bedok,9240,420.0000
+2026-10,weekday,22,BP,Bukit Panjang,BK,Bukit Batok,160875,7312.5000
+2026-10,weekday,22,BP,Bukit Panjang,BL,Boon Lay,579,26.3182
+2026-10,weekday,22,BP,Bukit Panjang,BM,Bukit Merah,14511,659.5909
+2026-10,weekday,22,BP,Bukit Panjang,BP,Bukit Panjang,978746,44488.4545
+2026-10,weekday,22,BP,Bukit Panjang,BS,Bishan,171,7.7727
+2026-10,weekday,22,BP,Bukit Panjang,BT,Bukit Timah,101789,4626.7727
+2026-10,weekday,22,BP,Bukit Panjang,CC,Central Water Catchment,205,9.3182
+2026-10,weekday,22,BP,Bukit Panjang,CK,Choa Chu Kang,265620,12073.6364
+2026-10,weekday,22,BP,Bukit Panjang,CL,Clementi,31982,1453.7273
+2026-10,weekday,22,BP,Bukit Panjang,DT,Downtown Core,14566,662.0909
+2026-10,weekday,22,BP,Bukit Panjang,GL,Geylang,7015,318.8636
+2026-10,weekday,22,BP,Bukit Panjang,JE,Jurong East,29348,1334.0000
+2026-10,weekday,22,BP,Bukit Panjang,JW,Jurong West,32985,1499.3182
+2026-10,weekday,22,BP,Bukit Panjang,KL,Kallang,3489,158.5909
+2026-10,weekday,22,BP,Bukit Panjang,LK,Lim Chu Kang,474,21.5455
+2026-10,weekday,22,BP,Bukit Panjang,MD,Mandai,10846,493.0000
+2026-10,weekday,22,BP,Bukit Panjang,MP,Marine Parade,1801,81.8636
+2026-10,weekday,22,BP,Bukit Panjang,MU,Museum,30850,1402.2727
+2026-10,weekday,22,BP,Bukit Panjang,NT,Newton,5726,260.2727
+2026-10,weekday,22,BP,Bukit Panjang,NV,Novena,52742,2397.3636
+2026-10,weekday,22,BP,Bukit Panjang,OR,Orchard,61146,2779.3636
+2026-10,weekday,22,BP,Bukit Panjang,OT,Outram,4618,209.9091
+2026-10,weekday,22,BP,Bukit Panjang,PN,Pioneer,937,42.5909
+2026-10,weekday,22,BP,Bukit Panjang,QT,Queenstown,8451,384.1364
+2026-10,weekday,22,BP,Bukit Panjang,RC,Rochor,10618,482.6364
+2026-10,weekday,22,BP,Bukit Panjang,RV,River Valley,431,19.5909
+2026-10,weekday,22,BP,Bukit Panjang,SK,Sungei Kadut,9996,454.3636
+2026-10,weekday,22,BP,Bukit Panjang,SR,Singapore River,2241,101.8636
+2026-10,weekday,22,BP,Bukit Panjang,TH,Tengah,182,8.2727
+2026-10,weekday,22,BP,Bukit Panjang,TM,Tampines,121,5.5000
+2026-10,weekday,22,BP,Bukit Panjang,TN,Tanglin,36028,1637.6364
+2026-10,weekday,22,BP,Bukit Panjang,TP,Toa Payoh,18095,822.5000
+2026-10,weekday,22,BP,Bukit Panjang,WC,Western Water Catchment,15488,704.0000
+2026-10,weekday,22,BP,Bukit Panjang,WD,Woodlands,83066,3775.7273
+2026-10,weekday,22,BP,Bukit Panjang,YS,Yishun,19690,895.0000
+2026-10,weekday,22,BS,Bishan,AM,Ang Mo Kio,257845,11720.2273
+2026-10,weekday,22,BS,Bishan,BD,Bedok,6482,294.6364
+2026-10,weekday,22,BS,Bishan,BK,Bukit Batok,770,35.0000
+2026-10,weekday,22,BS,Bishan,BM,Bukit Merah,4730,215.0000
+2026-10,weekday,22,BS,Bishan,BS,Bishan,974322,44287.3636
+2026-10,weekday,22,BS,Bishan,BT,Bukit Timah,17786,808.4545
+2026-10,weekday,22,BS,Bishan,CC,Central Water Catchment,4650,211.3636
+2026-10,weekday,22,BS,Bishan,CH,Changi,874,39.7273
+2026-10,weekday,22,BS,Bishan,CL,Clementi,6522,296.4545
+2026-10,weekday,22,BS,Bishan,DT,Downtown Core,4710,214.0909
+2026-10,weekday,22,BS,Bishan,GL,Geylang,8264,375.6364
+2026-10,weekday,22,BS,Bishan,HG,Hougang,29982,1362.8182
+2026-10,weekday,22,BS,Bishan,JE,Jurong East,1991,90.5000
+2026-10,weekday,22,BS,Bishan,KL,Kallang,17150,779.5455
+2026-10,weekday,22,BS,Bishan,MD,Mandai,2979,135.4091
+2026-10,weekday,22,BS,Bishan,MP,Marine Parade,88,4.0000
+2026-10,weekday,22,BS,Bishan,MU,Museum,1454,66.0909
+2026-10,weekday,22,BS,Bishan,NT,Newton,662,30.0909
+2026-10,weekday,22,BS,Bishan,NV,Novena,33314,1514.2727
+2026-10,weekday,22,BS,Bishan,OR,Orchard,2872,130.5455
+2026-10,weekday,22,BS,Bishan,OT,Outram,2141,97.3182
+2026-10,weekday,22,BS,Bishan,PG,Punggol,1038,47.1818
+2026-10,weekday,22,BS,Bishan,PL,Paya Lebar,395,17.9545
+2026-10,weekday,22,BS,Bishan,PR,Pasir Ris,3583,162.8636
+2026-10,weekday,22,BS,Bishan,QT,Queenstown,3497,158.9545
+2026-10,weekday,22,BS,Bishan,RC,Rochor,12205,554.7727
+2026-10,weekday,22,BS,Bishan,RV,River Valley,1401,63.6818
+2026-10,weekday,22,BS,Bishan,SB,Sembawang,3743,170.1364
+2026-10,weekday,22,BS,Bishan,SE,Sengkang,20555,934.3182
+2026-10,weekday,22,BS,Bishan,SG,Serangoon,55234,2510.6364
+2026-10,weekday,22,BS,Bishan,SR,Singapore River,842,38.2727
+2026-10,weekday,22,BS,Bishan,TM,Tampines,9593,436.0455
+2026-10,weekday,22,BS,Bishan,TN,Tanglin,2619,119.0455
+2026-10,weekday,22,BS,Bishan,TP,Toa Payoh,125815,5718.8636
+2026-10,weekday,22,BS,Bishan,WD,Woodlands,32,1.4545
+2026-10,weekday,22,BS,Bishan,YS,Yishun,15075,685.2273
+2026-10,weekday,22,BT,Bukit Timah,AM,Ang Mo Kio,16652,756.9091
+2026-10,weekday,22,BT,Bukit Timah,BD,Bedok,1887,85.7727
+2026-10,weekday,22,BT,Bukit Timah,BK,Bukit Batok,252320,11469.0909
+2026-10,weekday,22,BT,Bukit Timah,BL,Boon Lay,1115,50.6818
+2026-10,weekday,22,BT,Bukit Timah,BM,Bukit Merah,16559,752.6818
+2026-10,weekday,22,BT,Bukit Timah,BP,Bukit Panjang,40426,1837.5455
+2026-10,weekday,22,BT,Bukit Timah,BS,Bishan,32151,1461.4091
+2026-10,weekday,22,BT,Bukit Timah,BT,Bukit Timah,780348,35470.3636
+2026-10,weekday,22,BT,Bukit Timah,CC,Central Water Catchment,12414,564.2727
+2026-10,weekday,22,BT,Bukit Timah,CK,Choa Chu Kang,21712,986.9091
+2026-10,weekday,22,BT,Bukit Timah,CL,Clementi,177892,8086.0000
+2026-10,weekday,22,BT,Bukit Timah,DT,Downtown Core,3009,136.7727
+2026-10,weekday,22,BT,Bukit Timah,GL,Geylang,12827,583.0455
+2026-10,weekday,22,BT,Bukit Timah,HG,Hougang,10601,481.8636
+2026-10,weekday,22,BT,Bukit Timah,JE,Jurong East,25798,1172.6364
+2026-10,weekday,22,BT,Bukit Timah,JW,Jurong West,26598,1209.0000
+2026-10,weekday,22,BT,Bukit Timah,KL,Kallang,11719,532.6818
+2026-10,weekday,22,BT,Bukit Timah,MP,Marine Parade,451,20.5000
+2026-10,weekday,22,BT,Bukit Timah,MU,Museum,11259,511.7727
+2026-10,weekday,22,BT,Bukit Timah,NT,Newton,5,0.2273
+2026-10,weekday,22,BT,Bukit Timah,NV,Novena,48315,2196.1364
+2026-10,weekday,22,BT,Bukit Timah,OR,Orchard,31834,1447.0000
+2026-10,weekday,22,BT,Bukit Timah,OT,Outram,2474,112.4545
+2026-10,weekday,22,BT,Bukit Timah,QT,Queenstown,150286,6831.1818
+2026-10,weekday,22,BT,Bukit Timah,RC,Rochor,10885,494.7727
+2026-10,weekday,22,BT,Bukit Timah,RV,River Valley,2187,99.4091
+2026-10,weekday,22,BT,Bukit Timah,SE,Sengkang,314,14.2727
+2026-10,weekday,22,BT,Bukit Timah,SG,Serangoon,6083,276.5000
+2026-10,weekday,22,BT,Bukit Timah,SI,Southern Islands,6,0.2727
+2026-10,weekday,22,BT,Bukit Timah,SK,Sungei Kadut,5271,239.5909
+2026-10,weekday,22,BT,Bukit Timah,SR,Singapore River,3659,166.3182
+2026-10,weekday,22,BT,Bukit Timah,TH,Tengah,17394,790.6364
+2026-10,weekday,22,BT,Bukit Timah,TM,Tampines,127,5.7727
+2026-10,weekday,22,BT,Bukit Timah,TN,Tanglin,36655,1666.1364
+2026-10,weekday,22,BT,Bukit Timah,TP,Toa Payoh,36718,1669.0000
+2026-10,weekday,22,BT,Bukit Timah,WD,Woodlands,15707,713.9545
+2026-10,weekday,22,BT,Bukit Timah,YS,Yishun,4909,223.1364
+2026-10,weekday,22,CB,Changi Bay,BD,Bedok,9746,443.0000
+2026-10,weekday,22,CB,Changi Bay,CH,Changi,240,10.9091
+2026-10,weekday,22,CB,Changi Bay,TM,Tampines,1231,55.9545
+2026-10,weekday,22,CC,Central Water Catchment,AM,Ang Mo Kio,15213,691.5000
+2026-10,weekday,22,CC,Central Water Catchment,BD,Bedok,378,17.1818
+2026-10,weekday,22,CC,Central Water Catchment,BK,Bukit Batok,1395,63.4091
+2026-10,weekday,22,CC,Central Water Catchment,BM,Bukit Merah,2059,93.5909
+2026-10,weekday,22,CC,Central Water Catchment,BP,Bukit Panjang,5386,244.8182
+2026-10,weekday,22,CC,Central Water Catchment,BS,Bishan,17092,776.9091
+2026-10,weekday,22,CC,Central Water Catchment,BT,Bukit Timah,5994,272.4545
+2026-10,weekday,22,CC,Central Water Catchment,CC,Central Water Catchment,4070,185.0000
+2026-10,weekday,22,CC,Central Water Catchment,CK,Choa Chu Kang,9531,433.2273
+2026-10,weekday,22,CC,Central Water Catchment,CL,Clementi,1605,72.9545
+2026-10,weekday,22,CC,Central Water Catchment,GL,Geylang,76,3.4545
+2026-10,weekday,22,CC,Central Water Catchment,HG,Hougang,2228,101.2727
+2026-10,weekday,22,CC,Central Water Catchment,JE,Jurong East,944,42.9091
+2026-10,weekday,22,CC,Central Water Catchment,JW,Jurong West,484,22.0000
+2026-10,weekday,22,CC,Central Water Catchment,MD,Mandai,1434,65.1818
+2026-10,weekday,22,CC,Central Water Catchment,NV,Novena,976,44.3636
+2026-10,weekday,22,CC,Central Water Catchment,QT,Queenstown,1974,89.7273
+2026-10,weekday,22,CC,Central Water Catchment,SB,Sembawang,1427,64.8636
+2026-10,weekday,22,CC,Central Water Catchment,SE,Sengkang,184,8.3636
+2026-10,weekday,22,CC,Central Water Catchment,SG,Serangoon,2738,124.4545
+2026-10,weekday,22,CC,Central Water Catchment,SK,Sungei Kadut,6470,294.0909
+2026-10,weekday,22,CC,Central Water Catchment,TN,Tanglin,1159,52.6818
+2026-10,weekday,22,CC,Central Water Catchment,TP,Toa Payoh,3110,141.3636
+2026-10,weekday,22,CC,Central Water Catchment,WD,Woodlands,1,0.0455
+2026-10,weekday,22,CC,Central Water Catchment,YS,Yishun,17268,784.9091
+2026-10,weekday,22,CH,Changi,AM,Ang Mo Kio,1580,71.8182
+2026-10,weekday,22,CH,Changi,BD,Bedok,95106,4323.0000
+2026-10,weekday,22,CH,Changi,BM,Bukit Merah,217,9.8636
+2026-10,weekday,22,CH,Changi,BS,Bishan,979,44.5000
+2026-10,weekday,22,CH,Changi,CB,Changi Bay,141,6.4091
+2026-10,weekday,22,CH,Changi,CH,Changi,105570,4798.6364
+2026-10,weekday,22,CH,Changi,DT,Downtown Core,3492,158.7273
+2026-10,weekday,22,CH,Changi,GL,Geylang,9488,431.2727
+2026-10,weekday,22,CH,Changi,HG,Hougang,10398,472.6364
+2026-10,weekday,22,CH,Changi,KL,Kallang,763,34.6818
+2026-10,weekday,22,CH,Changi,MD,Mandai,328,14.9091
+2026-10,weekday,22,CH,Changi,MP,Marine Parade,12728,578.5455
+2026-10,weekday,22,CH,Changi,MU,Museum,2235,101.5909
+2026-10,weekday,22,CH,Changi,NT,Newton,6,0.2727
+2026-10,weekday,22,CH,Changi,NV,Novena,238,10.8182
+2026-10,weekday,22,CH,Changi,OR,Orchard,2117,96.2273
+2026-10,weekday,22,CH,Changi,OT,Outram,544,24.7273
+2026-10,weekday,22,CH,Changi,PG,Punggol,7258,329.9091
+2026-10,weekday,22,CH,Changi,PL,Paya Lebar,2685,122.0455
+2026-10,weekday,22,CH,Changi,PR,Pasir Ris,115512,5250.5455
+2026-10,weekday,22,CH,Changi,RC,Rochor,149,6.7727
+2026-10,weekday,22,CH,Changi,RV,River Valley,425,19.3182
+2026-10,weekday,22,CH,Changi,SB,Sembawang,4588,208.5455
+2026-10,weekday,22,CH,Changi,SE,Sengkang,126348,5743.0909
+2026-10,weekday,22,CH,Changi,SG,Serangoon,2108,95.8182
+2026-10,weekday,22,CH,Changi,SL,Seletar,7868,357.6364
+2026-10,weekday,22,CH,Changi,SR,Singapore River,121,5.5000
+2026-10,weekday,22,CH,Changi,TM,Tampines,313461,14248.2273
+2026-10,weekday,22,CH,Changi,TN,Tanglin,39,1.7727
+2026-10,weekday,22,CH,Changi,TP,Toa Payoh,1339,60.8636
+2026-10,weekday,22,CH,Changi,WD,Woodlands,4241,192.7727
+2026-10,weekday,22,CH,Changi,YS,Yishun,40611,1845.9545
+2026-10,weekday,22,CK,Choa Chu Kang,BD,Bedok,636,28.9091
+2026-10,weekday,22,CK,Choa Chu Kang,BK,Bukit Batok,131692,5986.0000
+2026-10,weekday,22,CK,Choa Chu Kang,BM,Bukit Merah,2695,122.5000
+2026-10,weekday,22,CK,Choa Chu Kang,BP,Bukit Panjang,362022,16455.5455
+2026-10,weekday,22,CK,Choa Chu Kang,BT,Bukit Timah,12163,552.8636
+2026-10,weekday,22,CK,Choa Chu Kang,CC,Central Water Catchment,9606,436.6364
+2026-10,weekday,22,CK,Choa Chu Kang,CK,Choa Chu Kang,1836572,83480.5455
+2026-10,weekday,22,CK,Choa Chu Kang,CL,Clementi,3523,160.1364
+2026-10,weekday,22,CK,Choa Chu Kang,DT,Downtown Core,7372,335.0909
+2026-10,weekday,22,CK,Choa Chu Kang,GL,Geylang,1173,53.3182
+2026-10,weekday,22,CK,Choa Chu Kang,JE,Jurong East,18883,858.3182
+2026-10,weekday,22,CK,Choa Chu Kang,JW,Jurong West,64052,2911.4545
+2026-10,weekday,22,CK,Choa Chu Kang,KL,Kallang,3180,144.5455
+2026-10,weekday,22,CK,Choa Chu Kang,LK,Lim Chu Kang,2088,94.9091
+2026-10,weekday,22,CK,Choa Chu Kang,MD,Mandai,299,13.5909
+2026-10,weekday,22,CK,Choa Chu Kang,MU,Museum,13749,624.9545
+2026-10,weekday,22,CK,Choa Chu Kang,NT,Newton,416,18.9091
+2026-10,weekday,22,CK,Choa Chu Kang,NV,Novena,9645,438.4091
+2026-10,weekday,22,CK,Choa Chu Kang,OR,Orchard,33449,1520.4091
+2026-10,weekday,22,CK,Choa Chu Kang,OT,Outram,4880,221.8182
+2026-10,weekday,22,CK,Choa Chu Kang,PN,Pioneer,1702,77.3636
+2026-10,weekday,22,CK,Choa Chu Kang,QT,Queenstown,3890,176.8182
+2026-10,weekday,22,CK,Choa Chu Kang,RC,Rochor,2459,111.7727
+2026-10,weekday,22,CK,Choa Chu Kang,SK,Sungei Kadut,32616,1482.5455
+2026-10,weekday,22,CK,Choa Chu Kang,SR,Singapore River,2299,104.5000
+2026-10,weekday,22,CK,Choa Chu Kang,TH,Tengah,3356,152.5455
+2026-10,weekday,22,CK,Choa Chu Kang,TM,Tampines,303,13.7727
+2026-10,weekday,22,CK,Choa Chu Kang,TN,Tanglin,6206,282.0909
+2026-10,weekday,22,CK,Choa Chu Kang,TP,Toa Payoh,514,23.3636
+2026-10,weekday,22,CK,Choa Chu Kang,WC,Western Water Catchment,82763,3761.9545
+2026-10,weekday,22,CK,Choa Chu Kang,WD,Woodlands,31560,1434.5455
+2026-10,weekday,22,CL,Clementi,AM,Ang Mo Kio,3697,168.0455
+2026-10,weekday,22,CL,Clementi,BD,Bedok,2046,93.0000
+2026-10,weekday,22,CL,Clementi,BK,Bukit Batok,126184,5735.6364
+2026-10,weekday,22,CL,Clementi,BL,Boon Lay,6219,282.6818
+2026-10,weekday,22,CL,Clementi,BM,Bukit Merah,67485,3067.5000
+2026-10,weekday,22,CL,Clementi,BP,Bukit Panjang,22219,1009.9545
+2026-10,weekday,22,CL,Clementi,BS,Bishan,7389,335.8636
+2026-10,weekday,22,CL,Clementi,BT,Bukit Timah,219981,9999.1364
+2026-10,weekday,22,CL,Clementi,CC,Central Water Catchment,2860,130.0000
+2026-10,weekday,22,CL,Clementi,CK,Choa Chu Kang,6524,296.5455
+2026-10,weekday,22,CL,Clementi,CL,Clementi,1381458,62793.5455
+2026-10,weekday,22,CL,Clementi,DT,Downtown Core,10406,473.0000
+2026-10,weekday,22,CL,Clementi,GL,Geylang,5794,263.3636
+2026-10,weekday,22,CL,Clementi,HG,Hougang,2932,133.2727
+2026-10,weekday,22,CL,Clementi,JE,Jurong East,339764,15443.8182
+2026-10,weekday,22,CL,Clementi,JW,Jurong West,73569,3344.0455
+2026-10,weekday,22,CL,Clementi,KL,Kallang,2171,98.6818
+2026-10,weekday,22,CL,Clementi,MP,Marine Parade,322,14.6364
+2026-10,weekday,22,CL,Clementi,MU,Museum,6098,277.1818
+2026-10,weekday,22,CL,Clementi,NT,Newton,263,11.9545
+2026-10,weekday,22,CL,Clementi,NV,Novena,4548,206.7273
+2026-10,weekday,22,CL,Clementi,OR,Orchard,20243,920.1364
+2026-10,weekday,22,CL,Clementi,OT,Outram,6181,280.9545
+2026-10,weekday,22,CL,Clementi,PN,Pioneer,207,9.4091
+2026-10,weekday,22,CL,Clementi,QT,Queenstown,449747,20443.0455
+2026-10,weekday,22,CL,Clementi,RC,Rochor,3695,167.9545
+2026-10,weekday,22,CL,Clementi,RV,River Valley,91,4.1364
+2026-10,weekday,22,CL,Clementi,SE,Sengkang,357,16.2273
+2026-10,weekday,22,CL,Clementi,SG,Serangoon,2039,92.6818
+2026-10,weekday,22,CL,Clementi,SR,Singapore River,1871,85.0455
+2026-10,weekday,22,CL,Clementi,TH,Tengah,2177,98.9545
+2026-10,weekday,22,CL,Clementi,TN,Tanglin,6844,311.0909
+2026-10,weekday,22,CL,Clementi,TP,Toa Payoh,9250,420.4545
+2026-10,weekday,22,CL,Clementi,WD,Woodlands,976,44.3636
+2026-10,weekday,22,DT,Downtown Core,AM,Ang Mo Kio,5567,253.0455
+2026-10,weekday,22,DT,Downtown Core,BD,Bedok,22879,1039.9545
+2026-10,weekday,22,DT,Downtown Core,BK,Bukit Batok,5131,233.2273
+2026-10,weekday,22,DT,Downtown Core,BM,Bukit Merah,162371,7380.5000
+2026-10,weekday,22,DT,Downtown Core,BP,Bukit Panjang,1321,60.0455
+2026-10,weekday,22,DT,Downtown Core,BS,Bishan,3096,140.7273
+2026-10,weekday,22,DT,Downtown Core,BT,Bukit Timah,5157,234.4091
+2026-10,weekday,22,DT,Downtown Core,CC,Central Water Catchment,361,16.4091
+2026-10,weekday,22,DT,Downtown Core,CH,Changi,4062,184.6364
+2026-10,weekday,22,DT,Downtown Core,CK,Choa Chu Kang,1263,57.4091
+2026-10,weekday,22,DT,Downtown Core,CL,Clementi,13420,610.0000
+2026-10,weekday,22,DT,Downtown Core,DT,Downtown Core,203940,9270.0000
+2026-10,weekday,22,DT,Downtown Core,GL,Geylang,65612,2982.3636
+2026-10,weekday,22,DT,Downtown Core,HG,Hougang,7441,338.2273
+2026-10,weekday,22,DT,Downtown Core,JE,Jurong East,17968,816.7273
+2026-10,weekday,22,DT,Downtown Core,JW,Jurong West,7674,348.8182
+2026-10,weekday,22,DT,Downtown Core,KL,Kallang,82707,3759.4091
+2026-10,weekday,22,DT,Downtown Core,MD,Mandai,446,20.2727
+2026-10,weekday,22,DT,Downtown Core,MP,Marine Parade,43293,1967.8636
+2026-10,weekday,22,DT,Downtown Core,MS,Marina South,1150,52.2727
+2026-10,weekday,22,DT,Downtown Core,MU,Museum,25527,1160.3182
+2026-10,weekday,22,DT,Downtown Core,NT,Newton,1031,46.8636
+2026-10,weekday,22,DT,Downtown Core,NV,Novena,28884,1312.9091
+2026-10,weekday,22,DT,Downtown Core,OR,Orchard,23465,1066.5909
+2026-10,weekday,22,DT,Downtown Core,OT,Outram,85484,3885.6364
+2026-10,weekday,22,DT,Downtown Core,PG,Punggol,3067,139.4091
+2026-10,weekday,22,DT,Downtown Core,PR,Pasir Ris,2193,99.6818
+2026-10,weekday,22,DT,Downtown Core,QT,Queenstown,33400,1518.1818
+2026-10,weekday,22,DT,Downtown Core,RC,Rochor,48195,2190.6818
+2026-10,weekday,22,DT,Downtown Core,RV,River Valley,18831,855.9545
+2026-10,weekday,22,DT,Downtown Core,SB,Sembawang,1373,62.4091
+2026-10,weekday,22,DT,Downtown Core,SE,Sengkang,9029,410.4091
+2026-10,weekday,22,DT,Downtown Core,SG,Serangoon,11928,542.1818
+2026-10,weekday,22,DT,Downtown Core,SK,Sungei Kadut,212,9.6364
+2026-10,weekday,22,DT,Downtown Core,SR,Singapore River,38289,1740.4091
+2026-10,weekday,22,DT,Downtown Core,SV,Straits View,637,28.9545
+2026-10,weekday,22,DT,Downtown Core,TH,Tengah,7592,345.0909
+2026-10,weekday,22,DT,Downtown Core,TM,Tampines,7832,356.0000
+2026-10,weekday,22,DT,Downtown Core,TN,Tanglin,9746,443.0000
+2026-10,weekday,22,DT,Downtown Core,TP,Toa Payoh,16311,741.4091
+2026-10,weekday,22,DT,Downtown Core,WD,Woodlands,1905,86.5909
+2026-10,weekday,22,DT,Downtown Core,YS,Yishun,7842,356.4545
+2026-10,weekday,22,GL,Geylang,AM,Ang Mo Kio,42924,1951.0909
+2026-10,weekday,22,GL,Geylang,BD,Bedok,431879,19630.8636
+2026-10,weekday,22,GL,Geylang,BK,Bukit Batok,1458,66.2727
+2026-10,weekday,22,GL,Geylang,BL,Boon Lay,401,18.2273
+2026-10,weekday,22,GL,Geylang,BM,Bukit Merah,35230,1601.3636
+2026-10,weekday,22,GL,Geylang,BP,Bukit Panjang,8758,398.0909
+2026-10,weekday,22,GL,Geylang,BS,Bishan,4469,203.1364
+2026-10,weekday,22,GL,Geylang,BT,Bukit Timah,15556,707.0909
+2026-10,weekday,22,GL,Geylang,CC,Central Water Catchment,437,19.8636
+2026-10,weekday,22,GL,Geylang,CH,Changi,5631,255.9545
+2026-10,weekday,22,GL,Geylang,CK,Choa Chu Kang,1603,72.8636
+2026-10,weekday,22,GL,Geylang,CL,Clementi,6713,305.1364
+2026-10,weekday,22,GL,Geylang,DT,Downtown Core,115010,5227.7273
+2026-10,weekday,22,GL,Geylang,GL,Geylang,1448236,65828.9091
+2026-10,weekday,22,GL,Geylang,HG,Hougang,133904,6086.5455
+2026-10,weekday,22,GL,Geylang,JE,Jurong East,1910,86.8182
+2026-10,weekday,22,GL,Geylang,JW,Jurong West,2991,135.9545
+2026-10,weekday,22,GL,Geylang,KL,Kallang,273933,12451.5000
+2026-10,weekday,22,GL,Geylang,MP,Marine Parade,200320,9105.4545
+2026-10,weekday,22,GL,Geylang,MU,Museum,6110,277.7273
+2026-10,weekday,22,GL,Geylang,NT,Newton,2786,126.6364
+2026-10,weekday,22,GL,Geylang,NV,Novena,50586,2299.3636
+2026-10,weekday,22,GL,Geylang,OR,Orchard,5994,272.4545
+2026-10,weekday,22,GL,Geylang,OT,Outram,23325,1060.2273
+2026-10,weekday,22,GL,Geylang,PG,Punggol,4301,195.5000
+2026-10,weekday,22,GL,Geylang,PL,Paya Lebar,12943,588.3182
+2026-10,weekday,22,GL,Geylang,PR,Pasir Ris,12228,555.8182
+2026-10,weekday,22,GL,Geylang,QT,Queenstown,12749,579.5000
+2026-10,weekday,22,GL,Geylang,RC,Rochor,42572,1935.0909
+2026-10,weekday,22,GL,Geylang,RV,River Valley,4158,189.0000
+2026-10,weekday,22,GL,Geylang,SE,Sengkang,12079,549.0455
+2026-10,weekday,22,GL,Geylang,SG,Serangoon,116266,5284.8182
+2026-10,weekday,22,GL,Geylang,SR,Singapore River,10581,480.9545
+2026-10,weekday,22,GL,Geylang,TM,Tampines,53589,2435.8636
+2026-10,weekday,22,GL,Geylang,TN,Tanglin,9304,422.9091
+2026-10,weekday,22,GL,Geylang,TP,Toa Payoh,219903,9995.5909
+2026-10,weekday,22,GL,Geylang,WD,Woodlands,6514,296.0909
+2026-10,weekday,22,GL,Geylang,YS,Yishun,5214,237.0000
+2026-10,weekday,22,HG,Hougang,AM,Ang Mo Kio,205977,9362.5909
+2026-10,weekday,22,HG,Hougang,BD,Bedok,176546,8024.8182
+2026-10,weekday,22,HG,Hougang,BM,Bukit Merah,3416,155.2727
+2026-10,weekday,22,HG,Hougang,BS,Bishan,30513,1386.9545
+2026-10,weekday,22,HG,Hougang,BT,Bukit Timah,7114,323.3636
+2026-10,weekday,22,HG,Hougang,CC,Central Water Catchment,916,41.6364
+2026-10,weekday,22,HG,Hougang,CH,Changi,12653,575.1364
+2026-10,weekday,22,HG,Hougang,CL,Clementi,1763,80.1364
+2026-10,weekday,22,HG,Hougang,DT,Downtown Core,29368,1334.9091
+2026-10,weekday,22,HG,Hougang,GL,Geylang,169855,7720.6818
+2026-10,weekday,22,HG,Hougang,HG,Hougang,2275748,103443.0909
+2026-10,weekday,22,HG,Hougang,JE,Jurong East,113,5.1364
+2026-10,weekday,22,HG,Hougang,KL,Kallang,21805,991.1364
+2026-10,weekday,22,HG,Hougang,MP,Marine Parade,6641,301.8636
+2026-10,weekday,22,HG,Hougang,MU,Museum,5885,267.5000
+2026-10,weekday,22,HG,Hougang,NT,Newton,215,9.7727
+2026-10,weekday,22,HG,Hougang,NV,Novena,7460,339.0909
+2026-10,weekday,22,HG,Hougang,OR,Orchard,1225,55.6818
+2026-10,weekday,22,HG,Hougang,OT,Outram,2742,124.6364
+2026-10,weekday,22,HG,Hougang,PG,Punggol,70554,3207.0000
+2026-10,weekday,22,HG,Hougang,PL,Paya Lebar,37242,1692.8182
+2026-10,weekday,22,HG,Hougang,PR,Pasir Ris,76255,3466.1364
+2026-10,weekday,22,HG,Hougang,QT,Queenstown,2339,106.3182
+2026-10,weekday,22,HG,Hougang,RC,Rochor,8873,403.3182
+2026-10,weekday,22,HG,Hougang,RV,River Valley,49,2.2273
+2026-10,weekday,22,HG,Hougang,SE,Sengkang,408750,18579.5455
+2026-10,weekday,22,HG,Hougang,SG,Serangoon,553324,25151.0909
+2026-10,weekday,22,HG,Hougang,SL,Seletar,414,18.8182
+2026-10,weekday,22,HG,Hougang,SR,Singapore River,864,39.2727
+2026-10,weekday,22,HG,Hougang,TM,Tampines,48072,2185.0909
+2026-10,weekday,22,HG,Hougang,TN,Tanglin,1207,54.8636
+2026-10,weekday,22,HG,Hougang,TP,Toa Payoh,57163,2598.3182
+2026-10,weekday,22,HG,Hougang,WD,Woodlands,20971,953.2273
+2026-10,weekday,22,HG,Hougang,YS,Yishun,12089,549.5000
+2026-10,weekday,22,JE,Jurong East,BD,Bedok,364,16.5455
+2026-10,weekday,22,JE,Jurong East,BK,Bukit Batok,169382,7699.1818
+2026-10,weekday,22,JE,Jurong East,BL,Boon Lay,15536,706.1818
+2026-10,weekday,22,JE,Jurong East,BM,Bukit Merah,29436,1338.0000
+2026-10,weekday,22,JE,Jurong East,BP,Bukit Panjang,13212,600.5455
+2026-10,weekday,22,JE,Jurong East,BS,Bishan,2486,113.0000
+2026-10,weekday,22,JE,Jurong East,BT,Bukit Timah,24472,1112.3636
+2026-10,weekday,22,JE,Jurong East,CC,Central Water Catchment,1125,51.1364
+2026-10,weekday,22,JE,Jurong East,CK,Choa Chu Kang,35295,1604.3182
+2026-10,weekday,22,JE,Jurong East,CL,Clementi,311245,14147.5000
+2026-10,weekday,22,JE,Jurong East,DT,Downtown Core,9843,447.4091
+2026-10,weekday,22,JE,Jurong East,GL,Geylang,1504,68.3636
+2026-10,weekday,22,JE,Jurong East,HG,Hougang,181,8.2273
+2026-10,weekday,22,JE,Jurong East,JE,Jurong East,1025499,46613.5909
+2026-10,weekday,22,JE,Jurong East,JW,Jurong West,384116,17459.8182
+2026-10,weekday,22,JE,Jurong East,KL,Kallang,459,20.8636
+2026-10,weekday,22,JE,Jurong East,MP,Marine Parade,49,2.2273
+2026-10,weekday,22,JE,Jurong East,MU,Museum,6876,312.5455
+2026-10,weekday,22,JE,Jurong East,NT,Newton,114,5.1818
+2026-10,weekday,22,JE,Jurong East,NV,Novena,641,29.1364
+2026-10,weekday,22,JE,Jurong East,OR,Orchard,12138,551.7273
+2026-10,weekday,22,JE,Jurong East,OT,Outram,2324,105.6364
+2026-10,weekday,22,JE,Jurong East,OUTSIDE,Outside planning polygons,23,1.0455
+2026-10,weekday,22,JE,Jurong East,PN,Pioneer,342,15.5455
+2026-10,weekday,22,JE,Jurong East,QT,Queenstown,79954,3634.2727
+2026-10,weekday,22,JE,Jurong East,RC,Rochor,684,31.0909
+2026-10,weekday,22,JE,Jurong East,SG,Serangoon,666,30.2727
+2026-10,weekday,22,JE,Jurong East,SK,Sungei Kadut,1501,68.2273
+2026-10,weekday,22,JE,Jurong East,SR,Singapore River,703,31.9545
+2026-10,weekday,22,JE,Jurong East,TH,Tengah,113050,5138.6364
+2026-10,weekday,22,JE,Jurong East,TN,Tanglin,1075,48.8636
+2026-10,weekday,22,JE,Jurong East,TP,Toa Payoh,6401,290.9545
+2026-10,weekday,22,JE,Jurong East,WD,Woodlands,7863,357.4091
+2026-10,weekday,22,JW,Jurong West,BD,Bedok,945,42.9545
+2026-10,weekday,22,JW,Jurong West,BK,Bukit Batok,73943,3361.0455
+2026-10,weekday,22,JW,Jurong West,BL,Boon Lay,149714,6805.1818
+2026-10,weekday,22,JW,Jurong West,BM,Bukit Merah,6857,311.6818
+2026-10,weekday,22,JW,Jurong West,BP,Bukit Panjang,29351,1334.1364
+2026-10,weekday,22,JW,Jurong West,BS,Bishan,629,28.5909
+2026-10,weekday,22,JW,Jurong West,BT,Bukit Timah,21329,969.5000
+2026-10,weekday,22,JW,Jurong West,CC,Central Water Catchment,637,28.9545
+2026-10,weekday,22,JW,Jurong West,CK,Choa Chu Kang,87438,3974.4545
+2026-10,weekday,22,JW,Jurong West,CL,Clementi,67544,3070.1818
+2026-10,weekday,22,JW,Jurong West,DT,Downtown Core,5926,269.3636
+2026-10,weekday,22,JW,Jurong West,GL,Geylang,2208,100.3636
+2026-10,weekday,22,JW,Jurong West,JE,Jurong East,419772,19080.5455
+2026-10,weekday,22,JW,Jurong West,JW,Jurong West,3881869,176448.5909
+2026-10,weekday,22,JW,Jurong West,KL,Kallang,256,11.6364
+2026-10,weekday,22,JW,Jurong West,MU,Museum,2691,122.3182
+2026-10,weekday,22,JW,Jurong West,NV,Novena,426,19.3636
+2026-10,weekday,22,JW,Jurong West,OR,Orchard,7598,345.3636
+2026-10,weekday,22,JW,Jurong West,OT,Outram,431,19.5909
+2026-10,weekday,22,JW,Jurong West,PN,Pioneer,70115,3187.0455
+2026-10,weekday,22,JW,Jurong West,QT,Queenstown,24514,1114.2727
+2026-10,weekday,22,JW,Jurong West,SK,Sungei Kadut,247,11.2273
+2026-10,weekday,22,JW,Jurong West,SR,Singapore River,78,3.5455
+2026-10,weekday,22,JW,Jurong West,TH,Tengah,42004,1909.2727
+2026-10,weekday,22,JW,Jurong West,TN,Tanglin,763,34.6818
+2026-10,weekday,22,JW,Jurong West,TP,Toa Payoh,4085,185.6818
+2026-10,weekday,22,JW,Jurong West,TS,Tuas,11020,500.9091
+2026-10,weekday,22,JW,Jurong West,WC,Western Water Catchment,292922,13314.6364
+2026-10,weekday,22,JW,Jurong West,WD,Woodlands,2933,133.3182
+2026-10,weekday,22,KL,Kallang,AM,Ang Mo Kio,34569,1571.3182
+2026-10,weekday,22,KL,Kallang,BD,Bedok,54992,2499.6364
+2026-10,weekday,22,KL,Kallang,BK,Bukit Batok,18174,826.0909
+2026-10,weekday,22,KL,Kallang,BL,Boon Lay,217,9.8636
+2026-10,weekday,22,KL,Kallang,BM,Bukit Merah,31601,1436.4091
+2026-10,weekday,22,KL,Kallang,BP,Bukit Panjang,11584,526.5455
+2026-10,weekday,22,KL,Kallang,BS,Bishan,15088,685.8182
+2026-10,weekday,22,KL,Kallang,BT,Bukit Timah,17467,793.9545
+2026-10,weekday,22,KL,Kallang,CC,Central Water Catchment,1426,64.8182
+2026-10,weekday,22,KL,Kallang,CH,Changi,521,23.6818
+2026-10,weekday,22,KL,Kallang,CK,Choa Chu Kang,3253,147.8636
+2026-10,weekday,22,KL,Kallang,CL,Clementi,2532,115.0909
+2026-10,weekday,22,KL,Kallang,DT,Downtown Core,132335,6015.2273
+2026-10,weekday,22,KL,Kallang,GL,Geylang,281457,12793.5000
+2026-10,weekday,22,KL,Kallang,HG,Hougang,16531,751.4091
+2026-10,weekday,22,KL,Kallang,JE,Jurong East,933,42.4091
+2026-10,weekday,22,KL,Kallang,JW,Jurong West,322,14.6364
+2026-10,weekday,22,KL,Kallang,KL,Kallang,795580,36162.7273
+2026-10,weekday,22,KL,Kallang,MD,Mandai,1001,45.5000
+2026-10,weekday,22,KL,Kallang,MP,Marine Parade,22618,1028.0909
+2026-10,weekday,22,KL,Kallang,MU,Museum,21056,957.0909
+2026-10,weekday,22,KL,Kallang,NT,Newton,2883,131.0455
+2026-10,weekday,22,KL,Kallang,NV,Novena,179777,8171.6818
+2026-10,weekday,22,KL,Kallang,OR,Orchard,10640,483.6364
+2026-10,weekday,22,KL,Kallang,OT,Outram,24750,1125.0000
+2026-10,weekday,22,KL,Kallang,PG,Punggol,734,33.3636
+2026-10,weekday,22,KL,Kallang,PR,Pasir Ris,1371,62.3182
+2026-10,weekday,22,KL,Kallang,QT,Queenstown,6327,287.5909
+2026-10,weekday,22,KL,Kallang,RC,Rochor,148212,6736.9091
+2026-10,weekday,22,KL,Kallang,RV,River Valley,8789,399.5000
+2026-10,weekday,22,KL,Kallang,SB,Sembawang,1754,79.7273
+2026-10,weekday,22,KL,Kallang,SE,Sengkang,1033,46.9545
+2026-10,weekday,22,KL,Kallang,SG,Serangoon,29074,1321.5455
+2026-10,weekday,22,KL,Kallang,SK,Sungei Kadut,59,2.6818
+2026-10,weekday,22,KL,Kallang,SR,Singapore River,12604,572.9091
+2026-10,weekday,22,KL,Kallang,TM,Tampines,26630,1210.4545
+2026-10,weekday,22,KL,Kallang,TN,Tanglin,7341,333.6818
+2026-10,weekday,22,KL,Kallang,TP,Toa Payoh,192687,8758.5000
+2026-10,weekday,22,KL,Kallang,WD,Woodlands,8487,385.7727
+2026-10,weekday,22,KL,Kallang,YS,Yishun,35333,1606.0455
+2026-10,weekday,22,LK,Lim Chu Kang,BP,Bukit Panjang,1644,74.7273
+2026-10,weekday,22,LK,Lim Chu Kang,CK,Choa Chu Kang,10928,496.7273
+2026-10,weekday,22,LK,Lim Chu Kang,LK,Lim Chu Kang,197,8.9545
+2026-10,weekday,22,LK,Lim Chu Kang,SK,Sungei Kadut,997,45.3182
+2026-10,weekday,22,LK,Lim Chu Kang,TH,Tengah,2,0.0909
+2026-10,weekday,22,LK,Lim Chu Kang,WC,Western Water Catchment,2777,126.2273
+2026-10,weekday,22,LK,Lim Chu Kang,WD,Woodlands,412,18.7273
+2026-10,weekday,22,MD,Mandai,AM,Ang Mo Kio,1345,61.1364
+2026-10,weekday,22,MD,Mandai,BP,Bukit Panjang,37,1.6818
+2026-10,weekday,22,MD,Mandai,CC,Central Water Catchment,1520,69.0909
+2026-10,weekday,22,MD,Mandai,CK,Choa Chu Kang,19,0.8636
+2026-10,weekday,22,MD,Mandai,MD,Mandai,3407,154.8636
+2026-10,weekday,22,MD,Mandai,SB,Sembawang,27366,1243.9091
+2026-10,weekday,22,MD,Mandai,SE,Sengkang,1,0.0455
+2026-10,weekday,22,MD,Mandai,SK,Sungei Kadut,39,1.7727
+2026-10,weekday,22,MD,Mandai,WD,Woodlands,19628,892.1818
+2026-10,weekday,22,MD,Mandai,YS,Yishun,30612,1391.4545
+2026-10,weekday,22,MP,Marine Parade,AM,Ang Mo Kio,1725,78.4091
+2026-10,weekday,22,MP,Marine Parade,BD,Bedok,161792,7354.1818
+2026-10,weekday,22,MP,Marine Parade,BL,Boon Lay,60,2.7273
+2026-10,weekday,22,MP,Marine Parade,BM,Bukit Merah,10144,461.0909
+2026-10,weekday,22,MP,Marine Parade,BP,Bukit Panjang,2899,131.7727
+2026-10,weekday,22,MP,Marine Parade,BS,Bishan,497,22.5909
+2026-10,weekday,22,MP,Marine Parade,BT,Bukit Timah,423,19.2273
+2026-10,weekday,22,MP,Marine Parade,CH,Changi,8830,401.3636
+2026-10,weekday,22,MP,Marine Parade,CL,Clementi,741,33.6818
+2026-10,weekday,22,MP,Marine Parade,DT,Downtown Core,71639,3256.3182
+2026-10,weekday,22,MP,Marine Parade,GL,Geylang,224802,10218.2727
+2026-10,weekday,22,MP,Marine Parade,HG,Hougang,7619,346.3182
+2026-10,weekday,22,MP,Marine Parade,JE,Jurong East,314,14.2727
+2026-10,weekday,22,MP,Marine Parade,JW,Jurong West,96,4.3636
+2026-10,weekday,22,MP,Marine Parade,KL,Kallang,49473,2248.7727
+2026-10,weekday,22,MP,Marine Parade,MP,Marine Parade,164869,7494.0455
+2026-10,weekday,22,MP,Marine Parade,MU,Museum,10507,477.5909
+2026-10,weekday,22,MP,Marine Parade,NT,Newton,3111,141.4091
+2026-10,weekday,22,MP,Marine Parade,NV,Novena,5076,230.7273
+2026-10,weekday,22,MP,Marine Parade,OR,Orchard,8909,404.9545
+2026-10,weekday,22,MP,Marine Parade,OT,Outram,2013,91.5000
+2026-10,weekday,22,MP,Marine Parade,PG,Punggol,1054,47.9091
+2026-10,weekday,22,MP,Marine Parade,PR,Pasir Ris,2746,124.8182
+2026-10,weekday,22,MP,Marine Parade,QT,Queenstown,3541,160.9545
+2026-10,weekday,22,MP,Marine Parade,RC,Rochor,18386,835.7273
+2026-10,weekday,22,MP,Marine Parade,RV,River Valley,3015,137.0455
+2026-10,weekday,22,MP,Marine Parade,SE,Sengkang,1805,82.0455
+2026-10,weekday,22,MP,Marine Parade,SG,Serangoon,8551,388.6818
+2026-10,weekday,22,MP,Marine Parade,SR,Singapore River,2342,106.4545
+2026-10,weekday,22,MP,Marine Parade,TM,Tampines,20965,952.9545
+2026-10,weekday,22,MP,Marine Parade,TN,Tanglin,2143,97.4091
+2026-10,weekday,22,MP,Marine Parade,TP,Toa Payoh,9260,420.9091
+2026-10,weekday,22,MP,Marine Parade,WD,Woodlands,2828,128.5455
+2026-10,weekday,22,MS,Marina South,DT,Downtown Core,210,9.5455
+2026-10,weekday,22,MS,Marina South,MS,Marina South,120,5.4545
+2026-10,weekday,22,MS,Marina South,SV,Straits View,329,14.9545
+2026-10,weekday,22,MU,Museum,AM,Ang Mo Kio,4302,195.5455
+2026-10,weekday,22,MU,Museum,BD,Bedok,11781,535.5000
+2026-10,weekday,22,MU,Museum,BK,Bukit Batok,6694,304.2727
+2026-10,weekday,22,MU,Museum,BM,Bukit Merah,28141,1279.1364
+2026-10,weekday,22,MU,Museum,BP,Bukit Panjang,43813,1991.5000
+2026-10,weekday,22,MU,Museum,BS,Bishan,2286,103.9091
+2026-10,weekday,22,MU,Museum,BT,Bukit Timah,12116,550.7273
+2026-10,weekday,22,MU,Museum,CC,Central Water Catchment,314,14.2727
+2026-10,weekday,22,MU,Museum,CH,Changi,6653,302.4091
+2026-10,weekday,22,MU,Museum,CK,Choa Chu Kang,13389,608.5909
+2026-10,weekday,22,MU,Museum,CL,Clementi,4743,215.5909
+2026-10,weekday,22,MU,Museum,DT,Downtown Core,51224,2328.3636
+2026-10,weekday,22,MU,Museum,GL,Geylang,20010,909.5455
+2026-10,weekday,22,MU,Museum,HG,Hougang,3555,161.5909
+2026-10,weekday,22,MU,Museum,JE,Jurong East,3153,143.3182
+2026-10,weekday,22,MU,Museum,JW,Jurong West,2343,106.5000
+2026-10,weekday,22,MU,Museum,KL,Kallang,30296,1377.0909
+2026-10,weekday,22,MU,Museum,MD,Mandai,90,4.0909
+2026-10,weekday,22,MU,Museum,MP,Marine Parade,14993,681.5000
+2026-10,weekday,22,MU,Museum,MU,Museum,33010,1500.4545
+2026-10,weekday,22,MU,Museum,NT,Newton,3940,179.0909
+2026-10,weekday,22,MU,Museum,NV,Novena,18949,861.3182
+2026-10,weekday,22,MU,Museum,OR,Orchard,55964,2543.8182
+2026-10,weekday,22,MU,Museum,OT,Outram,11170,507.7273
+2026-10,weekday,22,MU,Museum,PG,Punggol,139,6.3182
+2026-10,weekday,22,MU,Museum,PR,Pasir Ris,680,30.9091
+2026-10,weekday,22,MU,Museum,QT,Queenstown,10406,473.0000
+2026-10,weekday,22,MU,Museum,RC,Rochor,47772,2171.4545
+2026-10,weekday,22,MU,Museum,RV,River Valley,14046,638.4545
+2026-10,weekday,22,MU,Museum,SB,Sembawang,306,13.9091
+2026-10,weekday,22,MU,Museum,SE,Sengkang,348,15.8182
+2026-10,weekday,22,MU,Museum,SG,Serangoon,3054,138.8182
+2026-10,weekday,22,MU,Museum,SI,Southern Islands,295,13.4091
+2026-10,weekday,22,MU,Museum,SK,Sungei Kadut,142,6.4545
+2026-10,weekday,22,MU,Museum,SR,Singapore River,12469,566.7727
+2026-10,weekday,22,MU,Museum,TM,Tampines,2694,122.4545
+2026-10,weekday,22,MU,Museum,TN,Tanglin,21746,988.4545
+2026-10,weekday,22,MU,Museum,TP,Toa Payoh,3818,173.5455
+2026-10,weekday,22,MU,Museum,WD,Woodlands,839,38.1364
+2026-10,weekday,22,MU,Museum,YS,Yishun,3181,144.5909
+2026-10,weekday,22,NT,Newton,AM,Ang Mo Kio,205,9.3182
+2026-10,weekday,22,NT,Newton,BD,Bedok,960,43.6364
+2026-10,weekday,22,NT,Newton,BK,Bukit Batok,904,41.0909
+2026-10,weekday,22,NT,Newton,BM,Bukit Merah,5303,241.0455
+2026-10,weekday,22,NT,Newton,BP,Bukit Panjang,13184,599.2727
+2026-10,weekday,22,NT,Newton,BS,Bishan,1083,49.2273
+2026-10,weekday,22,NT,Newton,BT,Bukit Timah,9419,428.1364
+2026-10,weekday,22,NT,Newton,CC,Central Water Catchment,93,4.2273
+2026-10,weekday,22,NT,Newton,CK,Choa Chu Kang,1567,71.2273
+2026-10,weekday,22,NT,Newton,CL,Clementi,236,10.7273
+2026-10,weekday,22,NT,Newton,DT,Downtown Core,797,36.2273
+2026-10,weekday,22,NT,Newton,GL,Geylang,906,41.1818
+2026-10,weekday,22,NT,Newton,HG,Hougang,71,3.2273
+2026-10,weekday,22,NT,Newton,JE,Jurong East,145,6.5909
+2026-10,weekday,22,NT,Newton,MD,Mandai,46,2.0909
+2026-10,weekday,22,NT,Newton,MU,Museum,4982,226.4545
+2026-10,weekday,22,NT,Newton,NT,Newton,26569,1207.6818
+2026-10,weekday,22,NT,Newton,NV,Novena,51112,2323.2727
+2026-10,weekday,22,NT,Newton,OR,Orchard,38480,1749.0909
+2026-10,weekday,22,NT,Newton,OT,Outram,1218,55.3636
+2026-10,weekday,22,NT,Newton,PG,Punggol,18,0.8182
+2026-10,weekday,22,NT,Newton,PR,Pasir Ris,176,8.0000
+2026-10,weekday,22,NT,Newton,QT,Queenstown,1420,64.5455
+2026-10,weekday,22,NT,Newton,RV,River Valley,5597,254.4091
+2026-10,weekday,22,NT,Newton,SB,Sembawang,82,3.7273
+2026-10,weekday,22,NT,Newton,SE,Sengkang,200,9.0909
+2026-10,weekday,22,NT,Newton,SG,Serangoon,413,18.7727
+2026-10,weekday,22,NT,Newton,SK,Sungei Kadut,714,32.4545
+2026-10,weekday,22,NT,Newton,SR,Singapore River,2720,123.6364
+2026-10,weekday,22,NT,Newton,TM,Tampines,393,17.8636
+2026-10,weekday,22,NT,Newton,TN,Tanglin,30963,1407.4091
+2026-10,weekday,22,NT,Newton,TP,Toa Payoh,3199,145.4091
+2026-10,weekday,22,NT,Newton,WD,Woodlands,2021,91.8636
+2026-10,weekday,22,NT,Newton,YS,Yishun,13,0.5909
+2026-10,weekday,22,NV,Novena,AM,Ang Mo Kio,15647,711.2273
+2026-10,weekday,22,NV,Novena,BD,Bedok,12175,553.4091
+2026-10,weekday,22,NV,Novena,BK,Bukit Batok,15516,705.2727
+2026-10,weekday,22,NV,Novena,BL,Boon Lay,390,17.7273
+2026-10,weekday,22,NV,Novena,BM,Bukit Merah,24015,1091.5909
+2026-10,weekday,22,NV,Novena,BP,Bukit Panjang,34920,1587.2727
+2026-10,weekday,22,NV,Novena,BS,Bishan,34166,1553.0000
+2026-10,weekday,22,NV,Novena,BT,Bukit Timah,29948,1361.2727
+2026-10,weekday,22,NV,Novena,CC,Central Water Catchment,7045,320.2273
+2026-10,weekday,22,NV,Novena,CK,Choa Chu Kang,5070,230.4545
+2026-10,weekday,22,NV,Novena,CL,Clementi,5114,232.4545
+2026-10,weekday,22,NV,Novena,DT,Downtown Core,51444,2338.3636
+2026-10,weekday,22,NV,Novena,GL,Geylang,31354,1425.1818
+2026-10,weekday,22,NV,Novena,HG,Hougang,5646,256.6364
+2026-10,weekday,22,NV,Novena,JE,Jurong East,2340,106.3636
+2026-10,weekday,22,NV,Novena,JW,Jurong West,1386,63.0000
+2026-10,weekday,22,NV,Novena,KL,Kallang,196854,8947.9091
+2026-10,weekday,22,NV,Novena,MD,Mandai,1645,74.7727
+2026-10,weekday,22,NV,Novena,MP,Marine Parade,2439,110.8636
+2026-10,weekday,22,NV,Novena,MU,Museum,14796,672.5455
+2026-10,weekday,22,NV,Novena,NT,Newton,45668,2075.8182
+2026-10,weekday,22,NV,Novena,NV,Novena,392843,17856.5000
+2026-10,weekday,22,NV,Novena,OR,Orchard,64483,2931.0455
+2026-10,weekday,22,NV,Novena,OT,Outram,10911,495.9545
+2026-10,weekday,22,NV,Novena,PG,Punggol,47,2.1364
+2026-10,weekday,22,NV,Novena,PR,Pasir Ris,1044,47.4545
+2026-10,weekday,22,NV,Novena,QT,Queenstown,16012,727.8182
+2026-10,weekday,22,NV,Novena,RC,Rochor,99460,4520.9091
+2026-10,weekday,22,NV,Novena,RV,River Valley,6531,296.8636
+2026-10,weekday,22,NV,Novena,SB,Sembawang,1614,73.3636
+2026-10,weekday,22,NV,Novena,SE,Sengkang,838,38.0909
+2026-10,weekday,22,NV,Novena,SG,Serangoon,6163,280.1364
+2026-10,weekday,22,NV,Novena,SK,Sungei Kadut,640,29.0909
+2026-10,weekday,22,NV,Novena,SR,Singapore River,8374,380.6364
+2026-10,weekday,22,NV,Novena,TM,Tampines,8309,377.6818
+2026-10,weekday,22,NV,Novena,TN,Tanglin,40336,1833.4545
+2026-10,weekday,22,NV,Novena,TP,Toa Payoh,156118,7096.2727
+2026-10,weekday,22,NV,Novena,WD,Woodlands,5670,257.7273
+2026-10,weekday,22,NV,Novena,YS,Yishun,3587,163.0455
+2026-10,weekday,22,OR,Orchard,AM,Ang Mo Kio,2701,122.7727
+2026-10,weekday,22,OR,Orchard,BD,Bedok,16666,757.5455
+2026-10,weekday,22,OR,Orchard,BK,Bukit Batok,11722,532.8182
+2026-10,weekday,22,OR,Orchard,BM,Bukit Merah,57064,2593.8182
+2026-10,weekday,22,OR,Orchard,BP,Bukit Panjang,71209,3236.7727
+2026-10,weekday,22,OR,Orchard,BS,Bishan,4794,217.9091
+2026-10,weekday,22,OR,Orchard,BT,Bukit Timah,14863,675.5909
+2026-10,weekday,22,OR,Orchard,CC,Central Water Catchment,497,22.5909
+2026-10,weekday,22,OR,Orchard,CH,Changi,6687,303.9545
+2026-10,weekday,22,OR,Orchard,CK,Choa Chu Kang,21009,954.9545
+2026-10,weekday,22,OR,Orchard,CL,Clementi,11783,535.5909
+2026-10,weekday,22,OR,Orchard,DT,Downtown Core,38447,1747.5909
+2026-10,weekday,22,OR,Orchard,GL,Geylang,20991,954.1364
+2026-10,weekday,22,OR,Orchard,HG,Hougang,918,41.7273
+2026-10,weekday,22,OR,Orchard,JE,Jurong East,5818,264.4545
+2026-10,weekday,22,OR,Orchard,JW,Jurong West,3272,148.7273
+2026-10,weekday,22,OR,Orchard,KL,Kallang,22513,1023.3182
+2026-10,weekday,22,OR,Orchard,MD,Mandai,340,15.4545
+2026-10,weekday,22,OR,Orchard,MP,Marine Parade,12085,549.3182
+2026-10,weekday,22,OR,Orchard,MU,Museum,129561,5889.1364
+2026-10,weekday,22,OR,Orchard,NT,Newton,29873,1357.8636
+2026-10,weekday,22,OR,Orchard,NV,Novena,54107,2459.4091
+2026-10,weekday,22,OR,Orchard,OR,Orchard,69677,3167.1364
+2026-10,weekday,22,OR,Orchard,OT,Outram,22534,1024.2727
+2026-10,weekday,22,OR,Orchard,PG,Punggol,199,9.0455
+2026-10,weekday,22,OR,Orchard,PR,Pasir Ris,1774,80.6364
+2026-10,weekday,22,OR,Orchard,QT,Queenstown,25984,1181.0909
+2026-10,weekday,22,OR,Orchard,RC,Rochor,34907,1586.6818
+2026-10,weekday,22,OR,Orchard,RV,River Valley,19257,875.3182
+2026-10,weekday,22,OR,Orchard,SB,Sembawang,565,25.6818
+2026-10,weekday,22,OR,Orchard,SE,Sengkang,374,17.0000
+2026-10,weekday,22,OR,Orchard,SG,Serangoon,2658,120.8182
+2026-10,weekday,22,OR,Orchard,SI,Southern Islands,2517,114.4091
+2026-10,weekday,22,OR,Orchard,SR,Singapore River,22780,1035.4545
+2026-10,weekday,22,OR,Orchard,TM,Tampines,8857,402.5909
+2026-10,weekday,22,OR,Orchard,TN,Tanglin,41216,1873.4545
+2026-10,weekday,22,OR,Orchard,TP,Toa Payoh,11319,514.5000
+2026-10,weekday,22,OR,Orchard,YS,Yishun,152,6.9091
+2026-10,weekday,22,OT,Outram,AM,Ang Mo Kio,4099,186.3182
+2026-10,weekday,22,OT,Outram,BD,Bedok,7825,355.6818
+2026-10,weekday,22,OT,Outram,BK,Bukit Batok,1661,75.5000
+2026-10,weekday,22,OT,Outram,BM,Bukit Merah,274484,12476.5455
+2026-10,weekday,22,OT,Outram,BP,Bukit Panjang,7229,328.5909
+2026-10,weekday,22,OT,Outram,BS,Bishan,2792,126.9091
+2026-10,weekday,22,OT,Outram,BT,Bukit Timah,3340,151.8182
+2026-10,weekday,22,OT,Outram,CC,Central Water Catchment,120,5.4545
+2026-10,weekday,22,OT,Outram,CH,Changi,289,13.1364
+2026-10,weekday,22,OT,Outram,CK,Choa Chu Kang,5814,264.2727
+2026-10,weekday,22,OT,Outram,CL,Clementi,10843,492.8636
+2026-10,weekday,22,OT,Outram,DT,Downtown Core,31522,1432.8182
+2026-10,weekday,22,OT,Outram,GL,Geylang,21430,974.0909
+2026-10,weekday,22,OT,Outram,HG,Hougang,2523,114.6818
+2026-10,weekday,22,OT,Outram,JE,Jurong East,3304,150.1818
+2026-10,weekday,22,OT,Outram,JW,Jurong West,83,3.7727
+2026-10,weekday,22,OT,Outram,KL,Kallang,25531,1160.5000
+2026-10,weekday,22,OT,Outram,MD,Mandai,12,0.5455
+2026-10,weekday,22,OT,Outram,MP,Marine Parade,2476,112.5455
+2026-10,weekday,22,OT,Outram,MU,Museum,20877,948.9545
+2026-10,weekday,22,OT,Outram,NT,Newton,1040,47.2727
+2026-10,weekday,22,OT,Outram,NV,Novena,12034,547.0000
+2026-10,weekday,22,OT,Outram,OR,Orchard,14336,651.6364
+2026-10,weekday,22,OT,Outram,OT,Outram,90569,4116.7727
+2026-10,weekday,22,OT,Outram,PR,Pasir Ris,586,26.6364
+2026-10,weekday,22,OT,Outram,QT,Queenstown,26244,1192.9091
+2026-10,weekday,22,OT,Outram,RC,Rochor,28734,1306.0909
+2026-10,weekday,22,OT,Outram,RV,River Valley,3183,144.6818
+2026-10,weekday,22,OT,Outram,SB,Sembawang,23,1.0455
+2026-10,weekday,22,OT,Outram,SE,Sengkang,587,26.6818
+2026-10,weekday,22,OT,Outram,SG,Serangoon,1654,75.1818
+2026-10,weekday,22,OT,Outram,SI,Southern Islands,651,29.5909
+2026-10,weekday,22,OT,Outram,SK,Sungei Kadut,105,4.7727
+2026-10,weekday,22,OT,Outram,SR,Singapore River,33455,1520.6818
+2026-10,weekday,22,OT,Outram,TM,Tampines,611,27.7727
+2026-10,weekday,22,OT,Outram,TN,Tanglin,6321,287.3182
+2026-10,weekday,22,OT,Outram,TP,Toa Payoh,7759,352.6818
+2026-10,weekday,22,OT,Outram,WD,Woodlands,487,22.1364
+2026-10,weekday,22,OT,Outram,YS,Yishun,3053,138.7727
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,BK,Bukit Batok,16,0.7273
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,BP,Bukit Panjang,36,1.6364
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,BT,Bukit Timah,6,0.2727
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,JE,Jurong East,9,0.4091
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,NV,Novena,1,0.0455
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,OUTSIDE,Outside planning polygons,33690,1531.3636
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,RC,Rochor,6,0.2727
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,SK,Sungei Kadut,350,15.9091
+2026-10,weekday,22,OUTSIDE,Outside planning polygons,WD,Woodlands,368390,16745.0000
+2026-10,weekday,22,PG,Punggol,AM,Ang Mo Kio,7362,334.6364
+2026-10,weekday,22,PG,Punggol,BD,Bedok,5437,247.1364
+2026-10,weekday,22,PG,Punggol,BS,Bishan,867,39.4091
+2026-10,weekday,22,PG,Punggol,CH,Changi,79464,3612.0000
+2026-10,weekday,22,PG,Punggol,DT,Downtown Core,5426,246.6364
+2026-10,weekday,22,PG,Punggol,GL,Geylang,4591,208.6818
+2026-10,weekday,22,PG,Punggol,HG,Hougang,57299,2604.5000
+2026-10,weekday,22,PG,Punggol,KL,Kallang,243,11.0455
+2026-10,weekday,22,PG,Punggol,MD,Mandai,1,0.0455
+2026-10,weekday,22,PG,Punggol,MP,Marine Parade,565,25.6818
+2026-10,weekday,22,PG,Punggol,MU,Museum,132,6.0000
+2026-10,weekday,22,PG,Punggol,NT,Newton,37,1.6818
+2026-10,weekday,22,PG,Punggol,NV,Novena,20,0.9091
+2026-10,weekday,22,PG,Punggol,OR,Orchard,200,9.0909
+2026-10,weekday,22,PG,Punggol,PG,Punggol,1099691,49985.9545
+2026-10,weekday,22,PG,Punggol,PL,Paya Lebar,3,0.1364
+2026-10,weekday,22,PG,Punggol,PR,Pasir Ris,141173,6416.9545
+2026-10,weekday,22,PG,Punggol,SB,Sembawang,1730,78.6364
+2026-10,weekday,22,PG,Punggol,SE,Sengkang,164657,7484.4091
+2026-10,weekday,22,PG,Punggol,SG,Serangoon,3902,177.3636
+2026-10,weekday,22,PG,Punggol,SL,Seletar,22379,1017.2273
+2026-10,weekday,22,PG,Punggol,TM,Tampines,246984,11226.5455
+2026-10,weekday,22,PG,Punggol,TP,Toa Payoh,3319,150.8636
+2026-10,weekday,22,PG,Punggol,WD,Woodlands,3,0.1364
+2026-10,weekday,22,PG,Punggol,YS,Yishun,62537,2842.5909
+2026-10,weekday,22,PL,Paya Lebar,AM,Ang Mo Kio,2780,126.3636
+2026-10,weekday,22,PL,Paya Lebar,BD,Bedok,14389,654.0455
+2026-10,weekday,22,PL,Paya Lebar,GL,Geylang,18635,847.0455
+2026-10,weekday,22,PL,Paya Lebar,HG,Hougang,33628,1528.5455
+2026-10,weekday,22,PL,Paya Lebar,KL,Kallang,1726,78.4545
+2026-10,weekday,22,PL,Paya Lebar,NV,Novena,505,22.9545
+2026-10,weekday,22,PL,Paya Lebar,PG,Punggol,19658,893.5455
+2026-10,weekday,22,PL,Paya Lebar,PL,Paya Lebar,19984,908.3636
+2026-10,weekday,22,PL,Paya Lebar,PR,Pasir Ris,27464,1248.3636
+2026-10,weekday,22,PL,Paya Lebar,SE,Sengkang,37981,1726.4091
+2026-10,weekday,22,PL,Paya Lebar,SG,Serangoon,1068,48.5455
+2026-10,weekday,22,PL,Paya Lebar,SL,Seletar,3976,180.7273
+2026-10,weekday,22,PL,Paya Lebar,TM,Tampines,31569,1434.9545
+2026-10,weekday,22,PL,Paya Lebar,TP,Toa Payoh,5960,270.9091
+2026-10,weekday,22,PL,Paya Lebar,WD,Woodlands,26313,1196.0455
+2026-10,weekday,22,PN,Pioneer,BK,Bukit Batok,20,0.9091
+2026-10,weekday,22,PN,Pioneer,BL,Boon Lay,2181,99.1364
+2026-10,weekday,22,PN,Pioneer,BP,Bukit Panjang,1139,51.7727
+2026-10,weekday,22,PN,Pioneer,CK,Choa Chu Kang,2863,130.1364
+2026-10,weekday,22,PN,Pioneer,CL,Clementi,243,11.0455
+2026-10,weekday,22,PN,Pioneer,JE,Jurong East,636,28.9091
+2026-10,weekday,22,PN,Pioneer,JW,Jurong West,103403,4700.1364
+2026-10,weekday,22,PN,Pioneer,PN,Pioneer,352436,16019.8182
+2026-10,weekday,22,PN,Pioneer,TS,Tuas,49767,2262.1364
+2026-10,weekday,22,PN,Pioneer,WC,Western Water Catchment,7,0.3182
+2026-10,weekday,22,PR,Pasir Ris,AM,Ang Mo Kio,7193,326.9545
+2026-10,weekday,22,PR,Pasir Ris,BD,Bedok,43807,1991.2273
+2026-10,weekday,22,PR,Pasir Ris,BM,Bukit Merah,320,14.5455
+2026-10,weekday,22,PR,Pasir Ris,BS,Bishan,3309,150.4091
+2026-10,weekday,22,PR,Pasir Ris,CH,Changi,138986,6317.5455
+2026-10,weekday,22,PR,Pasir Ris,DT,Downtown Core,2222,101.0000
+2026-10,weekday,22,PR,Pasir Ris,GL,Geylang,8645,392.9545
+2026-10,weekday,22,PR,Pasir Ris,HG,Hougang,71093,3231.5000
+2026-10,weekday,22,PR,Pasir Ris,KL,Kallang,693,31.5000
+2026-10,weekday,22,PR,Pasir Ris,MP,Marine Parade,2688,122.1818
+2026-10,weekday,22,PR,Pasir Ris,MU,Museum,166,7.5455
+2026-10,weekday,22,PR,Pasir Ris,NT,Newton,414,18.8182
+2026-10,weekday,22,PR,Pasir Ris,NV,Novena,2165,98.4091
+2026-10,weekday,22,PR,Pasir Ris,OR,Orchard,1642,74.6364
+2026-10,weekday,22,PR,Pasir Ris,OT,Outram,374,17.0000
+2026-10,weekday,22,PR,Pasir Ris,PG,Punggol,68387,3108.5000
+2026-10,weekday,22,PR,Pasir Ris,PL,Paya Lebar,2,0.0909
+2026-10,weekday,22,PR,Pasir Ris,PR,Pasir Ris,1722922,78314.6364
+2026-10,weekday,22,PR,Pasir Ris,RC,Rochor,73,3.3182
+2026-10,weekday,22,PR,Pasir Ris,RV,River Valley,54,2.4545
+2026-10,weekday,22,PR,Pasir Ris,SE,Sengkang,122908,5586.7273
+2026-10,weekday,22,PR,Pasir Ris,SG,Serangoon,17854,811.5455
+2026-10,weekday,22,PR,Pasir Ris,SL,Seletar,1564,71.0909
+2026-10,weekday,22,PR,Pasir Ris,SR,Singapore River,144,6.5455
+2026-10,weekday,22,PR,Pasir Ris,TM,Tampines,390922,17769.1818
+2026-10,weekday,22,PR,Pasir Ris,TP,Toa Payoh,4287,194.8636
+2026-10,weekday,22,PR,Pasir Ris,YS,Yishun,8919,405.4091
+2026-10,weekday,22,QT,Queenstown,AM,Ang Mo Kio,3060,139.0909
+2026-10,weekday,22,QT,Queenstown,BD,Bedok,6712,305.0909
+2026-10,weekday,22,QT,Queenstown,BK,Bukit Batok,49827,2264.8636
+2026-10,weekday,22,QT,Queenstown,BL,Boon Lay,719,32.6818
+2026-10,weekday,22,QT,Queenstown,BM,Bukit Merah,449097,20413.5000
+2026-10,weekday,22,QT,Queenstown,BP,Bukit Panjang,8867,403.0455
+2026-10,weekday,22,QT,Queenstown,BS,Bishan,7568,344.0000
+2026-10,weekday,22,QT,Queenstown,BT,Bukit Timah,179735,8169.7727
+2026-10,weekday,22,QT,Queenstown,CC,Central Water Catchment,3539,160.8636
+2026-10,weekday,22,QT,Queenstown,CK,Choa Chu Kang,3075,139.7727
+2026-10,weekday,22,QT,Queenstown,CL,Clementi,438814,19946.0909
+2026-10,weekday,22,QT,Queenstown,DT,Downtown Core,26699,1213.5909
+2026-10,weekday,22,QT,Queenstown,GL,Geylang,10209,464.0455
+2026-10,weekday,22,QT,Queenstown,HG,Hougang,3783,171.9545
+2026-10,weekday,22,QT,Queenstown,JE,Jurong East,74661,3393.6818
+2026-10,weekday,22,QT,Queenstown,JW,Jurong West,23055,1047.9545
+2026-10,weekday,22,QT,Queenstown,KL,Kallang,8855,402.5000
+2026-10,weekday,22,QT,Queenstown,MP,Marine Parade,2112,96.0000
+2026-10,weekday,22,QT,Queenstown,MU,Museum,20286,922.0909
+2026-10,weekday,22,QT,Queenstown,NT,Newton,814,37.0000
+2026-10,weekday,22,QT,Queenstown,NV,Novena,15898,722.6364
+2026-10,weekday,22,QT,Queenstown,OR,Orchard,70179,3189.9545
+2026-10,weekday,22,QT,Queenstown,OT,Outram,23365,1062.0455
+2026-10,weekday,22,QT,Queenstown,QT,Queenstown,1489615,67709.7727
+2026-10,weekday,22,QT,Queenstown,RC,Rochor,9497,431.6818
+2026-10,weekday,22,QT,Queenstown,RV,River Valley,4561,207.3182
+2026-10,weekday,22,QT,Queenstown,SG,Serangoon,2395,108.8636
+2026-10,weekday,22,QT,Queenstown,SI,Southern Islands,81,3.6818
+2026-10,weekday,22,QT,Queenstown,SK,Sungei Kadut,439,19.9545
+2026-10,weekday,22,QT,Queenstown,SR,Singapore River,17748,806.7273
+2026-10,weekday,22,QT,Queenstown,TH,Tengah,6869,312.2273
+2026-10,weekday,22,QT,Queenstown,TM,Tampines,407,18.5000
+2026-10,weekday,22,QT,Queenstown,TN,Tanglin,45117,2050.7727
+2026-10,weekday,22,QT,Queenstown,TP,Toa Payoh,9768,444.0000
+2026-10,weekday,22,QT,Queenstown,WD,Woodlands,2153,97.8636
+2026-10,weekday,22,QT,Queenstown,YS,Yishun,3075,139.7727
+2026-10,weekday,22,RC,Rochor,AM,Ang Mo Kio,18851,856.8636
+2026-10,weekday,22,RC,Rochor,BD,Bedok,42398,1927.1818
+2026-10,weekday,22,RC,Rochor,BK,Bukit Batok,1488,67.6364
+2026-10,weekday,22,RC,Rochor,BM,Bukit Merah,37528,1705.8182
+2026-10,weekday,22,RC,Rochor,BP,Bukit Panjang,18953,861.5000
+2026-10,weekday,22,RC,Rochor,BS,Bishan,9924,451.0909
+2026-10,weekday,22,RC,Rochor,BT,Bukit Timah,6541,297.3182
+2026-10,weekday,22,RC,Rochor,CC,Central Water Catchment,1074,48.8182
+2026-10,weekday,22,RC,Rochor,CH,Changi,156,7.0909
+2026-10,weekday,22,RC,Rochor,CK,Choa Chu Kang,4016,182.5455
+2026-10,weekday,22,RC,Rochor,CL,Clementi,2525,114.7727
+2026-10,weekday,22,RC,Rochor,DT,Downtown Core,64719,2941.7727
+2026-10,weekday,22,RC,Rochor,GL,Geylang,80220,3646.3636
+2026-10,weekday,22,RC,Rochor,HG,Hougang,11019,500.8636
+2026-10,weekday,22,RC,Rochor,JE,Jurong East,201,9.1364
+2026-10,weekday,22,RC,Rochor,KL,Kallang,199586,9072.0909
+2026-10,weekday,22,RC,Rochor,MD,Mandai,1650,75.0000
+2026-10,weekday,22,RC,Rochor,MP,Marine Parade,24862,1130.0909
+2026-10,weekday,22,RC,Rochor,MU,Museum,18785,853.8636
+2026-10,weekday,22,RC,Rochor,NT,Newton,23031,1046.8636
+2026-10,weekday,22,RC,Rochor,NV,Novena,68438,3110.8182
+2026-10,weekday,22,RC,Rochor,OR,Orchard,12660,575.4545
+2026-10,weekday,22,RC,Rochor,OT,Outram,17862,811.9091
+2026-10,weekday,22,RC,Rochor,PR,Pasir Ris,1252,56.9091
+2026-10,weekday,22,RC,Rochor,QT,Queenstown,6216,282.5455
+2026-10,weekday,22,RC,Rochor,RC,Rochor,106957,4861.6818
+2026-10,weekday,22,RC,Rochor,RV,River Valley,10047,456.6818
+2026-10,weekday,22,RC,Rochor,SB,Sembawang,2667,121.2273
+2026-10,weekday,22,RC,Rochor,SE,Sengkang,1412,64.1818
+2026-10,weekday,22,RC,Rochor,SG,Serangoon,10669,484.9545
+2026-10,weekday,22,RC,Rochor,SK,Sungei Kadut,4781,217.3182
+2026-10,weekday,22,RC,Rochor,SR,Singapore River,10829,492.2273
+2026-10,weekday,22,RC,Rochor,TM,Tampines,19035,865.2273
+2026-10,weekday,22,RC,Rochor,TN,Tanglin,10694,486.0909
+2026-10,weekday,22,RC,Rochor,TP,Toa Payoh,36302,1650.0909
+2026-10,weekday,22,RC,Rochor,WD,Woodlands,10586,481.1818
+2026-10,weekday,22,RC,Rochor,YS,Yishun,26753,1216.0455
+2026-10,weekday,22,RV,River Valley,BD,Bedok,788,35.8182
+2026-10,weekday,22,RV,River Valley,BK,Bukit Batok,3851,175.0455
+2026-10,weekday,22,RV,River Valley,BM,Bukit Merah,69258,3148.0909
+2026-10,weekday,22,RV,River Valley,BS,Bishan,883,40.1364
+2026-10,weekday,22,RV,River Valley,BT,Bukit Timah,17977,817.1364
+2026-10,weekday,22,RV,River Valley,CH,Changi,75,3.4091
+2026-10,weekday,22,RV,River Valley,CL,Clementi,8760,398.1818
+2026-10,weekday,22,RV,River Valley,DT,Downtown Core,6739,306.3182
+2026-10,weekday,22,RV,River Valley,GL,Geylang,1031,46.8636
+2026-10,weekday,22,RV,River Valley,JE,Jurong East,660,30.0000
+2026-10,weekday,22,RV,River Valley,JW,Jurong West,749,34.0455
+2026-10,weekday,22,RV,River Valley,KL,Kallang,3377,153.5000
+2026-10,weekday,22,RV,River Valley,MP,Marine Parade,436,19.8182
+2026-10,weekday,22,RV,River Valley,MU,Museum,26836,1219.8182
+2026-10,weekday,22,RV,River Valley,NT,Newton,2761,125.5000
+2026-10,weekday,22,RV,River Valley,NV,Novena,2844,129.2727
+2026-10,weekday,22,RV,River Valley,OR,Orchard,7514,341.5455
+2026-10,weekday,22,RV,River Valley,OT,Outram,5289,240.4091
+2026-10,weekday,22,RV,River Valley,PR,Pasir Ris,43,1.9545
+2026-10,weekday,22,RV,River Valley,QT,Queenstown,22090,1004.0909
+2026-10,weekday,22,RV,River Valley,RC,Rochor,6784,308.3636
+2026-10,weekday,22,RV,River Valley,RV,River Valley,15290,695.0000
+2026-10,weekday,22,RV,River Valley,SR,Singapore River,16765,762.0455
+2026-10,weekday,22,RV,River Valley,TM,Tampines,132,6.0000
+2026-10,weekday,22,RV,River Valley,TN,Tanglin,29365,1334.7727
+2026-10,weekday,22,RV,River Valley,TP,Toa Payoh,400,18.1818
+2026-10,weekday,22,SB,Sembawang,AM,Ang Mo Kio,5678,258.0909
+2026-10,weekday,22,SB,Sembawang,BM,Bukit Merah,131,5.9545
+2026-10,weekday,22,SB,Sembawang,BS,Bishan,3110,141.3636
+2026-10,weekday,22,SB,Sembawang,CH,Changi,7463,339.2273
+2026-10,weekday,22,SB,Sembawang,DT,Downtown Core,1879,85.4091
+2026-10,weekday,22,SB,Sembawang,KL,Kallang,1121,50.9545
+2026-10,weekday,22,SB,Sembawang,MD,Mandai,1,0.0455
+2026-10,weekday,22,SB,Sembawang,MU,Museum,969,44.0455
+2026-10,weekday,22,SB,Sembawang,NT,Newton,33,1.5000
+2026-10,weekday,22,SB,Sembawang,NV,Novena,749,34.0455
+2026-10,weekday,22,SB,Sembawang,OR,Orchard,232,10.5455
+2026-10,weekday,22,SB,Sembawang,PG,Punggol,5770,262.2727
+2026-10,weekday,22,SB,Sembawang,RC,Rochor,1985,90.2273
+2026-10,weekday,22,SB,Sembawang,SB,Sembawang,1184868,53857.6364
+2026-10,weekday,22,SB,Sembawang,SE,Sengkang,1731,78.6818
+2026-10,weekday,22,SB,Sembawang,SL,Seletar,1604,72.9091
+2026-10,weekday,22,SB,Sembawang,SR,Singapore River,2,0.0909
+2026-10,weekday,22,SB,Sembawang,TM,Tampines,1722,78.2727
+2026-10,weekday,22,SB,Sembawang,TP,Toa Payoh,923,41.9545
+2026-10,weekday,22,SB,Sembawang,WD,Woodlands,274914,12496.0909
+2026-10,weekday,22,SB,Sembawang,YS,Yishun,299848,13629.4545
+2026-10,weekday,22,SE,Sengkang,AM,Ang Mo Kio,145611,6618.6818
+2026-10,weekday,22,SE,Sengkang,BD,Bedok,25151,1143.2273
+2026-10,weekday,22,SE,Sengkang,BM,Bukit Merah,188,8.5455
+2026-10,weekday,22,SE,Sengkang,BS,Bishan,18765,852.9545
+2026-10,weekday,22,SE,Sengkang,BT,Bukit Timah,105,4.7727
+2026-10,weekday,22,SE,Sengkang,CH,Changi,53606,2436.6364
+2026-10,weekday,22,SE,Sengkang,CL,Clementi,287,13.0455
+2026-10,weekday,22,SE,Sengkang,DT,Downtown Core,26206,1191.1818
+2026-10,weekday,22,SE,Sengkang,GL,Geylang,15808,718.5455
+2026-10,weekday,22,SE,Sengkang,HG,Hougang,469414,21337.0000
+2026-10,weekday,22,SE,Sengkang,KL,Kallang,593,26.9545
+2026-10,weekday,22,SE,Sengkang,MD,Mandai,3188,144.9091
+2026-10,weekday,22,SE,Sengkang,MP,Marine Parade,1469,66.7727
+2026-10,weekday,22,SE,Sengkang,MU,Museum,475,21.5909
+2026-10,weekday,22,SE,Sengkang,NT,Newton,367,16.6818
+2026-10,weekday,22,SE,Sengkang,NV,Novena,1175,53.4091
+2026-10,weekday,22,SE,Sengkang,OR,Orchard,1485,67.5000
+2026-10,weekday,22,SE,Sengkang,OT,Outram,51,2.3182
+2026-10,weekday,22,SE,Sengkang,PG,Punggol,297393,13517.8636
+2026-10,weekday,22,SE,Sengkang,PL,Paya Lebar,18,0.8182
+2026-10,weekday,22,SE,Sengkang,PR,Pasir Ris,59557,2707.1364
+2026-10,weekday,22,SE,Sengkang,RC,Rochor,75,3.4091
+2026-10,weekday,22,SE,Sengkang,SB,Sembawang,2222,101.0000
+2026-10,weekday,22,SE,Sengkang,SE,Sengkang,1609898,73177.1818
+2026-10,weekday,22,SE,Sengkang,SG,Serangoon,77984,3544.7273
+2026-10,weekday,22,SE,Sengkang,SL,Seletar,42104,1913.8182
+2026-10,weekday,22,SE,Sengkang,SR,Singapore River,12,0.5455
+2026-10,weekday,22,SE,Sengkang,TM,Tampines,60098,2731.7273
+2026-10,weekday,22,SE,Sengkang,TN,Tanglin,48,2.1818
+2026-10,weekday,22,SE,Sengkang,TP,Toa Payoh,9184,417.4545
+2026-10,weekday,22,SE,Sengkang,WD,Woodlands,136253,6193.3182
+2026-10,weekday,22,SE,Sengkang,YS,Yishun,156627,7119.4091
+2026-10,weekday,22,SG,Serangoon,AM,Ang Mo Kio,402270,18285.0000
+2026-10,weekday,22,SG,Serangoon,BD,Bedok,30860,1402.7273
+2026-10,weekday,22,SG,Serangoon,BK,Bukit Batok,2942,133.7273
+2026-10,weekday,22,SG,Serangoon,BM,Bukit Merah,1404,63.8182
+2026-10,weekday,22,SG,Serangoon,BS,Bishan,53384,2426.5455
+2026-10,weekday,22,SG,Serangoon,BT,Bukit Timah,4700,213.6364
+2026-10,weekday,22,SG,Serangoon,CC,Central Water Catchment,565,25.6818
+2026-10,weekday,22,SG,Serangoon,CH,Changi,1946,88.4545
+2026-10,weekday,22,SG,Serangoon,CL,Clementi,1032,46.9091
+2026-10,weekday,22,SG,Serangoon,DT,Downtown Core,8996,408.9091
+2026-10,weekday,22,SG,Serangoon,GL,Geylang,53374,2426.0909
+2026-10,weekday,22,SG,Serangoon,HG,Hougang,513149,23324.9545
+2026-10,weekday,22,SG,Serangoon,JE,Jurong East,815,37.0455
+2026-10,weekday,22,SG,Serangoon,KL,Kallang,21435,974.3182
+2026-10,weekday,22,SG,Serangoon,MP,Marine Parade,2639,119.9545
+2026-10,weekday,22,SG,Serangoon,MU,Museum,2769,125.8636
+2026-10,weekday,22,SG,Serangoon,NT,Newton,206,9.3636
+2026-10,weekday,22,SG,Serangoon,NV,Novena,5350,243.1818
+2026-10,weekday,22,SG,Serangoon,OR,Orchard,1576,71.6364
+2026-10,weekday,22,SG,Serangoon,OT,Outram,926,42.0909
+2026-10,weekday,22,SG,Serangoon,PG,Punggol,15819,719.0455
+2026-10,weekday,22,SG,Serangoon,PL,Paya Lebar,1343,61.0455
+2026-10,weekday,22,SG,Serangoon,PR,Pasir Ris,21166,962.0909
+2026-10,weekday,22,SG,Serangoon,QT,Queenstown,1527,69.4091
+2026-10,weekday,22,SG,Serangoon,RC,Rochor,4623,210.1364
+2026-10,weekday,22,SG,Serangoon,RV,River Valley,440,20.0000
+2026-10,weekday,22,SG,Serangoon,SE,Sengkang,109067,4957.5909
+2026-10,weekday,22,SG,Serangoon,SG,Serangoon,958772,43580.5455
+2026-10,weekday,22,SG,Serangoon,SL,Seletar,9586,435.7273
+2026-10,weekday,22,SG,Serangoon,SR,Singapore River,168,7.6364
+2026-10,weekday,22,SG,Serangoon,TM,Tampines,34728,1578.5455
+2026-10,weekday,22,SG,Serangoon,TN,Tanglin,2005,91.1364
+2026-10,weekday,22,SG,Serangoon,TP,Toa Payoh,97506,4432.0909
+2026-10,weekday,22,SG,Serangoon,YS,Yishun,29830,1355.9091
+2026-10,weekday,22,SI,Southern Islands,BM,Bukit Merah,5304,241.0909
+2026-10,weekday,22,SI,Southern Islands,MU,Museum,109,4.9545
+2026-10,weekday,22,SI,Southern Islands,OR,Orchard,693,31.5000
+2026-10,weekday,22,SI,Southern Islands,QT,Queenstown,30,1.3636
+2026-10,weekday,22,SI,Southern Islands,RV,River Valley,633,28.7727
+2026-10,weekday,22,SI,Southern Islands,SI,Southern Islands,865,39.3182
+2026-10,weekday,22,SI,Southern Islands,SR,Singapore River,770,35.0000
+2026-10,weekday,22,SI,Southern Islands,TN,Tanglin,109,4.9545
+2026-10,weekday,22,SK,Sungei Kadut,BK,Bukit Batok,4830,219.5455
+2026-10,weekday,22,SK,Sungei Kadut,BL,Boon Lay,88,4.0000
+2026-10,weekday,22,SK,Sungei Kadut,BM,Bukit Merah,1288,58.5455
+2026-10,weekday,22,SK,Sungei Kadut,BP,Bukit Panjang,55480,2521.8182
+2026-10,weekday,22,SK,Sungei Kadut,BT,Bukit Timah,4850,220.4545
+2026-10,weekday,22,SK,Sungei Kadut,CC,Central Water Catchment,4805,218.4091
+2026-10,weekday,22,SK,Sungei Kadut,CK,Choa Chu Kang,18951,861.4091
+2026-10,weekday,22,SK,Sungei Kadut,DT,Downtown Core,1034,47.0000
+2026-10,weekday,22,SK,Sungei Kadut,JE,Jurong East,2180,99.0909
+2026-10,weekday,22,SK,Sungei Kadut,JW,Jurong West,215,9.7727
+2026-10,weekday,22,SK,Sungei Kadut,KL,Kallang,355,16.1364
+2026-10,weekday,22,SK,Sungei Kadut,LK,Lim Chu Kang,1345,61.1364
+2026-10,weekday,22,SK,Sungei Kadut,MD,Mandai,919,41.7727
+2026-10,weekday,22,SK,Sungei Kadut,MU,Museum,4,0.1818
+2026-10,weekday,22,SK,Sungei Kadut,NV,Novena,1812,82.3636
+2026-10,weekday,22,SK,Sungei Kadut,OT,Outram,92,4.1818
+2026-10,weekday,22,SK,Sungei Kadut,OUTSIDE,Outside planning polygons,91,4.1364
+2026-10,weekday,22,SK,Sungei Kadut,QT,Queenstown,510,23.1818
+2026-10,weekday,22,SK,Sungei Kadut,RC,Rochor,3449,156.7727
+2026-10,weekday,22,SK,Sungei Kadut,SK,Sungei Kadut,162096,7368.0000
+2026-10,weekday,22,SK,Sungei Kadut,SR,Singapore River,49,2.2273
+2026-10,weekday,22,SK,Sungei Kadut,TN,Tanglin,447,20.3182
+2026-10,weekday,22,SK,Sungei Kadut,WD,Woodlands,252714,11487.0000
+2026-10,weekday,22,SL,Seletar,AM,Ang Mo Kio,6928,314.9091
+2026-10,weekday,22,SL,Seletar,BD,Bedok,1944,88.3636
+2026-10,weekday,22,SL,Seletar,CH,Changi,8833,401.5000
+2026-10,weekday,22,SL,Seletar,HG,Hougang,4355,197.9545
+2026-10,weekday,22,SL,Seletar,MD,Mandai,123,5.5909
+2026-10,weekday,22,SL,Seletar,PG,Punggol,31911,1450.5000
+2026-10,weekday,22,SL,Seletar,PR,Pasir Ris,1499,68.1364
+2026-10,weekday,22,SL,Seletar,SB,Sembawang,1295,58.8636
+2026-10,weekday,22,SL,Seletar,SE,Sengkang,35510,1614.0909
+2026-10,weekday,22,SL,Seletar,SG,Serangoon,3592,163.2727
+2026-10,weekday,22,SL,Seletar,SL,Seletar,28928,1314.9091
+2026-10,weekday,22,SL,Seletar,TM,Tampines,13849,629.5000
+2026-10,weekday,22,SL,Seletar,WD,Woodlands,16628,755.8182
+2026-10,weekday,22,SL,Seletar,YS,Yishun,28009,1273.1364
+2026-10,weekday,22,SR,Singapore River,AM,Ang Mo Kio,1644,74.7273
+2026-10,weekday,22,SR,Singapore River,BD,Bedok,5169,234.9545
+2026-10,weekday,22,SR,Singapore River,BK,Bukit Batok,1680,76.3636
+2026-10,weekday,22,SR,Singapore River,BM,Bukit Merah,61202,2781.9091
+2026-10,weekday,22,SR,Singapore River,BP,Bukit Panjang,3344,152.0000
+2026-10,weekday,22,SR,Singapore River,BS,Bishan,1710,77.7273
+2026-10,weekday,22,SR,Singapore River,BT,Bukit Timah,1428,64.9091
+2026-10,weekday,22,SR,Singapore River,CC,Central Water Catchment,50,2.2727
+2026-10,weekday,22,SR,Singapore River,CH,Changi,72,3.2727
+2026-10,weekday,22,SR,Singapore River,CK,Choa Chu Kang,2200,100.0000
+2026-10,weekday,22,SR,Singapore River,CL,Clementi,1874,85.1818
+2026-10,weekday,22,SR,Singapore River,DT,Downtown Core,23847,1083.9545
+2026-10,weekday,22,SR,Singapore River,GL,Geylang,18428,837.6364
+2026-10,weekday,22,SR,Singapore River,HG,Hougang,1928,87.6364
+2026-10,weekday,22,SR,Singapore River,JE,Jurong East,403,18.3182
+2026-10,weekday,22,SR,Singapore River,JW,Jurong West,447,20.3182
+2026-10,weekday,22,SR,Singapore River,KL,Kallang,16804,763.8182
+2026-10,weekday,22,SR,Singapore River,MP,Marine Parade,1716,78.0000
+2026-10,weekday,22,SR,Singapore River,MU,Museum,26470,1203.1818
+2026-10,weekday,22,SR,Singapore River,NT,Newton,1651,75.0455
+2026-10,weekday,22,SR,Singapore River,NV,Novena,6281,285.5000
+2026-10,weekday,22,SR,Singapore River,OR,Orchard,21272,966.9091
+2026-10,weekday,22,SR,Singapore River,OT,Outram,20749,943.1364
+2026-10,weekday,22,SR,Singapore River,PR,Pasir Ris,415,18.8636
+2026-10,weekday,22,SR,Singapore River,QT,Queenstown,7403,336.5000
+2026-10,weekday,22,SR,Singapore River,RC,Rochor,23324,1060.1818
+2026-10,weekday,22,SR,Singapore River,RV,River Valley,20882,949.1818
+2026-10,weekday,22,SR,Singapore River,SE,Sengkang,201,9.1364
+2026-10,weekday,22,SR,Singapore River,SG,Serangoon,804,36.5455
+2026-10,weekday,22,SR,Singapore River,SI,Southern Islands,1432,65.0909
+2026-10,weekday,22,SR,Singapore River,SK,Sungei Kadut,12,0.5455
+2026-10,weekday,22,SR,Singapore River,SR,Singapore River,22044,1002.0000
+2026-10,weekday,22,SR,Singapore River,TM,Tampines,622,28.2727
+2026-10,weekday,22,SR,Singapore River,TN,Tanglin,11704,532.0000
+2026-10,weekday,22,SR,Singapore River,TP,Toa Payoh,2391,108.6818
+2026-10,weekday,22,SR,Singapore River,WD,Woodlands,35,1.5909
+2026-10,weekday,22,SR,Singapore River,YS,Yishun,825,37.5000
+2026-10,weekday,22,SV,Straits View,DT,Downtown Core,2087,94.8636
+2026-10,weekday,22,SV,Straits View,SV,Straits View,5920,269.0909
+2026-10,weekday,22,TH,Tengah,BK,Bukit Batok,129216,5873.4545
+2026-10,weekday,22,TH,Tengah,BM,Bukit Merah,4140,188.1818
+2026-10,weekday,22,TH,Tengah,BP,Bukit Panjang,28989,1317.6818
+2026-10,weekday,22,TH,Tengah,BS,Bishan,22,1.0000
+2026-10,weekday,22,TH,Tengah,BT,Bukit Timah,19731,896.8636
+2026-10,weekday,22,TH,Tengah,CC,Central Water Catchment,35,1.5909
+2026-10,weekday,22,TH,Tengah,CK,Choa Chu Kang,33826,1537.5455
+2026-10,weekday,22,TH,Tengah,CL,Clementi,1672,76.0000
+2026-10,weekday,22,TH,Tengah,DT,Downtown Core,11376,517.0909
+2026-10,weekday,22,TH,Tengah,JE,Jurong East,85532,3887.8182
+2026-10,weekday,22,TH,Tengah,JW,Jurong West,10512,477.8182
+2026-10,weekday,22,TH,Tengah,LK,Lim Chu Kang,18,0.8182
+2026-10,weekday,22,TH,Tengah,MU,Museum,8,0.3636
+2026-10,weekday,22,TH,Tengah,OR,Orchard,141,6.4091
+2026-10,weekday,22,TH,Tengah,OT,Outram,4,0.1818
+2026-10,weekday,22,TH,Tengah,QT,Queenstown,3137,142.5909
+2026-10,weekday,22,TH,Tengah,SG,Serangoon,63,2.8636
+2026-10,weekday,22,TH,Tengah,SK,Sungei Kadut,2082,94.6364
+2026-10,weekday,22,TH,Tengah,SR,Singapore River,3,0.1364
+2026-10,weekday,22,TH,Tengah,TH,Tengah,61790,2808.6364
+2026-10,weekday,22,TH,Tengah,TN,Tanglin,276,12.5455
+2026-10,weekday,22,TH,Tengah,TP,Toa Payoh,343,15.5909
+2026-10,weekday,22,TH,Tengah,WC,Western Water Catchment,1300,59.0909
+2026-10,weekday,22,TH,Tengah,WD,Woodlands,4891,222.3182
+2026-10,weekday,22,TM,Tampines,AM,Ang Mo Kio,6263,284.6818
+2026-10,weekday,22,TM,Tampines,BD,Bedok,594096,27004.3636
+2026-10,weekday,22,TM,Tampines,BK,Bukit Batok,143,6.5000
+2026-10,weekday,22,TM,Tampines,BM,Bukit Merah,1816,82.5455
+2026-10,weekday,22,TM,Tampines,BS,Bishan,1086,49.3636
+2026-10,weekday,22,TM,Tampines,BT,Bukit Timah,159,7.2273
+2026-10,weekday,22,TM,Tampines,CH,Changi,256075,11639.7727
+2026-10,weekday,22,TM,Tampines,CK,Choa Chu Kang,376,17.0909
+2026-10,weekday,22,TM,Tampines,DT,Downtown Core,5708,259.4545
+2026-10,weekday,22,TM,Tampines,GL,Geylang,52516,2387.0909
+2026-10,weekday,22,TM,Tampines,HG,Hougang,38872,1766.9091
+2026-10,weekday,22,TM,Tampines,KL,Kallang,30151,1370.5000
+2026-10,weekday,22,TM,Tampines,MD,Mandai,2970,135.0000
+2026-10,weekday,22,TM,Tampines,MP,Marine Parade,28497,1295.3182
+2026-10,weekday,22,TM,Tampines,MU,Museum,1060,48.1818
+2026-10,weekday,22,TM,Tampines,NT,Newton,1766,80.2727
+2026-10,weekday,22,TM,Tampines,NV,Novena,16570,753.1818
+2026-10,weekday,22,TM,Tampines,OR,Orchard,9347,424.8636
+2026-10,weekday,22,TM,Tampines,OT,Outram,590,26.8182
+2026-10,weekday,22,TM,Tampines,PG,Punggol,87388,3972.1818
+2026-10,weekday,22,TM,Tampines,PL,Paya Lebar,83654,3802.4545
+2026-10,weekday,22,TM,Tampines,PR,Pasir Ris,436843,19856.5000
+2026-10,weekday,22,TM,Tampines,QT,Queenstown,398,18.0909
+2026-10,weekday,22,TM,Tampines,RC,Rochor,12871,585.0455
+2026-10,weekday,22,TM,Tampines,RV,River Valley,232,10.5455
+2026-10,weekday,22,TM,Tampines,SE,Sengkang,162472,7385.0909
+2026-10,weekday,22,TM,Tampines,SG,Serangoon,6085,276.5909
+2026-10,weekday,22,TM,Tampines,SL,Seletar,11111,505.0455
+2026-10,weekday,22,TM,Tampines,SR,Singapore River,448,20.3636
+2026-10,weekday,22,TM,Tampines,TM,Tampines,3825744,173897.4545
+2026-10,weekday,22,TM,Tampines,TN,Tanglin,129,5.8636
+2026-10,weekday,22,TM,Tampines,TP,Toa Payoh,78439,3565.4091
+2026-10,weekday,22,TM,Tampines,WD,Woodlands,55255,2511.5909
+2026-10,weekday,22,TM,Tampines,YS,Yishun,73257,3329.8636
+2026-10,weekday,22,TN,Tanglin,AM,Ang Mo Kio,938,42.6364
+2026-10,weekday,22,TN,Tanglin,BD,Bedok,1681,76.4091
+2026-10,weekday,22,TN,Tanglin,BK,Bukit Batok,5273,239.6818
+2026-10,weekday,22,TN,Tanglin,BL,Boon Lay,107,4.8636
+2026-10,weekday,22,TN,Tanglin,BM,Bukit Merah,66888,3040.3636
+2026-10,weekday,22,TN,Tanglin,BP,Bukit Panjang,36764,1671.0909
+2026-10,weekday,22,TN,Tanglin,BS,Bishan,1109,50.4091
+2026-10,weekday,22,TN,Tanglin,BT,Bukit Timah,68618,3119.0000
+2026-10,weekday,22,TN,Tanglin,CC,Central Water Catchment,155,7.0455
+2026-10,weekday,22,TN,Tanglin,CH,Changi,391,17.7727
+2026-10,weekday,22,TN,Tanglin,CK,Choa Chu Kang,5251,238.6818
+2026-10,weekday,22,TN,Tanglin,CL,Clementi,11456,520.7273
+2026-10,weekday,22,TN,Tanglin,DT,Downtown Core,16677,758.0455
+2026-10,weekday,22,TN,Tanglin,GL,Geylang,2901,131.8636
+2026-10,weekday,22,TN,Tanglin,HG,Hougang,230,10.4545
+2026-10,weekday,22,TN,Tanglin,JE,Jurong East,1588,72.1818
+2026-10,weekday,22,TN,Tanglin,JW,Jurong West,1031,46.8636
+2026-10,weekday,22,TN,Tanglin,KL,Kallang,4499,204.5000
+2026-10,weekday,22,TN,Tanglin,MP,Marine Parade,523,23.7727
+2026-10,weekday,22,TN,Tanglin,MU,Museum,39331,1787.7727
+2026-10,weekday,22,TN,Tanglin,NT,Newton,4784,217.4545
+2026-10,weekday,22,TN,Tanglin,NV,Novena,9935,451.5909
+2026-10,weekday,22,TN,Tanglin,OR,Orchard,92274,4194.2727
+2026-10,weekday,22,TN,Tanglin,OT,Outram,7240,329.0909
+2026-10,weekday,22,TN,Tanglin,OUTSIDE,Outside planning polygons,1,0.0455
+2026-10,weekday,22,TN,Tanglin,PR,Pasir Ris,72,3.2727
+2026-10,weekday,22,TN,Tanglin,QT,Queenstown,65310,2968.6364
+2026-10,weekday,22,TN,Tanglin,RC,Rochor,6861,311.8636
+2026-10,weekday,22,TN,Tanglin,RV,River Valley,23201,1054.5909
+2026-10,weekday,22,TN,Tanglin,SG,Serangoon,1744,79.2727
+2026-10,weekday,22,TN,Tanglin,SI,Southern Islands,244,11.0909
+2026-10,weekday,22,TN,Tanglin,SK,Sungei Kadut,472,21.4545
+2026-10,weekday,22,TN,Tanglin,SR,Singapore River,6278,285.3636
+2026-10,weekday,22,TN,Tanglin,TM,Tampines,247,11.2273
+2026-10,weekday,22,TN,Tanglin,TN,Tanglin,110931,5042.3182
+2026-10,weekday,22,TN,Tanglin,TP,Toa Payoh,5673,257.8636
+2026-10,weekday,22,TN,Tanglin,WD,Woodlands,2191,99.5909
+2026-10,weekday,22,TP,Toa Payoh,AM,Ang Mo Kio,49708,2259.4545
+2026-10,weekday,22,TP,Toa Payoh,BD,Bedok,52771,2398.6818
+2026-10,weekday,22,TP,Toa Payoh,BK,Bukit Batok,15483,703.7727
+2026-10,weekday,22,TP,Toa Payoh,BM,Bukit Merah,14232,646.9091
+2026-10,weekday,22,TP,Toa Payoh,BP,Bukit Panjang,9,0.4091
+2026-10,weekday,22,TP,Toa Payoh,BS,Bishan,106795,4854.3182
+2026-10,weekday,22,TP,Toa Payoh,BT,Bukit Timah,11164,507.4545
+2026-10,weekday,22,TP,Toa Payoh,CC,Central Water Catchment,6584,299.2727
+2026-10,weekday,22,TP,Toa Payoh,CH,Changi,973,44.2273
+2026-10,weekday,22,TP,Toa Payoh,CL,Clementi,1987,90.3182
+2026-10,weekday,22,TP,Toa Payoh,DT,Downtown Core,17144,779.2727
+2026-10,weekday,22,TP,Toa Payoh,GL,Geylang,194200,8827.2727
+2026-10,weekday,22,TP,Toa Payoh,HG,Hougang,105329,4787.6818
+2026-10,weekday,22,TP,Toa Payoh,JE,Jurong East,4322,196.4545
+2026-10,weekday,22,TP,Toa Payoh,JW,Jurong West,3361,152.7727
+2026-10,weekday,22,TP,Toa Payoh,KL,Kallang,191867,8721.2273
+2026-10,weekday,22,TP,Toa Payoh,MP,Marine Parade,9186,417.5455
+2026-10,weekday,22,TP,Toa Payoh,MU,Museum,1737,78.9545
+2026-10,weekday,22,TP,Toa Payoh,NT,Newton,1210,55.0000
+2026-10,weekday,22,TP,Toa Payoh,NV,Novena,203389,9244.9545
+2026-10,weekday,22,TP,Toa Payoh,OR,Orchard,6455,293.4091
+2026-10,weekday,22,TP,Toa Payoh,OT,Outram,4961,225.5000
+2026-10,weekday,22,TP,Toa Payoh,PG,Punggol,2996,136.1818
+2026-10,weekday,22,TP,Toa Payoh,PL,Paya Lebar,9578,435.3636
+2026-10,weekday,22,TP,Toa Payoh,PR,Pasir Ris,3087,140.3182
+2026-10,weekday,22,TP,Toa Payoh,QT,Queenstown,8844,402.0000
+2026-10,weekday,22,TP,Toa Payoh,RC,Rochor,28245,1283.8636
+2026-10,weekday,22,TP,Toa Payoh,RV,River Valley,1803,81.9545
+2026-10,weekday,22,TP,Toa Payoh,SE,Sengkang,14150,643.1818
+2026-10,weekday,22,TP,Toa Payoh,SG,Serangoon,152075,6912.5000
+2026-10,weekday,22,TP,Toa Payoh,SR,Singapore River,1288,58.5455
+2026-10,weekday,22,TP,Toa Payoh,TM,Tampines,41349,1879.5000
+2026-10,weekday,22,TP,Toa Payoh,TN,Tanglin,11499,522.6818
+2026-10,weekday,22,TP,Toa Payoh,TP,Toa Payoh,1766784,80308.3636
+2026-10,weekday,22,TP,Toa Payoh,WD,Woodlands,29,1.3182
+2026-10,weekday,22,TP,Toa Payoh,YS,Yishun,1598,72.6364
+2026-10,weekday,22,TS,Tuas,JW,Jurong West,12752,579.6364
+2026-10,weekday,22,TS,Tuas,PN,Pioneer,20722,941.9091
+2026-10,weekday,22,TS,Tuas,TS,Tuas,380034,17274.2727
+2026-10,weekday,22,TS,Tuas,WC,Western Water Catchment,209,9.5000
+2026-10,weekday,22,WC,Western Water Catchment,BP,Bukit Panjang,10412,473.2727
+2026-10,weekday,22,WC,Western Water Catchment,CK,Choa Chu Kang,70998,3227.1818
+2026-10,weekday,22,WC,Western Water Catchment,JW,Jurong West,309297,14058.9545
+2026-10,weekday,22,WC,Western Water Catchment,LK,Lim Chu Kang,935,42.5000
+2026-10,weekday,22,WC,Western Water Catchment,PN,Pioneer,10949,497.6818
+2026-10,weekday,22,WC,Western Water Catchment,TH,Tengah,7,0.3182
+2026-10,weekday,22,WC,Western Water Catchment,WC,Western Water Catchment,31641,1438.2273
+2026-10,weekday,22,WD,Woodlands,AM,Ang Mo Kio,1200,54.5455
+2026-10,weekday,22,WD,Woodlands,BD,Bedok,12769,580.4091
+2026-10,weekday,22,WD,Woodlands,BK,Bukit Batok,20165,916.5909
+2026-10,weekday,22,WD,Woodlands,BL,Boon Lay,108,4.9091
+2026-10,weekday,22,WD,Woodlands,BM,Bukit Merah,2581,117.3182
+2026-10,weekday,22,WD,Woodlands,BP,Bukit Panjang,91783,4171.9545
+2026-10,weekday,22,WD,Woodlands,BT,Bukit Timah,5585,253.8636
+2026-10,weekday,22,WD,Woodlands,CH,Changi,5090,231.3636
+2026-10,weekday,22,WD,Woodlands,CK,Choa Chu Kang,260,11.8182
+2026-10,weekday,22,WD,Woodlands,CL,Clementi,687,31.2273
+2026-10,weekday,22,WD,Woodlands,DT,Downtown Core,6993,317.8636
+2026-10,weekday,22,WD,Woodlands,GL,Geylang,4309,195.8636
+2026-10,weekday,22,WD,Woodlands,HG,Hougang,15763,716.5000
+2026-10,weekday,22,WD,Woodlands,JE,Jurong East,5518,250.8182
+2026-10,weekday,22,WD,Woodlands,JW,Jurong West,2435,110.6818
+2026-10,weekday,22,WD,Woodlands,KL,Kallang,1344,61.0909
+2026-10,weekday,22,WD,Woodlands,LK,Lim Chu Kang,340,15.4545
+2026-10,weekday,22,WD,Woodlands,MD,Mandai,5,0.2273
+2026-10,weekday,22,WD,Woodlands,MP,Marine Parade,1198,54.4545
+2026-10,weekday,22,WD,Woodlands,MU,Museum,3884,176.5455
+2026-10,weekday,22,WD,Woodlands,NV,Novena,2962,134.6364
+2026-10,weekday,22,WD,Woodlands,OT,Outram,307,13.9545
+2026-10,weekday,22,WD,Woodlands,OUTSIDE,Outside planning polygons,482288,21922.1818
+2026-10,weekday,22,WD,Woodlands,PG,Punggol,47624,2164.7273
+2026-10,weekday,22,WD,Woodlands,QT,Queenstown,749,34.0455
+2026-10,weekday,22,WD,Woodlands,RC,Rochor,4309,195.8636
+2026-10,weekday,22,WD,Woodlands,SB,Sembawang,296379,13471.7727
+2026-10,weekday,22,WD,Woodlands,SE,Sengkang,87220,3964.5455
+2026-10,weekday,22,WD,Woodlands,SK,Sungei Kadut,281863,12811.9545
+2026-10,weekday,22,WD,Woodlands,SL,Seletar,17295,786.1364
+2026-10,weekday,22,WD,Woodlands,SR,Singapore River,84,3.8182
+2026-10,weekday,22,WD,Woodlands,TM,Tampines,76353,3470.5909
+2026-10,weekday,22,WD,Woodlands,TN,Tanglin,268,12.1818
+2026-10,weekday,22,WD,Woodlands,TP,Toa Payoh,5998,272.6364
+2026-10,weekday,22,WD,Woodlands,WD,Woodlands,4567995,207636.1364
+2026-10,weekday,22,WD,Woodlands,YS,Yishun,80322,3651.0000
+2026-10,weekday,22,YS,Yishun,AM,Ang Mo Kio,140099,6368.1364
+2026-10,weekday,22,YS,Yishun,BD,Bedok,8964,407.4545
+2026-10,weekday,22,YS,Yishun,BK,Bukit Batok,427,19.4091
+2026-10,weekday,22,YS,Yishun,BM,Bukit Merah,6274,285.1818
+2026-10,weekday,22,YS,Yishun,BP,Bukit Panjang,25117,1141.6818
+2026-10,weekday,22,YS,Yishun,BS,Bishan,15996,727.0909
+2026-10,weekday,22,YS,Yishun,BT,Bukit Timah,2229,101.3182
+2026-10,weekday,22,YS,Yishun,CC,Central Water Catchment,19751,897.7727
+2026-10,weekday,22,YS,Yishun,CH,Changi,40387,1835.7727
+2026-10,weekday,22,YS,Yishun,DT,Downtown Core,18472,839.6364
+2026-10,weekday,22,YS,Yishun,HG,Hougang,27920,1269.0909
+2026-10,weekday,22,YS,Yishun,KL,Kallang,29549,1343.1364
+2026-10,weekday,22,YS,Yishun,MD,Mandai,38204,1736.5455
+2026-10,weekday,22,YS,Yishun,MU,Museum,9729,442.2273
+2026-10,weekday,22,YS,Yishun,NT,Newton,38,1.7273
+2026-10,weekday,22,YS,Yishun,NV,Novena,4243,192.8636
+2026-10,weekday,22,YS,Yishun,OR,Orchard,353,16.0455
+2026-10,weekday,22,YS,Yishun,OT,Outram,1610,73.1818
+2026-10,weekday,22,YS,Yishun,PG,Punggol,118432,5383.2727
+2026-10,weekday,22,YS,Yishun,PR,Pasir Ris,9276,421.6364
+2026-10,weekday,22,YS,Yishun,QT,Queenstown,2317,105.3182
+2026-10,weekday,22,YS,Yishun,RC,Rochor,15142,688.2727
+2026-10,weekday,22,YS,Yishun,SB,Sembawang,306483,13931.0455
+2026-10,weekday,22,YS,Yishun,SE,Sengkang,103635,4710.6818
+2026-10,weekday,22,YS,Yishun,SG,Serangoon,4947,224.8636
+2026-10,weekday,22,YS,Yishun,SL,Seletar,27846,1265.7273
+2026-10,weekday,22,YS,Yishun,SR,Singapore River,345,15.6818
+2026-10,weekday,22,YS,Yishun,TM,Tampines,68163,3098.3182
+2026-10,weekday,22,YS,Yishun,TN,Tanglin,626,28.4545
+2026-10,weekday,22,YS,Yishun,TP,Toa Payoh,13894,631.5455
+2026-10,weekday,22,YS,Yishun,WD,Woodlands,90485,4112.9545
+2026-10,weekday,22,YS,Yishun,YS,Yishun,3495105,158868.4091
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,AM,Ang Mo Kio,636259,70695.4444
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,BD,Bedok,8920,991.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,BK,Bukit Batok,515,57.2222
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,BM,Bukit Merah,1845,205.0000
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,BS,Bishan,107281,11920.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,BT,Bukit Timah,3196,355.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,CC,Central Water Catchment,5722,635.7778
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,CH,Changi,905,100.5556
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,CL,Clementi,1025,113.8889
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,DT,Downtown Core,3821,424.5556
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,GL,Geylang,9967,1107.4444
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,HG,Hougang,80194,8910.4444
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,KL,Kallang,8092,899.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,MD,Mandai,1206,134.0000
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,MP,Marine Parade,543,60.3333
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,MU,Museum,468,52.0000
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,NT,Newton,68,7.5556
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,NV,Novena,6011,667.8889
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,OR,Orchard,748,83.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,OT,Outram,1206,134.0000
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,PG,Punggol,2690,298.8889
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,PL,Paya Lebar,729,81.0000
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,PR,Pasir Ris,1872,208.0000
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,QT,Queenstown,1352,150.2222
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,RC,Rochor,9611,1067.8889
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,RV,River Valley,101,11.2222
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,SB,Sembawang,1709,189.8889
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,SE,Sengkang,40262,4473.5556
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,SG,Serangoon,101105,11233.8889
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,SL,Seletar,905,100.5556
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,SR,Singapore River,217,24.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,TM,Tampines,1136,126.2222
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,TN,Tanglin,857,95.2222
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,TP,Toa Payoh,16768,1863.1111
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,WD,Woodlands,781,86.7778
+2026-10,weekend_holiday,9,AM,Ang Mo Kio,YS,Yishun,32085,3565.0000
+2026-10,weekend_holiday,9,BD,Bedok,AM,Ang Mo Kio,4704,522.6667
+2026-10,weekend_holiday,9,BD,Bedok,BD,Bedok,1152231,128025.6667
+2026-10,weekend_holiday,9,BD,Bedok,BK,Bukit Batok,149,16.5556
+2026-10,weekend_holiday,9,BD,Bedok,BL,Boon Lay,11,1.2222
+2026-10,weekend_holiday,9,BD,Bedok,BM,Bukit Merah,5912,656.8889
+2026-10,weekend_holiday,9,BD,Bedok,BP,Bukit Panjang,20,2.2222
+2026-10,weekend_holiday,9,BD,Bedok,BS,Bishan,821,91.2222
+2026-10,weekend_holiday,9,BD,Bedok,BT,Bukit Timah,535,59.4444
+2026-10,weekend_holiday,9,BD,Bedok,CH,Changi,38638,4293.1111
+2026-10,weekend_holiday,9,BD,Bedok,CK,Choa Chu Kang,240,26.6667
+2026-10,weekend_holiday,9,BD,Bedok,CL,Clementi,1093,121.4444
+2026-10,weekend_holiday,9,BD,Bedok,DT,Downtown Core,14085,1565.0000
+2026-10,weekend_holiday,9,BD,Bedok,GL,Geylang,154683,17187.0000
+2026-10,weekend_holiday,9,BD,Bedok,HG,Hougang,19935,2215.0000
+2026-10,weekend_holiday,9,BD,Bedok,JE,Jurong East,441,49.0000
+2026-10,weekend_holiday,9,BD,Bedok,JW,Jurong West,588,65.3333
+2026-10,weekend_holiday,9,BD,Bedok,KL,Kallang,19993,2221.4444
+2026-10,weekend_holiday,9,BD,Bedok,MP,Marine Parade,95221,10580.1111
+2026-10,weekend_holiday,9,BD,Bedok,MU,Museum,2050,227.7778
+2026-10,weekend_holiday,9,BD,Bedok,NT,Newton,1332,148.0000
+2026-10,weekend_holiday,9,BD,Bedok,NV,Novena,8032,892.4444
+2026-10,weekend_holiday,9,BD,Bedok,OR,Orchard,6223,691.4444
+2026-10,weekend_holiday,9,BD,Bedok,OT,Outram,3395,377.2222
+2026-10,weekend_holiday,9,BD,Bedok,PG,Punggol,61,6.7778
+2026-10,weekend_holiday,9,BD,Bedok,PL,Paya Lebar,11582,1286.8889
+2026-10,weekend_holiday,9,BD,Bedok,PR,Pasir Ris,19968,2218.6667
+2026-10,weekend_holiday,9,BD,Bedok,QT,Queenstown,1472,163.5556
+2026-10,weekend_holiday,9,BD,Bedok,RC,Rochor,10130,1125.5556
+2026-10,weekend_holiday,9,BD,Bedok,RV,River Valley,1939,215.4444
+2026-10,weekend_holiday,9,BD,Bedok,SE,Sengkang,6616,735.1111
+2026-10,weekend_holiday,9,BD,Bedok,SG,Serangoon,8880,986.6667
+2026-10,weekend_holiday,9,BD,Bedok,SL,Seletar,908,100.8889
+2026-10,weekend_holiday,9,BD,Bedok,SR,Singapore River,1639,182.1111
+2026-10,weekend_holiday,9,BD,Bedok,TM,Tampines,179128,19903.1111
+2026-10,weekend_holiday,9,BD,Bedok,TN,Tanglin,825,91.6667
+2026-10,weekend_holiday,9,BD,Bedok,TP,Toa Payoh,12572,1396.8889
+2026-10,weekend_holiday,9,BD,Bedok,WD,Woodlands,4083,453.6667
+2026-10,weekend_holiday,9,BD,Bedok,YS,Yishun,1880,208.8889
+2026-10,weekend_holiday,9,BK,Bukit Batok,AM,Ang Mo Kio,621,69.0000
+2026-10,weekend_holiday,9,BK,Bukit Batok,BD,Bedok,17,1.8889
+2026-10,weekend_holiday,9,BK,Bukit Batok,BK,Bukit Batok,531849,59094.3333
+2026-10,weekend_holiday,9,BK,Bukit Batok,BL,Boon Lay,500,55.5556
+2026-10,weekend_holiday,9,BK,Bukit Batok,BM,Bukit Merah,6489,721.0000
+2026-10,weekend_holiday,9,BK,Bukit Batok,BP,Bukit Panjang,32028,3558.6667
+2026-10,weekend_holiday,9,BK,Bukit Batok,BS,Bishan,602,66.8889
+2026-10,weekend_holiday,9,BK,Bukit Batok,BT,Bukit Timah,60548,6727.5556
+2026-10,weekend_holiday,9,BK,Bukit Batok,CC,Central Water Catchment,665,73.8889
+2026-10,weekend_holiday,9,BK,Bukit Batok,CK,Choa Chu Kang,46523,5169.2222
+2026-10,weekend_holiday,9,BK,Bukit Batok,CL,Clementi,31624,3513.7778
+2026-10,weekend_holiday,9,BK,Bukit Batok,DT,Downtown Core,1478,164.2222
+2026-10,weekend_holiday,9,BK,Bukit Batok,GL,Geylang,51,5.6667
+2026-10,weekend_holiday,9,BK,Bukit Batok,JE,Jurong East,91532,10170.2222
+2026-10,weekend_holiday,9,BK,Bukit Batok,JW,Jurong West,34094,3788.2222
+2026-10,weekend_holiday,9,BK,Bukit Batok,KL,Kallang,4582,509.1111
+2026-10,weekend_holiday,9,BK,Bukit Batok,LK,Lim Chu Kang,21,2.3333
+2026-10,weekend_holiday,9,BK,Bukit Batok,MU,Museum,1374,152.6667
+2026-10,weekend_holiday,9,BK,Bukit Batok,NV,Novena,679,75.4444
+2026-10,weekend_holiday,9,BK,Bukit Batok,OR,Orchard,5161,573.4444
+2026-10,weekend_holiday,9,BK,Bukit Batok,OT,Outram,637,70.7778
+2026-10,weekend_holiday,9,BK,Bukit Batok,PN,Pioneer,82,9.1111
+2026-10,weekend_holiday,9,BK,Bukit Batok,QT,Queenstown,7932,881.3333
+2026-10,weekend_holiday,9,BK,Bukit Batok,RC,Rochor,12,1.3333
+2026-10,weekend_holiday,9,BK,Bukit Batok,SG,Serangoon,1127,125.2222
+2026-10,weekend_holiday,9,BK,Bukit Batok,SK,Sungei Kadut,12369,1374.3333
+2026-10,weekend_holiday,9,BK,Bukit Batok,SR,Singapore River,190,21.1111
+2026-10,weekend_holiday,9,BK,Bukit Batok,TH,Tengah,48794,5421.5556
+2026-10,weekend_holiday,9,BK,Bukit Batok,TN,Tanglin,1841,204.5556
+2026-10,weekend_holiday,9,BK,Bukit Batok,TP,Toa Payoh,11479,1275.4444
+2026-10,weekend_holiday,9,BK,Bukit Batok,WC,Western Water Catchment,415,46.1111
+2026-10,weekend_holiday,9,BK,Bukit Batok,WD,Woodlands,11096,1232.8889
+2026-10,weekend_holiday,9,BK,Bukit Batok,YS,Yishun,325,36.1111
+2026-10,weekend_holiday,9,BL,Boon Lay,BL,Boon Lay,1441,160.1111
+2026-10,weekend_holiday,9,BL,Boon Lay,JE,Jurong East,369,41.0000
+2026-10,weekend_holiday,9,BL,Boon Lay,JW,Jurong West,40067,4451.8889
+2026-10,weekend_holiday,9,BL,Boon Lay,PN,Pioneer,1339,148.7778
+2026-10,weekend_holiday,9,BL,Boon Lay,TS,Tuas,12,1.3333
+2026-10,weekend_holiday,9,BM,Bukit Merah,AM,Ang Mo Kio,1997,221.8889
+2026-10,weekend_holiday,9,BM,Bukit Merah,BD,Bedok,5475,608.3333
+2026-10,weekend_holiday,9,BM,Bukit Merah,BK,Bukit Batok,7682,853.5556
+2026-10,weekend_holiday,9,BM,Bukit Merah,BL,Boon Lay,122,13.5556
+2026-10,weekend_holiday,9,BM,Bukit Merah,BM,Bukit Merah,715627,79514.1111
+2026-10,weekend_holiday,9,BM,Bukit Merah,BP,Bukit Panjang,2161,240.1111
+2026-10,weekend_holiday,9,BM,Bukit Merah,BS,Bishan,1856,206.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,BT,Bukit Timah,8884,987.1111
+2026-10,weekend_holiday,9,BM,Bukit Merah,CC,Central Water Catchment,717,79.6667
+2026-10,weekend_holiday,9,BM,Bukit Merah,CH,Changi,104,11.5556
+2026-10,weekend_holiday,9,BM,Bukit Merah,CK,Choa Chu Kang,1781,197.8889
+2026-10,weekend_holiday,9,BM,Bukit Merah,CL,Clementi,26068,2896.4444
+2026-10,weekend_holiday,9,BM,Bukit Merah,DT,Downtown Core,23248,2583.1111
+2026-10,weekend_holiday,9,BM,Bukit Merah,GL,Geylang,12288,1365.3333
+2026-10,weekend_holiday,9,BM,Bukit Merah,HG,Hougang,1236,137.3333
+2026-10,weekend_holiday,9,BM,Bukit Merah,JE,Jurong East,12302,1366.8889
+2026-10,weekend_holiday,9,BM,Bukit Merah,JW,Jurong West,4117,457.4444
+2026-10,weekend_holiday,9,BM,Bukit Merah,KL,Kallang,13944,1549.3333
+2026-10,weekend_holiday,9,BM,Bukit Merah,MD,Mandai,32,3.5556
+2026-10,weekend_holiday,9,BM,Bukit Merah,MP,Marine Parade,1984,220.4444
+2026-10,weekend_holiday,9,BM,Bukit Merah,MU,Museum,19928,2214.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,NT,Newton,1766,196.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,NV,Novena,6970,774.4444
+2026-10,weekend_holiday,9,BM,Bukit Merah,OR,Orchard,31606,3511.7778
+2026-10,weekend_holiday,9,BM,Bukit Merah,OT,Outram,77536,8615.1111
+2026-10,weekend_holiday,9,BM,Bukit Merah,PR,Pasir Ris,299,33.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,QT,Queenstown,117470,13052.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,RC,Rochor,24973,2774.7778
+2026-10,weekend_holiday,9,BM,Bukit Merah,RV,River Valley,11470,1274.4444
+2026-10,weekend_holiday,9,BM,Bukit Merah,SB,Sembawang,69,7.6667
+2026-10,weekend_holiday,9,BM,Bukit Merah,SE,Sengkang,155,17.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,SG,Serangoon,825,91.6667
+2026-10,weekend_holiday,9,BM,Bukit Merah,SI,Southern Islands,9489,1054.3333
+2026-10,weekend_holiday,9,BM,Bukit Merah,SK,Sungei Kadut,375,41.6667
+2026-10,weekend_holiday,9,BM,Bukit Merah,SR,Singapore River,22223,2469.2222
+2026-10,weekend_holiday,9,BM,Bukit Merah,TH,Tengah,1337,148.5556
+2026-10,weekend_holiday,9,BM,Bukit Merah,TM,Tampines,1081,120.1111
+2026-10,weekend_holiday,9,BM,Bukit Merah,TN,Tanglin,21217,2357.4444
+2026-10,weekend_holiday,9,BM,Bukit Merah,TP,Toa Payoh,4095,455.0000
+2026-10,weekend_holiday,9,BM,Bukit Merah,WD,Woodlands,1265,140.5556
+2026-10,weekend_holiday,9,BM,Bukit Merah,YS,Yishun,2556,284.0000
+2026-10,weekend_holiday,9,BP,Bukit Panjang,AM,Ang Mo Kio,124,13.7778
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BD,Bedok,4096,455.1111
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BK,Bukit Batok,50567,5618.5556
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BL,Boon Lay,131,14.5556
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BM,Bukit Merah,4362,484.6667
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BP,Bukit Panjang,323850,35983.3333
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BS,Bishan,67,7.4444
+2026-10,weekend_holiday,9,BP,Bukit Panjang,BT,Bukit Timah,24168,2685.3333
+2026-10,weekend_holiday,9,BP,Bukit Panjang,CC,Central Water Catchment,45,5.0000
+2026-10,weekend_holiday,9,BP,Bukit Panjang,CK,Choa Chu Kang,91010,10112.2222
+2026-10,weekend_holiday,9,BP,Bukit Panjang,CL,Clementi,10602,1178.0000
+2026-10,weekend_holiday,9,BP,Bukit Panjang,DT,Downtown Core,6953,772.5556
+2026-10,weekend_holiday,9,BP,Bukit Panjang,GL,Geylang,1221,135.6667
+2026-10,weekend_holiday,9,BP,Bukit Panjang,JE,Jurong East,9314,1034.8889
+2026-10,weekend_holiday,9,BP,Bukit Panjang,JW,Jurong West,10510,1167.7778
+2026-10,weekend_holiday,9,BP,Bukit Panjang,KL,Kallang,1131,125.6667
+2026-10,weekend_holiday,9,BP,Bukit Panjang,LK,Lim Chu Kang,258,28.6667
+2026-10,weekend_holiday,9,BP,Bukit Panjang,MD,Mandai,3583,398.1111
+2026-10,weekend_holiday,9,BP,Bukit Panjang,MP,Marine Parade,1036,115.1111
+2026-10,weekend_holiday,9,BP,Bukit Panjang,MU,Museum,11998,1333.1111
+2026-10,weekend_holiday,9,BP,Bukit Panjang,NT,Newton,1125,125.0000
+2026-10,weekend_holiday,9,BP,Bukit Panjang,NV,Novena,14759,1639.8889
+2026-10,weekend_holiday,9,BP,Bukit Panjang,OR,Orchard,26249,2916.5556
+2026-10,weekend_holiday,9,BP,Bukit Panjang,OT,Outram,2349,261.0000
+2026-10,weekend_holiday,9,BP,Bukit Panjang,PN,Pioneer,259,28.7778
+2026-10,weekend_holiday,9,BP,Bukit Panjang,QT,Queenstown,2118,235.3333
+2026-10,weekend_holiday,9,BP,Bukit Panjang,RC,Rochor,5818,646.4444
+2026-10,weekend_holiday,9,BP,Bukit Panjang,RV,River Valley,114,12.6667
+2026-10,weekend_holiday,9,BP,Bukit Panjang,SK,Sungei Kadut,3167,351.8889
+2026-10,weekend_holiday,9,BP,Bukit Panjang,SR,Singapore River,1012,112.4444
+2026-10,weekend_holiday,9,BP,Bukit Panjang,TH,Tengah,165,18.3333
+2026-10,weekend_holiday,9,BP,Bukit Panjang,TM,Tampines,66,7.3333
+2026-10,weekend_holiday,9,BP,Bukit Panjang,TN,Tanglin,11038,1226.4444
+2026-10,weekend_holiday,9,BP,Bukit Panjang,TP,Toa Payoh,4398,488.6667
+2026-10,weekend_holiday,9,BP,Bukit Panjang,WC,Western Water Catchment,6860,762.2222
+2026-10,weekend_holiday,9,BP,Bukit Panjang,WD,Woodlands,28044,3116.0000
+2026-10,weekend_holiday,9,BP,Bukit Panjang,YS,Yishun,8087,898.5556
+2026-10,weekend_holiday,9,BS,Bishan,AM,Ang Mo Kio,84599,9399.8889
+2026-10,weekend_holiday,9,BS,Bishan,BD,Bedok,1835,203.8889
+2026-10,weekend_holiday,9,BS,Bishan,BK,Bukit Batok,265,29.4444
+2026-10,weekend_holiday,9,BS,Bishan,BM,Bukit Merah,1883,209.2222
+2026-10,weekend_holiday,9,BS,Bishan,BS,Bishan,314895,34988.3333
+2026-10,weekend_holiday,9,BS,Bishan,BT,Bukit Timah,3664,407.1111
+2026-10,weekend_holiday,9,BS,Bishan,CC,Central Water Catchment,1815,201.6667
+2026-10,weekend_holiday,9,BS,Bishan,CH,Changi,481,53.4444
+2026-10,weekend_holiday,9,BS,Bishan,CL,Clementi,2630,292.2222
+2026-10,weekend_holiday,9,BS,Bishan,DT,Downtown Core,2151,239.0000
+2026-10,weekend_holiday,9,BS,Bishan,GL,Geylang,2650,294.4444
+2026-10,weekend_holiday,9,BS,Bishan,HG,Hougang,9612,1068.0000
+2026-10,weekend_holiday,9,BS,Bishan,JE,Jurong East,989,109.8889
+2026-10,weekend_holiday,9,BS,Bishan,KL,Kallang,5463,607.0000
+2026-10,weekend_holiday,9,BS,Bishan,MD,Mandai,1148,127.5556
+2026-10,weekend_holiday,9,BS,Bishan,MP,Marine Parade,50,5.5556
+2026-10,weekend_holiday,9,BS,Bishan,MU,Museum,539,59.8889
+2026-10,weekend_holiday,9,BS,Bishan,NT,Newton,276,30.6667
+2026-10,weekend_holiday,9,BS,Bishan,NV,Novena,12929,1436.5556
+2026-10,weekend_holiday,9,BS,Bishan,OR,Orchard,1841,204.5556
+2026-10,weekend_holiday,9,BS,Bishan,OT,Outram,1132,125.7778
+2026-10,weekend_holiday,9,BS,Bishan,PG,Punggol,497,55.2222
+2026-10,weekend_holiday,9,BS,Bishan,PL,Paya Lebar,149,16.5556
+2026-10,weekend_holiday,9,BS,Bishan,PR,Pasir Ris,1245,138.3333
+2026-10,weekend_holiday,9,BS,Bishan,QT,Queenstown,1379,153.2222
+2026-10,weekend_holiday,9,BS,Bishan,RC,Rochor,6491,721.2222
+2026-10,weekend_holiday,9,BS,Bishan,RV,River Valley,766,85.1111
+2026-10,weekend_holiday,9,BS,Bishan,SB,Sembawang,1513,168.1111
+2026-10,weekend_holiday,9,BS,Bishan,SE,Sengkang,6792,754.6667
+2026-10,weekend_holiday,9,BS,Bishan,SG,Serangoon,16676,1852.8889
+2026-10,weekend_holiday,9,BS,Bishan,SR,Singapore River,281,31.2222
+2026-10,weekend_holiday,9,BS,Bishan,TM,Tampines,2649,294.3333
+2026-10,weekend_holiday,9,BS,Bishan,TN,Tanglin,1145,127.2222
+2026-10,weekend_holiday,9,BS,Bishan,TP,Toa Payoh,41524,4613.7778
+2026-10,weekend_holiday,9,BS,Bishan,WD,Woodlands,14,1.5556
+2026-10,weekend_holiday,9,BS,Bishan,YS,Yishun,5490,610.0000
+2026-10,weekend_holiday,9,BT,Bukit Timah,AM,Ang Mo Kio,4497,499.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,BD,Bedok,801,89.0000
+2026-10,weekend_holiday,9,BT,Bukit Timah,BK,Bukit Batok,76887,8543.0000
+2026-10,weekend_holiday,9,BT,Bukit Timah,BL,Boon Lay,379,42.1111
+2026-10,weekend_holiday,9,BT,Bukit Timah,BM,Bukit Merah,4749,527.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,BP,Bukit Panjang,7910,878.8889
+2026-10,weekend_holiday,9,BT,Bukit Timah,BS,Bishan,7225,802.7778
+2026-10,weekend_holiday,9,BT,Bukit Timah,BT,Bukit Timah,165739,18415.4444
+2026-10,weekend_holiday,9,BT,Bukit Timah,CC,Central Water Catchment,3338,370.8889
+2026-10,weekend_holiday,9,BT,Bukit Timah,CK,Choa Chu Kang,6491,721.2222
+2026-10,weekend_holiday,9,BT,Bukit Timah,CL,Clementi,48678,5408.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,DT,Downtown Core,1315,146.1111
+2026-10,weekend_holiday,9,BT,Bukit Timah,GL,Geylang,3225,358.3333
+2026-10,weekend_holiday,9,BT,Bukit Timah,HG,Hougang,2337,259.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,JE,Jurong East,9661,1073.4444
+2026-10,weekend_holiday,9,BT,Bukit Timah,JW,Jurong West,8984,998.2222
+2026-10,weekend_holiday,9,BT,Bukit Timah,KL,Kallang,4860,540.0000
+2026-10,weekend_holiday,9,BT,Bukit Timah,MP,Marine Parade,325,36.1111
+2026-10,weekend_holiday,9,BT,Bukit Timah,MU,Museum,4283,475.8889
+2026-10,weekend_holiday,9,BT,Bukit Timah,NV,Novena,11773,1308.1111
+2026-10,weekend_holiday,9,BT,Bukit Timah,OR,Orchard,19032,2114.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,OT,Outram,1175,130.5556
+2026-10,weekend_holiday,9,BT,Bukit Timah,QT,Queenstown,37518,4168.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,RC,Rochor,5875,652.7778
+2026-10,weekend_holiday,9,BT,Bukit Timah,RV,River Valley,551,61.2222
+2026-10,weekend_holiday,9,BT,Bukit Timah,SE,Sengkang,63,7.0000
+2026-10,weekend_holiday,9,BT,Bukit Timah,SG,Serangoon,1251,139.0000
+2026-10,weekend_holiday,9,BT,Bukit Timah,SI,Southern Islands,2,0.2222
+2026-10,weekend_holiday,9,BT,Bukit Timah,SK,Sungei Kadut,2189,243.2222
+2026-10,weekend_holiday,9,BT,Bukit Timah,SR,Singapore River,1553,172.5556
+2026-10,weekend_holiday,9,BT,Bukit Timah,TH,Tengah,3489,387.6667
+2026-10,weekend_holiday,9,BT,Bukit Timah,TM,Tampines,82,9.1111
+2026-10,weekend_holiday,9,BT,Bukit Timah,TN,Tanglin,11057,1228.5556
+2026-10,weekend_holiday,9,BT,Bukit Timah,TP,Toa Payoh,9449,1049.8889
+2026-10,weekend_holiday,9,BT,Bukit Timah,WD,Woodlands,5512,612.4444
+2026-10,weekend_holiday,9,BT,Bukit Timah,YS,Yishun,1382,153.5556
+2026-10,weekend_holiday,9,CB,Changi Bay,BD,Bedok,327,36.3333
+2026-10,weekend_holiday,9,CB,Changi Bay,CH,Changi,20,2.2222
+2026-10,weekend_holiday,9,CB,Changi Bay,TM,Tampines,48,5.3333
+2026-10,weekend_holiday,9,CC,Central Water Catchment,AM,Ang Mo Kio,7324,813.7778
+2026-10,weekend_holiday,9,CC,Central Water Catchment,BD,Bedok,179,19.8889
+2026-10,weekend_holiday,9,CC,Central Water Catchment,BK,Bukit Batok,492,54.6667
+2026-10,weekend_holiday,9,CC,Central Water Catchment,BM,Bukit Merah,578,64.2222
+2026-10,weekend_holiday,9,CC,Central Water Catchment,BP,Bukit Panjang,1804,200.4444
+2026-10,weekend_holiday,9,CC,Central Water Catchment,BS,Bishan,7326,814.0000
+2026-10,weekend_holiday,9,CC,Central Water Catchment,BT,Bukit Timah,1463,162.5556
+2026-10,weekend_holiday,9,CC,Central Water Catchment,CC,Central Water Catchment,3059,339.8889
+2026-10,weekend_holiday,9,CC,Central Water Catchment,CK,Choa Chu Kang,7045,782.7778
+2026-10,weekend_holiday,9,CC,Central Water Catchment,CL,Clementi,604,67.1111
+2026-10,weekend_holiday,9,CC,Central Water Catchment,GL,Geylang,45,5.0000
+2026-10,weekend_holiday,9,CC,Central Water Catchment,HG,Hougang,805,89.4444
+2026-10,weekend_holiday,9,CC,Central Water Catchment,JE,Jurong East,368,40.8889
+2026-10,weekend_holiday,9,CC,Central Water Catchment,JW,Jurong West,194,21.5556
+2026-10,weekend_holiday,9,CC,Central Water Catchment,MD,Mandai,760,84.4444
+2026-10,weekend_holiday,9,CC,Central Water Catchment,NV,Novena,544,60.4444
+2026-10,weekend_holiday,9,CC,Central Water Catchment,QT,Queenstown,718,79.7778
+2026-10,weekend_holiday,9,CC,Central Water Catchment,SB,Sembawang,374,41.5556
+2026-10,weekend_holiday,9,CC,Central Water Catchment,SE,Sengkang,57,6.3333
+2026-10,weekend_holiday,9,CC,Central Water Catchment,SG,Serangoon,945,105.0000
+2026-10,weekend_holiday,9,CC,Central Water Catchment,SK,Sungei Kadut,2971,330.1111
+2026-10,weekend_holiday,9,CC,Central Water Catchment,TN,Tanglin,387,43.0000
+2026-10,weekend_holiday,9,CC,Central Water Catchment,TP,Toa Payoh,1311,145.6667
+2026-10,weekend_holiday,9,CC,Central Water Catchment,YS,Yishun,11392,1265.7778
+2026-10,weekend_holiday,9,CH,Changi,AM,Ang Mo Kio,796,88.4444
+2026-10,weekend_holiday,9,CH,Changi,BD,Bedok,38255,4250.5556
+2026-10,weekend_holiday,9,CH,Changi,BM,Bukit Merah,91,10.1111
+2026-10,weekend_holiday,9,CH,Changi,BS,Bishan,615,68.3333
+2026-10,weekend_holiday,9,CH,Changi,CB,Changi Bay,15,1.6667
+2026-10,weekend_holiday,9,CH,Changi,CH,Changi,31047,3449.6667
+2026-10,weekend_holiday,9,CH,Changi,DT,Downtown Core,1998,222.0000
+2026-10,weekend_holiday,9,CH,Changi,GL,Geylang,5063,562.5556
+2026-10,weekend_holiday,9,CH,Changi,HG,Hougang,4193,465.8889
+2026-10,weekend_holiday,9,CH,Changi,KL,Kallang,421,46.7778
+2026-10,weekend_holiday,9,CH,Changi,MD,Mandai,138,15.3333
+2026-10,weekend_holiday,9,CH,Changi,MP,Marine Parade,5798,644.2222
+2026-10,weekend_holiday,9,CH,Changi,MU,Museum,1148,127.5556
+2026-10,weekend_holiday,9,CH,Changi,NT,Newton,14,1.5556
+2026-10,weekend_holiday,9,CH,Changi,NV,Novena,74,8.2222
+2026-10,weekend_holiday,9,CH,Changi,OR,Orchard,1253,139.2222
+2026-10,weekend_holiday,9,CH,Changi,OT,Outram,361,40.1111
+2026-10,weekend_holiday,9,CH,Changi,PG,Punggol,1247,138.5556
+2026-10,weekend_holiday,9,CH,Changi,PL,Paya Lebar,1073,119.2222
+2026-10,weekend_holiday,9,CH,Changi,PR,Pasir Ris,42854,4761.5556
+2026-10,weekend_holiday,9,CH,Changi,RC,Rochor,82,9.1111
+2026-10,weekend_holiday,9,CH,Changi,RV,River Valley,300,33.3333
+2026-10,weekend_holiday,9,CH,Changi,SB,Sembawang,2430,270.0000
+2026-10,weekend_holiday,9,CH,Changi,SE,Sengkang,49573,5508.1111
+2026-10,weekend_holiday,9,CH,Changi,SG,Serangoon,1137,126.3333
+2026-10,weekend_holiday,9,CH,Changi,SL,Seletar,3200,355.5556
+2026-10,weekend_holiday,9,CH,Changi,SR,Singapore River,72,8.0000
+2026-10,weekend_holiday,9,CH,Changi,TM,Tampines,101896,11321.7778
+2026-10,weekend_holiday,9,CH,Changi,TN,Tanglin,17,1.8889
+2026-10,weekend_holiday,9,CH,Changi,TP,Toa Payoh,620,68.8889
+2026-10,weekend_holiday,9,CH,Changi,WD,Woodlands,2115,235.0000
+2026-10,weekend_holiday,9,CH,Changi,YS,Yishun,18105,2011.6667
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,BD,Bedok,309,34.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,BK,Bukit Batok,37884,4209.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,BM,Bukit Merah,996,110.6667
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,BP,Bukit Panjang,122362,13595.7778
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,BT,Bukit Timah,4955,550.5556
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,CC,Central Water Catchment,6056,672.8889
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,CK,Choa Chu Kang,584146,64905.1111
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,CL,Clementi,841,93.4444
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,DT,Downtown Core,2315,257.2222
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,GL,Geylang,848,94.2222
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,JE,Jurong East,7419,824.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,JW,Jurong West,18345,2038.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,KL,Kallang,1785,198.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,LK,Lim Chu Kang,1182,131.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,MD,Mandai,39,4.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,MU,Museum,5583,620.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,NT,Newton,188,20.8889
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,NV,Novena,2682,298.0000
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,OR,Orchard,16025,1780.5556
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,OT,Outram,2658,295.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,OUTSIDE,Outside planning polygons,1,0.1111
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,PN,Pioneer,525,58.3333
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,QT,Queenstown,692,76.8889
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,RC,Rochor,1784,198.2222
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,SK,Sungei Kadut,11294,1254.8889
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,SR,Singapore River,1058,117.5556
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,TH,Tengah,1851,205.6667
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,TM,Tampines,171,19.0000
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,TN,Tanglin,2225,247.2222
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,TP,Toa Payoh,234,26.0000
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,WC,Western Water Catchment,31627,3514.1111
+2026-10,weekend_holiday,9,CK,Choa Chu Kang,WD,Woodlands,12439,1382.1111
+2026-10,weekend_holiday,9,CL,Clementi,AM,Ang Mo Kio,1546,171.7778
+2026-10,weekend_holiday,9,CL,Clementi,BD,Bedok,1086,120.6667
+2026-10,weekend_holiday,9,CL,Clementi,BK,Bukit Batok,32601,3622.3333
+2026-10,weekend_holiday,9,CL,Clementi,BL,Boon Lay,1630,181.1111
+2026-10,weekend_holiday,9,CL,Clementi,BM,Bukit Merah,23419,2602.1111
+2026-10,weekend_holiday,9,CL,Clementi,BP,Bukit Panjang,6133,681.4444
+2026-10,weekend_holiday,9,CL,Clementi,BS,Bishan,2902,322.4444
+2026-10,weekend_holiday,9,CL,Clementi,BT,Bukit Timah,55977,6219.6667
+2026-10,weekend_holiday,9,CL,Clementi,CC,Central Water Catchment,1042,115.7778
+2026-10,weekend_holiday,9,CL,Clementi,CK,Choa Chu Kang,1322,146.8889
+2026-10,weekend_holiday,9,CL,Clementi,CL,Clementi,424073,47119.2222
+2026-10,weekend_holiday,9,CL,Clementi,DT,Downtown Core,2917,324.1111
+2026-10,weekend_holiday,9,CL,Clementi,GL,Geylang,2990,332.2222
+2026-10,weekend_holiday,9,CL,Clementi,HG,Hougang,1125,125.0000
+2026-10,weekend_holiday,9,CL,Clementi,JE,Jurong East,108934,12103.7778
+2026-10,weekend_holiday,9,CL,Clementi,JW,Jurong West,23326,2591.7778
+2026-10,weekend_holiday,9,CL,Clementi,KL,Kallang,1232,136.8889
+2026-10,weekend_holiday,9,CL,Clementi,MP,Marine Parade,170,18.8889
+2026-10,weekend_holiday,9,CL,Clementi,MU,Museum,3202,355.7778
+2026-10,weekend_holiday,9,CL,Clementi,NT,Newton,114,12.6667
+2026-10,weekend_holiday,9,CL,Clementi,NV,Novena,1547,171.8889
+2026-10,weekend_holiday,9,CL,Clementi,OR,Orchard,11244,1249.3333
+2026-10,weekend_holiday,9,CL,Clementi,OT,Outram,3921,435.6667
+2026-10,weekend_holiday,9,CL,Clementi,PN,Pioneer,110,12.2222
+2026-10,weekend_holiday,9,CL,Clementi,QT,Queenstown,107833,11981.4444
+2026-10,weekend_holiday,9,CL,Clementi,RC,Rochor,2420,268.8889
+2026-10,weekend_holiday,9,CL,Clementi,RV,River Valley,71,7.8889
+2026-10,weekend_holiday,9,CL,Clementi,SE,Sengkang,157,17.4444
+2026-10,weekend_holiday,9,CL,Clementi,SG,Serangoon,710,78.8889
+2026-10,weekend_holiday,9,CL,Clementi,SR,Singapore River,1074,119.3333
+2026-10,weekend_holiday,9,CL,Clementi,TH,Tengah,652,72.4444
+2026-10,weekend_holiday,9,CL,Clementi,TN,Tanglin,2593,288.1111
+2026-10,weekend_holiday,9,CL,Clementi,TP,Toa Payoh,3222,358.0000
+2026-10,weekend_holiday,9,CL,Clementi,WD,Woodlands,309,34.3333
+2026-10,weekend_holiday,9,DT,Downtown Core,AM,Ang Mo Kio,2129,236.5556
+2026-10,weekend_holiday,9,DT,Downtown Core,BD,Bedok,7559,839.8889
+2026-10,weekend_holiday,9,DT,Downtown Core,BK,Bukit Batok,1179,131.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,BM,Bukit Merah,55692,6188.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,BP,Bukit Panjang,727,80.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,BS,Bishan,1364,151.5556
+2026-10,weekend_holiday,9,DT,Downtown Core,BT,Bukit Timah,2523,280.3333
+2026-10,weekend_holiday,9,DT,Downtown Core,CC,Central Water Catchment,137,15.2222
+2026-10,weekend_holiday,9,DT,Downtown Core,CH,Changi,2314,257.1111
+2026-10,weekend_holiday,9,DT,Downtown Core,CK,Choa Chu Kang,69,7.6667
+2026-10,weekend_holiday,9,DT,Downtown Core,CL,Clementi,6047,671.8889
+2026-10,weekend_holiday,9,DT,Downtown Core,DT,Downtown Core,65014,7223.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,GL,Geylang,18520,2057.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,HG,Hougang,1315,146.1111
+2026-10,weekend_holiday,9,DT,Downtown Core,JE,Jurong East,6670,741.1111
+2026-10,weekend_holiday,9,DT,Downtown Core,JW,Jurong West,2869,318.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,KL,Kallang,33651,3739.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,MD,Mandai,147,16.3333
+2026-10,weekend_holiday,9,DT,Downtown Core,MP,Marine Parade,11753,1305.8889
+2026-10,weekend_holiday,9,DT,Downtown Core,MS,Marina South,880,97.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,MU,Museum,11328,1258.6667
+2026-10,weekend_holiday,9,DT,Downtown Core,NT,Newton,372,41.3333
+2026-10,weekend_holiday,9,DT,Downtown Core,NV,Novena,9198,1022.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,OR,Orchard,11849,1316.5556
+2026-10,weekend_holiday,9,DT,Downtown Core,OT,Outram,34653,3850.3333
+2026-10,weekend_holiday,9,DT,Downtown Core,PR,Pasir Ris,829,92.1111
+2026-10,weekend_holiday,9,DT,Downtown Core,QT,Queenstown,11299,1255.4444
+2026-10,weekend_holiday,9,DT,Downtown Core,RC,Rochor,16903,1878.1111
+2026-10,weekend_holiday,9,DT,Downtown Core,RV,River Valley,9889,1098.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,SB,Sembawang,309,34.3333
+2026-10,weekend_holiday,9,DT,Downtown Core,SE,Sengkang,9,1.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,SG,Serangoon,3821,424.5556
+2026-10,weekend_holiday,9,DT,Downtown Core,SK,Sungei Kadut,155,17.2222
+2026-10,weekend_holiday,9,DT,Downtown Core,SR,Singapore River,13722,1524.6667
+2026-10,weekend_holiday,9,DT,Downtown Core,SV,Straits View,214,23.7778
+2026-10,weekend_holiday,9,DT,Downtown Core,TH,Tengah,623,69.2222
+2026-10,weekend_holiday,9,DT,Downtown Core,TM,Tampines,3636,404.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,TN,Tanglin,3820,424.4444
+2026-10,weekend_holiday,9,DT,Downtown Core,TP,Toa Payoh,6579,731.0000
+2026-10,weekend_holiday,9,DT,Downtown Core,WD,Woodlands,577,64.1111
+2026-10,weekend_holiday,9,DT,Downtown Core,YS,Yishun,3054,339.3333
+2026-10,weekend_holiday,9,GL,Geylang,AM,Ang Mo Kio,14287,1587.4444
+2026-10,weekend_holiday,9,GL,Geylang,BD,Bedok,153970,17107.7778
+2026-10,weekend_holiday,9,GL,Geylang,BK,Bukit Batok,913,101.4444
+2026-10,weekend_holiday,9,GL,Geylang,BL,Boon Lay,119,13.2222
+2026-10,weekend_holiday,9,GL,Geylang,BM,Bukit Merah,15014,1668.2222
+2026-10,weekend_holiday,9,GL,Geylang,BP,Bukit Panjang,3218,357.5556
+2026-10,weekend_holiday,9,GL,Geylang,BS,Bishan,1479,164.3333
+2026-10,weekend_holiday,9,GL,Geylang,BT,Bukit Timah,4723,524.7778
+2026-10,weekend_holiday,9,GL,Geylang,CC,Central Water Catchment,235,26.1111
+2026-10,weekend_holiday,9,GL,Geylang,CH,Changi,3234,359.3333
+2026-10,weekend_holiday,9,GL,Geylang,CK,Choa Chu Kang,987,109.6667
+2026-10,weekend_holiday,9,GL,Geylang,CL,Clementi,3383,375.8889
+2026-10,weekend_holiday,9,GL,Geylang,DT,Downtown Core,44935,4992.7778
+2026-10,weekend_holiday,9,GL,Geylang,GL,Geylang,482355,53595.0000
+2026-10,weekend_holiday,9,GL,Geylang,HG,Hougang,41044,4560.4444
+2026-10,weekend_holiday,9,GL,Geylang,JE,Jurong East,1091,121.2222
+2026-10,weekend_holiday,9,GL,Geylang,JW,Jurong West,1632,181.3333
+2026-10,weekend_holiday,9,GL,Geylang,KL,Kallang,115355,12817.2222
+2026-10,weekend_holiday,9,GL,Geylang,MP,Marine Parade,82141,9126.7778
+2026-10,weekend_holiday,9,GL,Geylang,MU,Museum,2605,289.4444
+2026-10,weekend_holiday,9,GL,Geylang,NT,Newton,1209,134.3333
+2026-10,weekend_holiday,9,GL,Geylang,NV,Novena,14679,1631.0000
+2026-10,weekend_holiday,9,GL,Geylang,OR,Orchard,3388,376.4444
+2026-10,weekend_holiday,9,GL,Geylang,OT,Outram,12370,1374.4444
+2026-10,weekend_holiday,9,GL,Geylang,PG,Punggol,1653,183.6667
+2026-10,weekend_holiday,9,GL,Geylang,PL,Paya Lebar,1479,164.3333
+2026-10,weekend_holiday,9,GL,Geylang,PR,Pasir Ris,3688,409.7778
+2026-10,weekend_holiday,9,GL,Geylang,QT,Queenstown,3532,392.4444
+2026-10,weekend_holiday,9,GL,Geylang,RC,Rochor,26208,2912.0000
+2026-10,weekend_holiday,9,GL,Geylang,RV,River Valley,2638,293.1111
+2026-10,weekend_holiday,9,GL,Geylang,SE,Sengkang,3489,387.6667
+2026-10,weekend_holiday,9,GL,Geylang,SG,Serangoon,37389,4154.3333
+2026-10,weekend_holiday,9,GL,Geylang,SR,Singapore River,4022,446.8889
+2026-10,weekend_holiday,9,GL,Geylang,TM,Tampines,17900,1988.8889
+2026-10,weekend_holiday,9,GL,Geylang,TN,Tanglin,3117,346.3333
+2026-10,weekend_holiday,9,GL,Geylang,TP,Toa Payoh,63280,7031.1111
+2026-10,weekend_holiday,9,GL,Geylang,WD,Woodlands,2912,323.5556
+2026-10,weekend_holiday,9,GL,Geylang,YS,Yishun,2049,227.6667
+2026-10,weekend_holiday,9,HG,Hougang,AM,Ang Mo Kio,66395,7377.2222
+2026-10,weekend_holiday,9,HG,Hougang,BD,Bedok,51191,5687.8889
+2026-10,weekend_holiday,9,HG,Hougang,BM,Bukit Merah,1447,160.7778
+2026-10,weekend_holiday,9,HG,Hougang,BS,Bishan,10742,1193.5556
+2026-10,weekend_holiday,9,HG,Hougang,BT,Bukit Timah,1690,187.7778
+2026-10,weekend_holiday,9,HG,Hougang,CC,Central Water Catchment,396,44.0000
+2026-10,weekend_holiday,9,HG,Hougang,CH,Changi,4887,543.0000
+2026-10,weekend_holiday,9,HG,Hougang,CL,Clementi,836,92.8889
+2026-10,weekend_holiday,9,HG,Hougang,DT,Downtown Core,5143,571.4444
+2026-10,weekend_holiday,9,HG,Hougang,GL,Geylang,54503,6055.8889
+2026-10,weekend_holiday,9,HG,Hougang,HG,Hougang,768782,85420.2222
+2026-10,weekend_holiday,9,HG,Hougang,JE,Jurong East,80,8.8889
+2026-10,weekend_holiday,9,HG,Hougang,KL,Kallang,8085,898.3333
+2026-10,weekend_holiday,9,HG,Hougang,MP,Marine Parade,3033,337.0000
+2026-10,weekend_holiday,9,HG,Hougang,MU,Museum,326,36.2222
+2026-10,weekend_holiday,9,HG,Hougang,NT,Newton,22,2.4444
+2026-10,weekend_holiday,9,HG,Hougang,NV,Novena,2628,292.0000
+2026-10,weekend_holiday,9,HG,Hougang,OR,Orchard,188,20.8889
+2026-10,weekend_holiday,9,HG,Hougang,OT,Outram,1694,188.2222
+2026-10,weekend_holiday,9,HG,Hougang,PG,Punggol,21715,2412.7778
+2026-10,weekend_holiday,9,HG,Hougang,PL,Paya Lebar,8669,963.2222
+2026-10,weekend_holiday,9,HG,Hougang,PR,Pasir Ris,24728,2747.5556
+2026-10,weekend_holiday,9,HG,Hougang,QT,Queenstown,1142,126.8889
+2026-10,weekend_holiday,9,HG,Hougang,RC,Rochor,4986,554.0000
+2026-10,weekend_holiday,9,HG,Hougang,RV,River Valley,28,3.1111
+2026-10,weekend_holiday,9,HG,Hougang,SE,Sengkang,133799,14866.5556
+2026-10,weekend_holiday,9,HG,Hougang,SG,Serangoon,181152,20128.0000
+2026-10,weekend_holiday,9,HG,Hougang,SL,Seletar,134,14.8889
+2026-10,weekend_holiday,9,HG,Hougang,SR,Singapore River,291,32.3333
+2026-10,weekend_holiday,9,HG,Hougang,TM,Tampines,16242,1804.6667
+2026-10,weekend_holiday,9,HG,Hougang,TN,Tanglin,621,69.0000
+2026-10,weekend_holiday,9,HG,Hougang,TP,Toa Payoh,20208,2245.3333
+2026-10,weekend_holiday,9,HG,Hougang,WD,Woodlands,7839,871.0000
+2026-10,weekend_holiday,9,HG,Hougang,YS,Yishun,4483,498.1111
+2026-10,weekend_holiday,9,JE,Jurong East,BD,Bedok,233,25.8889
+2026-10,weekend_holiday,9,JE,Jurong East,BK,Bukit Batok,60253,6694.7778
+2026-10,weekend_holiday,9,JE,Jurong East,BL,Boon Lay,4042,449.1111
+2026-10,weekend_holiday,9,JE,Jurong East,BM,Bukit Merah,10559,1173.2222
+2026-10,weekend_holiday,9,JE,Jurong East,BP,Bukit Panjang,5256,584.0000
+2026-10,weekend_holiday,9,JE,Jurong East,BS,Bishan,1032,114.6667
+2026-10,weekend_holiday,9,JE,Jurong East,BT,Bukit Timah,8262,918.0000
+2026-10,weekend_holiday,9,JE,Jurong East,CC,Central Water Catchment,496,55.1111
+2026-10,weekend_holiday,9,JE,Jurong East,CK,Choa Chu Kang,11057,1228.5556
+2026-10,weekend_holiday,9,JE,Jurong East,CL,Clementi,100392,11154.6667
+2026-10,weekend_holiday,9,JE,Jurong East,DT,Downtown Core,2808,312.0000
+2026-10,weekend_holiday,9,JE,Jurong East,GL,Geylang,854,94.8889
+2026-10,weekend_holiday,9,JE,Jurong East,HG,Hougang,105,11.6667
+2026-10,weekend_holiday,9,JE,Jurong East,JE,Jurong East,365024,40558.2222
+2026-10,weekend_holiday,9,JE,Jurong East,JW,Jurong West,140978,15664.2222
+2026-10,weekend_holiday,9,JE,Jurong East,KL,Kallang,256,28.4444
+2026-10,weekend_holiday,9,JE,Jurong East,MP,Marine Parade,40,4.4444
+2026-10,weekend_holiday,9,JE,Jurong East,MU,Museum,3171,352.3333
+2026-10,weekend_holiday,9,JE,Jurong East,NT,Newton,57,6.3333
+2026-10,weekend_holiday,9,JE,Jurong East,NV,Novena,337,37.4444
+2026-10,weekend_holiday,9,JE,Jurong East,OR,Orchard,6425,713.8889
+2026-10,weekend_holiday,9,JE,Jurong East,OT,Outram,1360,151.1111
+2026-10,weekend_holiday,9,JE,Jurong East,PN,Pioneer,124,13.7778
+2026-10,weekend_holiday,9,JE,Jurong East,QT,Queenstown,19273,2141.4444
+2026-10,weekend_holiday,9,JE,Jurong East,RC,Rochor,392,43.5556
+2026-10,weekend_holiday,9,JE,Jurong East,SG,Serangoon,358,39.7778
+2026-10,weekend_holiday,9,JE,Jurong East,SK,Sungei Kadut,850,94.4444
+2026-10,weekend_holiday,9,JE,Jurong East,SR,Singapore River,322,35.7778
+2026-10,weekend_holiday,9,JE,Jurong East,TH,Tengah,35092,3899.1111
+2026-10,weekend_holiday,9,JE,Jurong East,TN,Tanglin,462,51.3333
+2026-10,weekend_holiday,9,JE,Jurong East,TP,Toa Payoh,2827,314.1111
+2026-10,weekend_holiday,9,JE,Jurong East,WD,Woodlands,4474,497.1111
+2026-10,weekend_holiday,9,JW,Jurong West,BD,Bedok,535,59.4444
+2026-10,weekend_holiday,9,JW,Jurong West,BK,Bukit Batok,26336,2926.2222
+2026-10,weekend_holiday,9,JW,Jurong West,BL,Boon Lay,38544,4282.6667
+2026-10,weekend_holiday,9,JW,Jurong West,BM,Bukit Merah,3445,382.7778
+2026-10,weekend_holiday,9,JW,Jurong West,BP,Bukit Panjang,9471,1052.3333
+2026-10,weekend_holiday,9,JW,Jurong West,BS,Bishan,179,19.8889
+2026-10,weekend_holiday,9,JW,Jurong West,BT,Bukit Timah,7707,856.3333
+2026-10,weekend_holiday,9,JW,Jurong West,CC,Central Water Catchment,334,37.1111
+2026-10,weekend_holiday,9,JW,Jurong West,CK,Choa Chu Kang,22694,2521.5556
+2026-10,weekend_holiday,9,JW,Jurong West,CL,Clementi,21292,2365.7778
+2026-10,weekend_holiday,9,JW,Jurong West,DT,Downtown Core,1366,151.7778
+2026-10,weekend_holiday,9,JW,Jurong West,GL,Geylang,1240,137.7778
+2026-10,weekend_holiday,9,JW,Jurong West,JE,Jurong East,148171,16463.4444
+2026-10,weekend_holiday,9,JW,Jurong West,JW,Jurong West,1285030,142781.1111
+2026-10,weekend_holiday,9,JW,Jurong West,KL,Kallang,98,10.8889
+2026-10,weekend_holiday,9,JW,Jurong West,MU,Museum,1619,179.8889
+2026-10,weekend_holiday,9,JW,Jurong West,NV,Novena,170,18.8889
+2026-10,weekend_holiday,9,JW,Jurong West,OR,Orchard,3937,437.4444
+2026-10,weekend_holiday,9,JW,Jurong West,OT,Outram,201,22.3333
+2026-10,weekend_holiday,9,JW,Jurong West,PN,Pioneer,21192,2354.6667
+2026-10,weekend_holiday,9,JW,Jurong West,QT,Queenstown,6361,706.7778
+2026-10,weekend_holiday,9,JW,Jurong West,SK,Sungei Kadut,148,16.4444
+2026-10,weekend_holiday,9,JW,Jurong West,SR,Singapore River,38,4.2222
+2026-10,weekend_holiday,9,JW,Jurong West,TH,Tengah,11909,1323.2222
+2026-10,weekend_holiday,9,JW,Jurong West,TN,Tanglin,376,41.7778
+2026-10,weekend_holiday,9,JW,Jurong West,TP,Toa Payoh,1753,194.7778
+2026-10,weekend_holiday,9,JW,Jurong West,TS,Tuas,2734,303.7778
+2026-10,weekend_holiday,9,JW,Jurong West,WC,Western Water Catchment,60098,6677.5556
+2026-10,weekend_holiday,9,JW,Jurong West,WD,Woodlands,1464,162.6667
+2026-10,weekend_holiday,9,KL,Kallang,AM,Ang Mo Kio,9011,1001.2222
+2026-10,weekend_holiday,9,KL,Kallang,BD,Bedok,21610,2401.1111
+2026-10,weekend_holiday,9,KL,Kallang,BK,Bukit Batok,7932,881.3333
+2026-10,weekend_holiday,9,KL,Kallang,BL,Boon Lay,98,10.8889
+2026-10,weekend_holiday,9,KL,Kallang,BM,Bukit Merah,12585,1398.3333
+2026-10,weekend_holiday,9,KL,Kallang,BP,Bukit Panjang,2363,262.5556
+2026-10,weekend_holiday,9,KL,Kallang,BS,Bishan,5296,588.4444
+2026-10,weekend_holiday,9,KL,Kallang,BT,Bukit Timah,6622,735.7778
+2026-10,weekend_holiday,9,KL,Kallang,CC,Central Water Catchment,647,71.8889
+2026-10,weekend_holiday,9,KL,Kallang,CH,Changi,404,44.8889
+2026-10,weekend_holiday,9,KL,Kallang,CK,Choa Chu Kang,1500,166.6667
+2026-10,weekend_holiday,9,KL,Kallang,CL,Clementi,1591,176.7778
+2026-10,weekend_holiday,9,KL,Kallang,DT,Downtown Core,49076,5452.8889
+2026-10,weekend_holiday,9,KL,Kallang,GL,Geylang,110010,12223.3333
+2026-10,weekend_holiday,9,KL,Kallang,HG,Hougang,7096,788.4444
+2026-10,weekend_holiday,9,KL,Kallang,JE,Jurong East,486,54.0000
+2026-10,weekend_holiday,9,KL,Kallang,JW,Jurong West,157,17.4444
+2026-10,weekend_holiday,9,KL,Kallang,KL,Kallang,267995,29777.2222
+2026-10,weekend_holiday,9,KL,Kallang,MD,Mandai,352,39.1111
+2026-10,weekend_holiday,9,KL,Kallang,MP,Marine Parade,9905,1100.5556
+2026-10,weekend_holiday,9,KL,Kallang,MU,Museum,7907,878.5556
+2026-10,weekend_holiday,9,KL,Kallang,NT,Newton,1089,121.0000
+2026-10,weekend_holiday,9,KL,Kallang,NV,Novena,60116,6679.5556
+2026-10,weekend_holiday,9,KL,Kallang,OR,Orchard,5336,592.8889
+2026-10,weekend_holiday,9,KL,Kallang,OT,Outram,11011,1223.4444
+2026-10,weekend_holiday,9,KL,Kallang,PG,Punggol,327,36.3333
+2026-10,weekend_holiday,9,KL,Kallang,PR,Pasir Ris,573,63.6667
+2026-10,weekend_holiday,9,KL,Kallang,QT,Queenstown,2702,300.2222
+2026-10,weekend_holiday,9,KL,Kallang,RC,Rochor,53887,5987.4444
+2026-10,weekend_holiday,9,KL,Kallang,RV,River Valley,5204,578.2222
+2026-10,weekend_holiday,9,KL,Kallang,SB,Sembawang,673,74.7778
+2026-10,weekend_holiday,9,KL,Kallang,SE,Sengkang,520,57.7778
+2026-10,weekend_holiday,9,KL,Kallang,SG,Serangoon,12526,1391.7778
+2026-10,weekend_holiday,9,KL,Kallang,SK,Sungei Kadut,55,6.1111
+2026-10,weekend_holiday,9,KL,Kallang,SR,Singapore River,4668,518.6667
+2026-10,weekend_holiday,9,KL,Kallang,TM,Tampines,11263,1251.4444
+2026-10,weekend_holiday,9,KL,Kallang,TN,Tanglin,2898,322.0000
+2026-10,weekend_holiday,9,KL,Kallang,TP,Toa Payoh,65434,7270.4444
+2026-10,weekend_holiday,9,KL,Kallang,WD,Woodlands,2158,239.7778
+2026-10,weekend_holiday,9,KL,Kallang,YS,Yishun,13200,1466.6667
+2026-10,weekend_holiday,9,LK,Lim Chu Kang,BP,Bukit Panjang,321,35.6667
+2026-10,weekend_holiday,9,LK,Lim Chu Kang,CK,Choa Chu Kang,1861,206.7778
+2026-10,weekend_holiday,9,LK,Lim Chu Kang,LK,Lim Chu Kang,116,12.8889
+2026-10,weekend_holiday,9,LK,Lim Chu Kang,SK,Sungei Kadut,1938,215.3333
+2026-10,weekend_holiday,9,LK,Lim Chu Kang,WC,Western Water Catchment,879,97.6667
+2026-10,weekend_holiday,9,LK,Lim Chu Kang,WD,Woodlands,929,103.2222
+2026-10,weekend_holiday,9,MD,Mandai,AM,Ang Mo Kio,338,37.5556
+2026-10,weekend_holiday,9,MD,Mandai,CC,Central Water Catchment,751,83.4444
+2026-10,weekend_holiday,9,MD,Mandai,CK,Choa Chu Kang,5,0.5556
+2026-10,weekend_holiday,9,MD,Mandai,MD,Mandai,1055,117.2222
+2026-10,weekend_holiday,9,MD,Mandai,SB,Sembawang,10725,1191.6667
+2026-10,weekend_holiday,9,MD,Mandai,SK,Sungei Kadut,2,0.2222
+2026-10,weekend_holiday,9,MD,Mandai,WD,Woodlands,5496,610.6667
+2026-10,weekend_holiday,9,MD,Mandai,YS,Yishun,8471,941.2222
+2026-10,weekend_holiday,9,MP,Marine Parade,AM,Ang Mo Kio,894,99.3333
+2026-10,weekend_holiday,9,MP,Marine Parade,BD,Bedok,71052,7894.6667
+2026-10,weekend_holiday,9,MP,Marine Parade,BL,Boon Lay,22,2.4444
+2026-10,weekend_holiday,9,MP,Marine Parade,BM,Bukit Merah,4186,465.1111
+2026-10,weekend_holiday,9,MP,Marine Parade,BP,Bukit Panjang,1466,162.8889
+2026-10,weekend_holiday,9,MP,Marine Parade,BS,Bishan,176,19.5556
+2026-10,weekend_holiday,9,MP,Marine Parade,BT,Bukit Timah,283,31.4444
+2026-10,weekend_holiday,9,MP,Marine Parade,CH,Changi,4844,538.2222
+2026-10,weekend_holiday,9,MP,Marine Parade,CL,Clementi,387,43.0000
+2026-10,weekend_holiday,9,MP,Marine Parade,DT,Downtown Core,22350,2483.3333
+2026-10,weekend_holiday,9,MP,Marine Parade,GL,Geylang,87982,9775.7778
+2026-10,weekend_holiday,9,MP,Marine Parade,HG,Hougang,2939,326.5556
+2026-10,weekend_holiday,9,MP,Marine Parade,JE,Jurong East,186,20.6667
+2026-10,weekend_holiday,9,MP,Marine Parade,JW,Jurong West,55,6.1111
+2026-10,weekend_holiday,9,MP,Marine Parade,KL,Kallang,19669,2185.4444
+2026-10,weekend_holiday,9,MP,Marine Parade,MP,Marine Parade,62725,6969.4444
+2026-10,weekend_holiday,9,MP,Marine Parade,MU,Museum,4381,486.7778
+2026-10,weekend_holiday,9,MP,Marine Parade,NT,Newton,1080,120.0000
+2026-10,weekend_holiday,9,MP,Marine Parade,NV,Novena,1935,215.0000
+2026-10,weekend_holiday,9,MP,Marine Parade,OR,Orchard,4659,517.6667
+2026-10,weekend_holiday,9,MP,Marine Parade,OT,Outram,970,107.7778
+2026-10,weekend_holiday,9,MP,Marine Parade,PG,Punggol,438,48.6667
+2026-10,weekend_holiday,9,MP,Marine Parade,PR,Pasir Ris,1424,158.2222
+2026-10,weekend_holiday,9,MP,Marine Parade,QT,Queenstown,1120,124.4444
+2026-10,weekend_holiday,9,MP,Marine Parade,RC,Rochor,10542,1171.3333
+2026-10,weekend_holiday,9,MP,Marine Parade,RV,River Valley,2437,270.7778
+2026-10,weekend_holiday,9,MP,Marine Parade,SE,Sengkang,710,78.8889
+2026-10,weekend_holiday,9,MP,Marine Parade,SG,Serangoon,3724,413.7778
+2026-10,weekend_holiday,9,MP,Marine Parade,SR,Singapore River,1031,114.5556
+2026-10,weekend_holiday,9,MP,Marine Parade,TM,Tampines,9982,1109.1111
+2026-10,weekend_holiday,9,MP,Marine Parade,TN,Tanglin,1156,128.4444
+2026-10,weekend_holiday,9,MP,Marine Parade,TP,Toa Payoh,3512,390.2222
+2026-10,weekend_holiday,9,MP,Marine Parade,WD,Woodlands,1369,152.1111
+2026-10,weekend_holiday,9,MP,Marine Parade,YS,Yishun,88,9.7778
+2026-10,weekend_holiday,9,MS,Marina South,DT,Downtown Core,213,23.6667
+2026-10,weekend_holiday,9,MS,Marina South,MS,Marina South,51,5.6667
+2026-10,weekend_holiday,9,MS,Marina South,SV,Straits View,155,17.2222
+2026-10,weekend_holiday,9,MU,Museum,AM,Ang Mo Kio,1358,150.8889
+2026-10,weekend_holiday,9,MU,Museum,BD,Bedok,4687,520.7778
+2026-10,weekend_holiday,9,MU,Museum,BK,Bukit Batok,2687,298.5556
+2026-10,weekend_holiday,9,MU,Museum,BM,Bukit Merah,10863,1207.0000
+2026-10,weekend_holiday,9,MU,Museum,BP,Bukit Panjang,17202,1911.3333
+2026-10,weekend_holiday,9,MU,Museum,BS,Bishan,945,105.0000
+2026-10,weekend_holiday,9,MU,Museum,BT,Bukit Timah,5144,571.5556
+2026-10,weekend_holiday,9,MU,Museum,CC,Central Water Catchment,171,19.0000
+2026-10,weekend_holiday,9,MU,Museum,CH,Changi,3962,440.2222
+2026-10,weekend_holiday,9,MU,Museum,CK,Choa Chu Kang,5551,616.7778
+2026-10,weekend_holiday,9,MU,Museum,CL,Clementi,2152,239.1111
+2026-10,weekend_holiday,9,MU,Museum,DT,Downtown Core,21231,2359.0000
+2026-10,weekend_holiday,9,MU,Museum,GL,Geylang,9415,1046.1111
+2026-10,weekend_holiday,9,MU,Museum,HG,Hougang,1376,152.8889
+2026-10,weekend_holiday,9,MU,Museum,JE,Jurong East,1686,187.3333
+2026-10,weekend_holiday,9,MU,Museum,JW,Jurong West,1297,144.1111
+2026-10,weekend_holiday,9,MU,Museum,KL,Kallang,12882,1431.3333
+2026-10,weekend_holiday,9,MU,Museum,MD,Mandai,52,5.7778
+2026-10,weekend_holiday,9,MU,Museum,MP,Marine Parade,6314,701.5556
+2026-10,weekend_holiday,9,MU,Museum,MU,Museum,10949,1216.5556
+2026-10,weekend_holiday,9,MU,Museum,NT,Newton,1504,167.1111
+2026-10,weekend_holiday,9,MU,Museum,NV,Novena,7589,843.2222
+2026-10,weekend_holiday,9,MU,Museum,OR,Orchard,21788,2420.8889
+2026-10,weekend_holiday,9,MU,Museum,OT,Outram,5296,588.4444
+2026-10,weekend_holiday,9,MU,Museum,PR,Pasir Ris,296,32.8889
+2026-10,weekend_holiday,9,MU,Museum,QT,Queenstown,4167,463.0000
+2026-10,weekend_holiday,9,MU,Museum,RC,Rochor,21131,2347.8889
+2026-10,weekend_holiday,9,MU,Museum,RV,River Valley,6425,713.8889
+2026-10,weekend_holiday,9,MU,Museum,SB,Sembawang,75,8.3333
+2026-10,weekend_holiday,9,MU,Museum,SE,Sengkang,122,13.5556
+2026-10,weekend_holiday,9,MU,Museum,SG,Serangoon,1149,127.6667
+2026-10,weekend_holiday,9,MU,Museum,SI,Southern Islands,168,18.6667
+2026-10,weekend_holiday,9,MU,Museum,SK,Sungei Kadut,173,19.2222
+2026-10,weekend_holiday,9,MU,Museum,SR,Singapore River,4661,517.8889
+2026-10,weekend_holiday,9,MU,Museum,TM,Tampines,1036,115.1111
+2026-10,weekend_holiday,9,MU,Museum,TN,Tanglin,8131,903.4444
+2026-10,weekend_holiday,9,MU,Museum,TP,Toa Payoh,1595,177.2222
+2026-10,weekend_holiday,9,MU,Museum,WD,Woodlands,181,20.1111
+2026-10,weekend_holiday,9,MU,Museum,YS,Yishun,1088,120.8889
+2026-10,weekend_holiday,9,NT,Newton,AM,Ang Mo Kio,75,8.3333
+2026-10,weekend_holiday,9,NT,Newton,BD,Bedok,339,37.6667
+2026-10,weekend_holiday,9,NT,Newton,BK,Bukit Batok,338,37.5556
+2026-10,weekend_holiday,9,NT,Newton,BM,Bukit Merah,1717,190.7778
+2026-10,weekend_holiday,9,NT,Newton,BP,Bukit Panjang,3009,334.3333
+2026-10,weekend_holiday,9,NT,Newton,BS,Bishan,433,48.1111
+2026-10,weekend_holiday,9,NT,Newton,BT,Bukit Timah,3077,341.8889
+2026-10,weekend_holiday,9,NT,Newton,CC,Central Water Catchment,35,3.8889
+2026-10,weekend_holiday,9,NT,Newton,CK,Choa Chu Kang,571,63.4444
+2026-10,weekend_holiday,9,NT,Newton,CL,Clementi,95,10.5556
+2026-10,weekend_holiday,9,NT,Newton,DT,Downtown Core,309,34.3333
+2026-10,weekend_holiday,9,NT,Newton,GL,Geylang,294,32.6667
+2026-10,weekend_holiday,9,NT,Newton,HG,Hougang,11,1.2222
+2026-10,weekend_holiday,9,NT,Newton,JE,Jurong East,50,5.5556
+2026-10,weekend_holiday,9,NT,Newton,MD,Mandai,34,3.7778
+2026-10,weekend_holiday,9,NT,Newton,MU,Museum,1306,145.1111
+2026-10,weekend_holiday,9,NT,Newton,NT,Newton,6313,701.4444
+2026-10,weekend_holiday,9,NT,Newton,NV,Novena,15773,1752.5556
+2026-10,weekend_holiday,9,NT,Newton,OR,Orchard,12614,1401.5556
+2026-10,weekend_holiday,9,NT,Newton,OT,Outram,482,53.5556
+2026-10,weekend_holiday,9,NT,Newton,PR,Pasir Ris,102,11.3333
+2026-10,weekend_holiday,9,NT,Newton,QT,Queenstown,353,39.2222
+2026-10,weekend_holiday,9,NT,Newton,RV,River Valley,2198,244.2222
+2026-10,weekend_holiday,9,NT,Newton,SB,Sembawang,19,2.1111
+2026-10,weekend_holiday,9,NT,Newton,SG,Serangoon,54,6.0000
+2026-10,weekend_holiday,9,NT,Newton,SK,Sungei Kadut,235,26.1111
+2026-10,weekend_holiday,9,NT,Newton,SR,Singapore River,944,104.8889
+2026-10,weekend_holiday,9,NT,Newton,TM,Tampines,134,14.8889
+2026-10,weekend_holiday,9,NT,Newton,TN,Tanglin,9012,1001.3333
+2026-10,weekend_holiday,9,NT,Newton,TP,Toa Payoh,1101,122.3333
+2026-10,weekend_holiday,9,NT,Newton,WD,Woodlands,596,66.2222
+2026-10,weekend_holiday,9,NT,Newton,YS,Yishun,7,0.7778
+2026-10,weekend_holiday,9,NV,Novena,AM,Ang Mo Kio,5622,624.6667
+2026-10,weekend_holiday,9,NV,Novena,BD,Bedok,3270,363.3333
+2026-10,weekend_holiday,9,NV,Novena,BK,Bukit Batok,4747,527.4444
+2026-10,weekend_holiday,9,NV,Novena,BL,Boon Lay,133,14.7778
+2026-10,weekend_holiday,9,NV,Novena,BM,Bukit Merah,8950,994.4444
+2026-10,weekend_holiday,9,NV,Novena,BP,Bukit Panjang,9464,1051.5556
+2026-10,weekend_holiday,9,NV,Novena,BS,Bishan,11919,1324.3333
+2026-10,weekend_holiday,9,NV,Novena,BT,Bukit Timah,8403,933.6667
+2026-10,weekend_holiday,9,NV,Novena,CC,Central Water Catchment,2676,297.3333
+2026-10,weekend_holiday,9,NV,Novena,CK,Choa Chu Kang,1426,158.4444
+2026-10,weekend_holiday,9,NV,Novena,CL,Clementi,2200,244.4444
+2026-10,weekend_holiday,9,NV,Novena,DT,Downtown Core,19981,2220.1111
+2026-10,weekend_holiday,9,NV,Novena,GL,Geylang,9800,1088.8889
+2026-10,weekend_holiday,9,NV,Novena,HG,Hougang,1517,168.5556
+2026-10,weekend_holiday,9,NV,Novena,JE,Jurong East,1085,120.5556
+2026-10,weekend_holiday,9,NV,Novena,JW,Jurong West,594,66.0000
+2026-10,weekend_holiday,9,NV,Novena,KL,Kallang,64782,7198.0000
+2026-10,weekend_holiday,9,NV,Novena,MD,Mandai,510,56.6667
+2026-10,weekend_holiday,9,NV,Novena,MP,Marine Parade,1048,116.4444
+2026-10,weekend_holiday,9,NV,Novena,MU,Museum,5268,585.3333
+2026-10,weekend_holiday,9,NV,Novena,NT,Newton,13583,1509.2222
+2026-10,weekend_holiday,9,NV,Novena,NV,Novena,130431,14492.3333
+2026-10,weekend_holiday,9,NV,Novena,OR,Orchard,30674,3408.2222
+2026-10,weekend_holiday,9,NV,Novena,OT,Outram,4860,540.0000
+2026-10,weekend_holiday,9,NV,Novena,PR,Pasir Ris,418,46.4444
+2026-10,weekend_holiday,9,NV,Novena,QT,Queenstown,5389,598.7778
+2026-10,weekend_holiday,9,NV,Novena,RC,Rochor,35731,3970.1111
+2026-10,weekend_holiday,9,NV,Novena,RV,River Valley,2849,316.5556
+2026-10,weekend_holiday,9,NV,Novena,SB,Sembawang,661,73.4444
+2026-10,weekend_holiday,9,NV,Novena,SE,Sengkang,75,8.3333
+2026-10,weekend_holiday,9,NV,Novena,SG,Serangoon,1530,170.0000
+2026-10,weekend_holiday,9,NV,Novena,SK,Sungei Kadut,189,21.0000
+2026-10,weekend_holiday,9,NV,Novena,SR,Singapore River,2851,316.7778
+2026-10,weekend_holiday,9,NV,Novena,TM,Tampines,2719,302.1111
+2026-10,weekend_holiday,9,NV,Novena,TN,Tanglin,11132,1236.8889
+2026-10,weekend_holiday,9,NV,Novena,TP,Toa Payoh,56750,6305.5556
+2026-10,weekend_holiday,9,NV,Novena,WD,Woodlands,2186,242.8889
+2026-10,weekend_holiday,9,NV,Novena,YS,Yishun,1355,150.5556
+2026-10,weekend_holiday,9,OR,Orchard,AM,Ang Mo Kio,1344,149.3333
+2026-10,weekend_holiday,9,OR,Orchard,BD,Bedok,8890,987.7778
+2026-10,weekend_holiday,9,OR,Orchard,BK,Bukit Batok,5207,578.5556
+2026-10,weekend_holiday,9,OR,Orchard,BM,Bukit Merah,26946,2994.0000
+2026-10,weekend_holiday,9,OR,Orchard,BP,Bukit Panjang,29242,3249.1111
+2026-10,weekend_holiday,9,OR,Orchard,BS,Bishan,2370,263.3333
+2026-10,weekend_holiday,9,OR,Orchard,BT,Bukit Timah,7711,856.7778
+2026-10,weekend_holiday,9,OR,Orchard,CC,Central Water Catchment,314,34.8889
+2026-10,weekend_holiday,9,OR,Orchard,CH,Changi,3969,441.0000
+2026-10,weekend_holiday,9,OR,Orchard,CK,Choa Chu Kang,9089,1009.8889
+2026-10,weekend_holiday,9,OR,Orchard,CL,Clementi,6167,685.2222
+2026-10,weekend_holiday,9,OR,Orchard,DT,Downtown Core,20499,2277.6667
+2026-10,weekend_holiday,9,OR,Orchard,GL,Geylang,11297,1255.2222
+2026-10,weekend_holiday,9,OR,Orchard,HG,Hougang,359,39.8889
+2026-10,weekend_holiday,9,OR,Orchard,JE,Jurong East,3118,346.4444
+2026-10,weekend_holiday,9,OR,Orchard,JW,Jurong West,1961,217.8889
+2026-10,weekend_holiday,9,OR,Orchard,KL,Kallang,11954,1328.2222
+2026-10,weekend_holiday,9,OR,Orchard,MD,Mandai,200,22.2222
+2026-10,weekend_holiday,9,OR,Orchard,MP,Marine Parade,6678,742.0000
+2026-10,weekend_holiday,9,OR,Orchard,MU,Museum,54581,6064.5556
+2026-10,weekend_holiday,9,OR,Orchard,NT,Newton,10660,1184.4444
+2026-10,weekend_holiday,9,OR,Orchard,NV,Novena,23423,2602.5556
+2026-10,weekend_holiday,9,OR,Orchard,OR,Orchard,29039,3226.5556
+2026-10,weekend_holiday,9,OR,Orchard,OT,Outram,11736,1304.0000
+2026-10,weekend_holiday,9,OR,Orchard,PR,Pasir Ris,980,108.8889
+2026-10,weekend_holiday,9,OR,Orchard,QT,Queenstown,11975,1330.5556
+2026-10,weekend_holiday,9,OR,Orchard,RC,Rochor,19523,2169.2222
+2026-10,weekend_holiday,9,OR,Orchard,RV,River Valley,8084,898.2222
+2026-10,weekend_holiday,9,OR,Orchard,SB,Sembawang,246,27.3333
+2026-10,weekend_holiday,9,OR,Orchard,SG,Serangoon,1166,129.5556
+2026-10,weekend_holiday,9,OR,Orchard,SI,Southern Islands,1488,165.3333
+2026-10,weekend_holiday,9,OR,Orchard,SR,Singapore River,10155,1128.3333
+2026-10,weekend_holiday,9,OR,Orchard,TM,Tampines,4731,525.6667
+2026-10,weekend_holiday,9,OR,Orchard,TN,Tanglin,16364,1818.2222
+2026-10,weekend_holiday,9,OR,Orchard,TP,Toa Payoh,5246,582.8889
+2026-10,weekend_holiday,9,OR,Orchard,YS,Yishun,67,7.4444
+2026-10,weekend_holiday,9,OT,Outram,AM,Ang Mo Kio,1971,219.0000
+2026-10,weekend_holiday,9,OT,Outram,BD,Bedok,3676,408.4444
+2026-10,weekend_holiday,9,OT,Outram,BK,Bukit Batok,794,88.2222
+2026-10,weekend_holiday,9,OT,Outram,BM,Bukit Merah,100691,11187.8889
+2026-10,weekend_holiday,9,OT,Outram,BP,Bukit Panjang,3274,363.7778
+2026-10,weekend_holiday,9,OT,Outram,BS,Bishan,1324,147.1111
+2026-10,weekend_holiday,9,OT,Outram,BT,Bukit Timah,1380,153.3333
+2026-10,weekend_holiday,9,OT,Outram,CC,Central Water Catchment,72,8.0000
+2026-10,weekend_holiday,9,OT,Outram,CH,Changi,266,29.5556
+2026-10,weekend_holiday,9,OT,Outram,CK,Choa Chu Kang,2673,297.0000
+2026-10,weekend_holiday,9,OT,Outram,CL,Clementi,5935,659.4444
+2026-10,weekend_holiday,9,OT,Outram,DT,Downtown Core,9111,1012.3333
+2026-10,weekend_holiday,9,OT,Outram,GL,Geylang,10938,1215.3333
+2026-10,weekend_holiday,9,OT,Outram,HG,Hougang,1276,141.7778
+2026-10,weekend_holiday,9,OT,Outram,JE,Jurong East,1877,208.5556
+2026-10,weekend_holiday,9,OT,Outram,JW,Jurong West,39,4.3333
+2026-10,weekend_holiday,9,OT,Outram,KL,Kallang,11260,1251.1111
+2026-10,weekend_holiday,9,OT,Outram,MD,Mandai,7,0.7778
+2026-10,weekend_holiday,9,OT,Outram,MP,Marine Parade,982,109.1111
+2026-10,weekend_holiday,9,OT,Outram,MU,Museum,9768,1085.3333
+2026-10,weekend_holiday,9,OT,Outram,NT,Newton,347,38.5556
+2026-10,weekend_holiday,9,OT,Outram,NV,Novena,4912,545.7778
+2026-10,weekend_holiday,9,OT,Outram,OR,Orchard,7180,797.7778
+2026-10,weekend_holiday,9,OT,Outram,OT,Outram,31506,3500.6667
+2026-10,weekend_holiday,9,OT,Outram,PR,Pasir Ris,290,32.2222
+2026-10,weekend_holiday,9,OT,Outram,QT,Queenstown,11654,1294.8889
+2026-10,weekend_holiday,9,OT,Outram,RC,Rochor,14484,1609.3333
+2026-10,weekend_holiday,9,OT,Outram,RV,River Valley,1383,153.6667
+2026-10,weekend_holiday,9,OT,Outram,SB,Sembawang,20,2.2222
+2026-10,weekend_holiday,9,OT,Outram,SE,Sengkang,296,32.8889
+2026-10,weekend_holiday,9,OT,Outram,SG,Serangoon,826,91.7778
+2026-10,weekend_holiday,9,OT,Outram,SI,Southern Islands,325,36.1111
+2026-10,weekend_holiday,9,OT,Outram,SK,Sungei Kadut,86,9.5556
+2026-10,weekend_holiday,9,OT,Outram,SR,Singapore River,12592,1399.1111
+2026-10,weekend_holiday,9,OT,Outram,TM,Tampines,310,34.4444
+2026-10,weekend_holiday,9,OT,Outram,TN,Tanglin,1845,205.0000
+2026-10,weekend_holiday,9,OT,Outram,TP,Toa Payoh,3689,409.8889
+2026-10,weekend_holiday,9,OT,Outram,WD,Woodlands,255,28.3333
+2026-10,weekend_holiday,9,OT,Outram,YS,Yishun,1642,182.4444
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,BK,Bukit Batok,16,1.7778
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,BP,Bukit Panjang,18,2.0000
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,BT,Bukit Timah,1,0.1111
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,JE,Jurong East,5,0.5556
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,OUTSIDE,Outside planning polygons,16464,1829.3333
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,RC,Rochor,6,0.6667
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,SK,Sungei Kadut,22,2.4444
+2026-10,weekend_holiday,9,OUTSIDE,Outside planning polygons,WD,Woodlands,182810,20312.2222
+2026-10,weekend_holiday,9,PG,Punggol,AM,Ang Mo Kio,1523,169.2222
+2026-10,weekend_holiday,9,PG,Punggol,BD,Bedok,2745,305.0000
+2026-10,weekend_holiday,9,PG,Punggol,BS,Bishan,360,40.0000
+2026-10,weekend_holiday,9,PG,Punggol,CH,Changi,29184,3242.6667
+2026-10,weekend_holiday,9,PG,Punggol,GL,Geylang,1589,176.5556
+2026-10,weekend_holiday,9,PG,Punggol,HG,Hougang,18978,2108.6667
+2026-10,weekend_holiday,9,PG,Punggol,KL,Kallang,155,17.2222
+2026-10,weekend_holiday,9,PG,Punggol,MP,Marine Parade,302,33.5556
+2026-10,weekend_holiday,9,PG,Punggol,PG,Punggol,356344,39593.7778
+2026-10,weekend_holiday,9,PG,Punggol,PL,Paya Lebar,3,0.3333
+2026-10,weekend_holiday,9,PG,Punggol,PR,Pasir Ris,42195,4688.3333
+2026-10,weekend_holiday,9,PG,Punggol,SB,Sembawang,802,89.1111
+2026-10,weekend_holiday,9,PG,Punggol,SE,Sengkang,58122,6458.0000
+2026-10,weekend_holiday,9,PG,Punggol,SG,Serangoon,1421,157.8889
+2026-10,weekend_holiday,9,PG,Punggol,SL,Seletar,5423,602.5556
+2026-10,weekend_holiday,9,PG,Punggol,TM,Tampines,64882,7209.1111
+2026-10,weekend_holiday,9,PG,Punggol,TP,Toa Payoh,136,15.1111
+2026-10,weekend_holiday,9,PG,Punggol,WD,Woodlands,6,0.6667
+2026-10,weekend_holiday,9,PG,Punggol,YS,Yishun,23877,2653.0000
+2026-10,weekend_holiday,9,PL,Paya Lebar,AM,Ang Mo Kio,595,66.1111
+2026-10,weekend_holiday,9,PL,Paya Lebar,BD,Bedok,890,98.8889
+2026-10,weekend_holiday,9,PL,Paya Lebar,GL,Geylang,3116,346.2222
+2026-10,weekend_holiday,9,PL,Paya Lebar,HG,Hougang,8411,934.5556
+2026-10,weekend_holiday,9,PL,Paya Lebar,KL,Kallang,126,14.0000
+2026-10,weekend_holiday,9,PL,Paya Lebar,NV,Novena,39,4.3333
+2026-10,weekend_holiday,9,PL,Paya Lebar,PG,Punggol,6090,676.6667
+2026-10,weekend_holiday,9,PL,Paya Lebar,PL,Paya Lebar,4039,448.7778
+2026-10,weekend_holiday,9,PL,Paya Lebar,PR,Pasir Ris,7352,816.8889
+2026-10,weekend_holiday,9,PL,Paya Lebar,SE,Sengkang,11282,1253.5556
+2026-10,weekend_holiday,9,PL,Paya Lebar,SG,Serangoon,222,24.6667
+2026-10,weekend_holiday,9,PL,Paya Lebar,SL,Seletar,1029,114.3333
+2026-10,weekend_holiday,9,PL,Paya Lebar,TM,Tampines,9874,1097.1111
+2026-10,weekend_holiday,9,PL,Paya Lebar,TP,Toa Payoh,600,66.6667
+2026-10,weekend_holiday,9,PL,Paya Lebar,WD,Woodlands,7328,814.2222
+2026-10,weekend_holiday,9,PN,Pioneer,BK,Bukit Batok,5,0.5556
+2026-10,weekend_holiday,9,PN,Pioneer,BL,Boon Lay,416,46.2222
+2026-10,weekend_holiday,9,PN,Pioneer,BP,Bukit Panjang,249,27.6667
+2026-10,weekend_holiday,9,PN,Pioneer,CK,Choa Chu Kang,798,88.6667
+2026-10,weekend_holiday,9,PN,Pioneer,CL,Clementi,143,15.8889
+2026-10,weekend_holiday,9,PN,Pioneer,JE,Jurong East,188,20.8889
+2026-10,weekend_holiday,9,PN,Pioneer,JW,Jurong West,28320,3146.6667
+2026-10,weekend_holiday,9,PN,Pioneer,PN,Pioneer,80855,8983.8889
+2026-10,weekend_holiday,9,PN,Pioneer,TS,Tuas,21383,2375.8889
+2026-10,weekend_holiday,9,PN,Pioneer,WC,Western Water Catchment,3,0.3333
+2026-10,weekend_holiday,9,PR,Pasir Ris,AM,Ang Mo Kio,1698,188.6667
+2026-10,weekend_holiday,9,PR,Pasir Ris,BD,Bedok,14921,1657.8889
+2026-10,weekend_holiday,9,PR,Pasir Ris,BM,Bukit Merah,184,20.4444
+2026-10,weekend_holiday,9,PR,Pasir Ris,BS,Bishan,1126,125.1111
+2026-10,weekend_holiday,9,PR,Pasir Ris,CH,Changi,47559,5284.3333
+2026-10,weekend_holiday,9,PR,Pasir Ris,DT,Downtown Core,570,63.3333
+2026-10,weekend_holiday,9,PR,Pasir Ris,GL,Geylang,1993,221.4444
+2026-10,weekend_holiday,9,PR,Pasir Ris,HG,Hougang,24481,2720.1111
+2026-10,weekend_holiday,9,PR,Pasir Ris,KL,Kallang,419,46.5556
+2026-10,weekend_holiday,9,PR,Pasir Ris,MP,Marine Parade,1551,172.3333
+2026-10,weekend_holiday,9,PR,Pasir Ris,MU,Museum,97,10.7778
+2026-10,weekend_holiday,9,PR,Pasir Ris,NT,Newton,88,9.7778
+2026-10,weekend_holiday,9,PR,Pasir Ris,NV,Novena,729,81.0000
+2026-10,weekend_holiday,9,PR,Pasir Ris,OR,Orchard,896,99.5556
+2026-10,weekend_holiday,9,PR,Pasir Ris,OT,Outram,208,23.1111
+2026-10,weekend_holiday,9,PR,Pasir Ris,PG,Punggol,20394,2266.0000
+2026-10,weekend_holiday,9,PR,Pasir Ris,PL,Paya Lebar,5,0.5556
+2026-10,weekend_holiday,9,PR,Pasir Ris,PR,Pasir Ris,544695,60521.6667
+2026-10,weekend_holiday,9,PR,Pasir Ris,RC,Rochor,22,2.4444
+2026-10,weekend_holiday,9,PR,Pasir Ris,RV,River Valley,47,5.2222
+2026-10,weekend_holiday,9,PR,Pasir Ris,SE,Sengkang,35178,3908.6667
+2026-10,weekend_holiday,9,PR,Pasir Ris,SG,Serangoon,5640,626.6667
+2026-10,weekend_holiday,9,PR,Pasir Ris,SL,Seletar,416,46.2222
+2026-10,weekend_holiday,9,PR,Pasir Ris,SR,Singapore River,87,9.6667
+2026-10,weekend_holiday,9,PR,Pasir Ris,TM,Tampines,121457,13495.2222
+2026-10,weekend_holiday,9,PR,Pasir Ris,TP,Toa Payoh,1069,118.7778
+2026-10,weekend_holiday,9,PR,Pasir Ris,YS,Yishun,3287,365.2222
+2026-10,weekend_holiday,9,QT,Queenstown,AM,Ang Mo Kio,965,107.2222
+2026-10,weekend_holiday,9,QT,Queenstown,BD,Bedok,1835,203.8889
+2026-10,weekend_holiday,9,QT,Queenstown,BK,Bukit Batok,10203,1133.6667
+2026-10,weekend_holiday,9,QT,Queenstown,BL,Boon Lay,151,16.7778
+2026-10,weekend_holiday,9,QT,Queenstown,BM,Bukit Merah,124231,13803.4444
+2026-10,weekend_holiday,9,QT,Queenstown,BP,Bukit Panjang,1778,197.5556
+2026-10,weekend_holiday,9,QT,Queenstown,BS,Bishan,2146,238.4444
+2026-10,weekend_holiday,9,QT,Queenstown,BT,Bukit Timah,44773,4974.7778
+2026-10,weekend_holiday,9,QT,Queenstown,CC,Central Water Catchment,1045,116.1111
+2026-10,weekend_holiday,9,QT,Queenstown,CK,Choa Chu Kang,745,82.7778
+2026-10,weekend_holiday,9,QT,Queenstown,CL,Clementi,106387,11820.7778
+2026-10,weekend_holiday,9,QT,Queenstown,DT,Downtown Core,8205,911.6667
+2026-10,weekend_holiday,9,QT,Queenstown,GL,Geylang,3297,366.3333
+2026-10,weekend_holiday,9,QT,Queenstown,HG,Hougang,1179,131.0000
+2026-10,weekend_holiday,9,QT,Queenstown,JE,Jurong East,20071,2230.1111
+2026-10,weekend_holiday,9,QT,Queenstown,JW,Jurong West,6537,726.3333
+2026-10,weekend_holiday,9,QT,Queenstown,KL,Kallang,3741,415.6667
+2026-10,weekend_holiday,9,QT,Queenstown,MP,Marine Parade,941,104.5556
+2026-10,weekend_holiday,9,QT,Queenstown,MU,Museum,8564,951.5556
+2026-10,weekend_holiday,9,QT,Queenstown,NT,Newton,247,27.4444
+2026-10,weekend_holiday,9,QT,Queenstown,NV,Novena,4899,544.3333
+2026-10,weekend_holiday,9,QT,Queenstown,OR,Orchard,33461,3717.8889
+2026-10,weekend_holiday,9,QT,Queenstown,OT,Outram,10912,1212.4444
+2026-10,weekend_holiday,9,QT,Queenstown,QT,Queenstown,375715,41746.1111
+2026-10,weekend_holiday,9,QT,Queenstown,RC,Rochor,5570,618.8889
+2026-10,weekend_holiday,9,QT,Queenstown,RV,River Valley,1824,202.6667
+2026-10,weekend_holiday,9,QT,Queenstown,SG,Serangoon,1005,111.6667
+2026-10,weekend_holiday,9,QT,Queenstown,SI,Southern Islands,16,1.7778
+2026-10,weekend_holiday,9,QT,Queenstown,SK,Sungei Kadut,179,19.8889
+2026-10,weekend_holiday,9,QT,Queenstown,SR,Singapore River,8142,904.6667
+2026-10,weekend_holiday,9,QT,Queenstown,TH,Tengah,829,92.1111
+2026-10,weekend_holiday,9,QT,Queenstown,TM,Tampines,132,14.6667
+2026-10,weekend_holiday,9,QT,Queenstown,TN,Tanglin,13059,1451.0000
+2026-10,weekend_holiday,9,QT,Queenstown,TP,Toa Payoh,3334,370.4444
+2026-10,weekend_holiday,9,QT,Queenstown,WD,Woodlands,563,62.5556
+2026-10,weekend_holiday,9,QT,Queenstown,YS,Yishun,1098,122.0000
+2026-10,weekend_holiday,9,RC,Rochor,AM,Ang Mo Kio,10321,1146.7778
+2026-10,weekend_holiday,9,RC,Rochor,BD,Bedok,22549,2505.4444
+2026-10,weekend_holiday,9,RC,Rochor,BK,Bukit Batok,1018,113.1111
+2026-10,weekend_holiday,9,RC,Rochor,BM,Bukit Merah,19311,2145.6667
+2026-10,weekend_holiday,9,RC,Rochor,BP,Bukit Panjang,8976,997.3333
+2026-10,weekend_holiday,9,RC,Rochor,BS,Bishan,5118,568.6667
+2026-10,weekend_holiday,9,RC,Rochor,BT,Bukit Timah,3940,437.7778
+2026-10,weekend_holiday,9,RC,Rochor,CC,Central Water Catchment,565,62.7778
+2026-10,weekend_holiday,9,RC,Rochor,CH,Changi,108,12.0000
+2026-10,weekend_holiday,9,RC,Rochor,CK,Choa Chu Kang,2656,295.1111
+2026-10,weekend_holiday,9,RC,Rochor,CL,Clementi,1659,184.3333
+2026-10,weekend_holiday,9,RC,Rochor,DT,Downtown Core,28292,3143.5556
+2026-10,weekend_holiday,9,RC,Rochor,GL,Geylang,48869,5429.8889
+2026-10,weekend_holiday,9,RC,Rochor,HG,Hougang,5526,614.0000
+2026-10,weekend_holiday,9,RC,Rochor,JE,Jurong East,83,9.2222
+2026-10,weekend_holiday,9,RC,Rochor,KL,Kallang,86219,9579.8889
+2026-10,weekend_holiday,9,RC,Rochor,MD,Mandai,1068,118.6667
+2026-10,weekend_holiday,9,RC,Rochor,MP,Marine Parade,12769,1418.7778
+2026-10,weekend_holiday,9,RC,Rochor,MU,Museum,8510,945.5556
+2026-10,weekend_holiday,9,RC,Rochor,NT,Newton,6263,695.8889
+2026-10,weekend_holiday,9,RC,Rochor,NV,Novena,27756,3084.0000
+2026-10,weekend_holiday,9,RC,Rochor,OR,Orchard,7382,820.2222
+2026-10,weekend_holiday,9,RC,Rochor,OT,Outram,9829,1092.1111
+2026-10,weekend_holiday,9,RC,Rochor,PR,Pasir Ris,694,77.1111
+2026-10,weekend_holiday,9,RC,Rochor,QT,Queenstown,3874,430.4444
+2026-10,weekend_holiday,9,RC,Rochor,RC,Rochor,47082,5231.3333
+2026-10,weekend_holiday,9,RC,Rochor,RV,River Valley,6276,697.3333
+2026-10,weekend_holiday,9,RC,Rochor,SB,Sembawang,1712,190.2222
+2026-10,weekend_holiday,9,RC,Rochor,SE,Sengkang,935,103.8889
+2026-10,weekend_holiday,9,RC,Rochor,SG,Serangoon,5430,603.3333
+2026-10,weekend_holiday,9,RC,Rochor,SK,Sungei Kadut,6022,669.1111
+2026-10,weekend_holiday,9,RC,Rochor,SR,Singapore River,4762,529.1111
+2026-10,weekend_holiday,9,RC,Rochor,TM,Tampines,10036,1115.1111
+2026-10,weekend_holiday,9,RC,Rochor,TN,Tanglin,5054,561.5556
+2026-10,weekend_holiday,9,RC,Rochor,TP,Toa Payoh,19300,2144.4444
+2026-10,weekend_holiday,9,RC,Rochor,WD,Woodlands,6026,669.5556
+2026-10,weekend_holiday,9,RC,Rochor,YS,Yishun,16517,1835.2222
+2026-10,weekend_holiday,9,RV,River Valley,BD,Bedok,435,48.3333
+2026-10,weekend_holiday,9,RV,River Valley,BK,Bukit Batok,2016,224.0000
+2026-10,weekend_holiday,9,RV,River Valley,BM,Bukit Merah,23390,2598.8889
+2026-10,weekend_holiday,9,RV,River Valley,BS,Bishan,431,47.8889
+2026-10,weekend_holiday,9,RV,River Valley,BT,Bukit Timah,12283,1364.7778
+2026-10,weekend_holiday,9,RV,River Valley,CH,Changi,43,4.7778
+2026-10,weekend_holiday,9,RV,River Valley,CL,Clementi,4708,523.1111
+2026-10,weekend_holiday,9,RV,River Valley,DT,Downtown Core,2678,297.5556
+2026-10,weekend_holiday,9,RV,River Valley,GL,Geylang,513,57.0000
+2026-10,weekend_holiday,9,RV,River Valley,JE,Jurong East,333,37.0000
+2026-10,weekend_holiday,9,RV,River Valley,JW,Jurong West,380,42.2222
+2026-10,weekend_holiday,9,RV,River Valley,KL,Kallang,1677,186.3333
+2026-10,weekend_holiday,9,RV,River Valley,MP,Marine Parade,275,30.5556
+2026-10,weekend_holiday,9,RV,River Valley,MU,Museum,9287,1031.8889
+2026-10,weekend_holiday,9,RV,River Valley,NT,Newton,1118,124.2222
+2026-10,weekend_holiday,9,RV,River Valley,NV,Novena,1306,145.1111
+2026-10,weekend_holiday,9,RV,River Valley,OR,Orchard,3119,346.5556
+2026-10,weekend_holiday,9,RV,River Valley,OT,Outram,2631,292.3333
+2026-10,weekend_holiday,9,RV,River Valley,PR,Pasir Ris,33,3.6667
+2026-10,weekend_holiday,9,RV,River Valley,QT,Queenstown,11076,1230.6667
+2026-10,weekend_holiday,9,RV,River Valley,RC,Rochor,3333,370.3333
+2026-10,weekend_holiday,9,RV,River Valley,RV,River Valley,6349,705.4444
+2026-10,weekend_holiday,9,RV,River Valley,SR,Singapore River,6925,769.4444
+2026-10,weekend_holiday,9,RV,River Valley,TM,Tampines,80,8.8889
+2026-10,weekend_holiday,9,RV,River Valley,TN,Tanglin,12794,1421.5556
+2026-10,weekend_holiday,9,RV,River Valley,TP,Toa Payoh,204,22.6667
+2026-10,weekend_holiday,9,SB,Sembawang,AM,Ang Mo Kio,1631,181.2222
+2026-10,weekend_holiday,9,SB,Sembawang,BM,Bukit Merah,61,6.7778
+2026-10,weekend_holiday,9,SB,Sembawang,BS,Bishan,1507,167.4444
+2026-10,weekend_holiday,9,SB,Sembawang,CH,Changi,3644,404.8889
+2026-10,weekend_holiday,9,SB,Sembawang,DT,Downtown Core,122,13.5556
+2026-10,weekend_holiday,9,SB,Sembawang,KL,Kallang,340,37.7778
+2026-10,weekend_holiday,9,SB,Sembawang,MD,Mandai,1,0.1111
+2026-10,weekend_holiday,9,SB,Sembawang,MU,Museum,59,6.5556
+2026-10,weekend_holiday,9,SB,Sembawang,NT,Newton,24,2.6667
+2026-10,weekend_holiday,9,SB,Sembawang,NV,Novena,279,31.0000
+2026-10,weekend_holiday,9,SB,Sembawang,OR,Orchard,122,13.5556
+2026-10,weekend_holiday,9,SB,Sembawang,PG,Punggol,2326,258.4444
+2026-10,weekend_holiday,9,SB,Sembawang,RC,Rochor,1272,141.3333
+2026-10,weekend_holiday,9,SB,Sembawang,SB,Sembawang,362493,40277.0000
+2026-10,weekend_holiday,9,SB,Sembawang,SE,Sengkang,435,48.3333
+2026-10,weekend_holiday,9,SB,Sembawang,SL,Seletar,568,63.1111
+2026-10,weekend_holiday,9,SB,Sembawang,TM,Tampines,451,50.1111
+2026-10,weekend_holiday,9,SB,Sembawang,TP,Toa Payoh,319,35.4444
+2026-10,weekend_holiday,9,SB,Sembawang,WD,Woodlands,70120,7791.1111
+2026-10,weekend_holiday,9,SB,Sembawang,YS,Yishun,107270,11918.8889
+2026-10,weekend_holiday,9,SE,Sengkang,AM,Ang Mo Kio,38062,4229.1111
+2026-10,weekend_holiday,9,SE,Sengkang,BD,Bedok,7396,821.7778
+2026-10,weekend_holiday,9,SE,Sengkang,BM,Bukit Merah,129,14.3333
+2026-10,weekend_holiday,9,SE,Sengkang,BS,Bishan,6776,752.8889
+2026-10,weekend_holiday,9,SE,Sengkang,BT,Bukit Timah,49,5.4444
+2026-10,weekend_holiday,9,SE,Sengkang,CH,Changi,20260,2251.1111
+2026-10,weekend_holiday,9,SE,Sengkang,CL,Clementi,148,16.4444
+2026-10,weekend_holiday,9,SE,Sengkang,DT,Downtown Core,735,81.6667
+2026-10,weekend_holiday,9,SE,Sengkang,GL,Geylang,4144,460.4444
+2026-10,weekend_holiday,9,SE,Sengkang,HG,Hougang,158718,17635.3333
+2026-10,weekend_holiday,9,SE,Sengkang,KL,Kallang,326,36.2222
+2026-10,weekend_holiday,9,SE,Sengkang,MD,Mandai,762,84.6667
+2026-10,weekend_holiday,9,SE,Sengkang,MP,Marine Parade,565,62.7778
+2026-10,weekend_holiday,9,SE,Sengkang,NV,Novena,20,2.2222
+2026-10,weekend_holiday,9,SE,Sengkang,OT,Outram,41,4.5556
+2026-10,weekend_holiday,9,SE,Sengkang,PG,Punggol,99880,11097.7778
+2026-10,weekend_holiday,9,SE,Sengkang,PL,Paya Lebar,2,0.2222
+2026-10,weekend_holiday,9,SE,Sengkang,PR,Pasir Ris,17331,1925.6667
+2026-10,weekend_holiday,9,SE,Sengkang,RC,Rochor,46,5.1111
+2026-10,weekend_holiday,9,SE,Sengkang,SB,Sembawang,818,90.8889
+2026-10,weekend_holiday,9,SE,Sengkang,SE,Sengkang,533901,59322.3333
+2026-10,weekend_holiday,9,SE,Sengkang,SG,Serangoon,22242,2471.3333
+2026-10,weekend_holiday,9,SE,Sengkang,SL,Seletar,12719,1413.2222
+2026-10,weekend_holiday,9,SE,Sengkang,SR,Singapore River,10,1.1111
+2026-10,weekend_holiday,9,SE,Sengkang,TM,Tampines,20978,2330.8889
+2026-10,weekend_holiday,9,SE,Sengkang,TN,Tanglin,31,3.4444
+2026-10,weekend_holiday,9,SE,Sengkang,TP,Toa Payoh,2730,303.3333
+2026-10,weekend_holiday,9,SE,Sengkang,WD,Woodlands,46730,5192.2222
+2026-10,weekend_holiday,9,SE,Sengkang,YS,Yishun,50031,5559.0000
+2026-10,weekend_holiday,9,SG,Serangoon,AM,Ang Mo Kio,110074,12230.4444
+2026-10,weekend_holiday,9,SG,Serangoon,BD,Bedok,9409,1045.4444
+2026-10,weekend_holiday,9,SG,Serangoon,BK,Bukit Batok,1305,145.0000
+2026-10,weekend_holiday,9,SG,Serangoon,BM,Bukit Merah,524,58.2222
+2026-10,weekend_holiday,9,SG,Serangoon,BS,Bishan,16682,1853.5556
+2026-10,weekend_holiday,9,SG,Serangoon,BT,Bukit Timah,746,82.8889
+2026-10,weekend_holiday,9,SG,Serangoon,CC,Central Water Catchment,168,18.6667
+2026-10,weekend_holiday,9,SG,Serangoon,CH,Changi,959,106.5556
+2026-10,weekend_holiday,9,SG,Serangoon,CL,Clementi,425,47.2222
+2026-10,weekend_holiday,9,SG,Serangoon,DT,Downtown Core,2607,289.6667
+2026-10,weekend_holiday,9,SG,Serangoon,GL,Geylang,17284,1920.4444
+2026-10,weekend_holiday,9,SG,Serangoon,HG,Hougang,163483,18164.7778
+2026-10,weekend_holiday,9,SG,Serangoon,JE,Jurong East,445,49.4444
+2026-10,weekend_holiday,9,SG,Serangoon,KL,Kallang,8330,925.5556
+2026-10,weekend_holiday,9,SG,Serangoon,MP,Marine Parade,1524,169.3333
+2026-10,weekend_holiday,9,SG,Serangoon,MU,Museum,164,18.2222
+2026-10,weekend_holiday,9,SG,Serangoon,NT,Newton,20,2.2222
+2026-10,weekend_holiday,9,SG,Serangoon,NV,Novena,1685,187.2222
+2026-10,weekend_holiday,9,SG,Serangoon,OR,Orchard,579,64.3333
+2026-10,weekend_holiday,9,SG,Serangoon,OT,Outram,439,48.7778
+2026-10,weekend_holiday,9,SG,Serangoon,PG,Punggol,5157,573.0000
+2026-10,weekend_holiday,9,SG,Serangoon,PL,Paya Lebar,457,50.7778
+2026-10,weekend_holiday,9,SG,Serangoon,PR,Pasir Ris,6714,746.0000
+2026-10,weekend_holiday,9,SG,Serangoon,QT,Queenstown,633,70.3333
+2026-10,weekend_holiday,9,SG,Serangoon,RC,Rochor,2622,291.3333
+2026-10,weekend_holiday,9,SG,Serangoon,RV,River Valley,125,13.8889
+2026-10,weekend_holiday,9,SG,Serangoon,SE,Sengkang,34617,3846.3333
+2026-10,weekend_holiday,9,SG,Serangoon,SG,Serangoon,314526,34947.3333
+2026-10,weekend_holiday,9,SG,Serangoon,SL,Seletar,2138,237.5556
+2026-10,weekend_holiday,9,SG,Serangoon,SR,Singapore River,85,9.4444
+2026-10,weekend_holiday,9,SG,Serangoon,TM,Tampines,7446,827.3333
+2026-10,weekend_holiday,9,SG,Serangoon,TN,Tanglin,561,62.3333
+2026-10,weekend_holiday,9,SG,Serangoon,TP,Toa Payoh,34735,3859.4444
+2026-10,weekend_holiday,9,SG,Serangoon,YS,Yishun,10883,1209.2222
+2026-10,weekend_holiday,9,SI,Southern Islands,BM,Bukit Merah,3113,345.8889
+2026-10,weekend_holiday,9,SI,Southern Islands,MU,Museum,57,6.3333
+2026-10,weekend_holiday,9,SI,Southern Islands,OR,Orchard,482,53.5556
+2026-10,weekend_holiday,9,SI,Southern Islands,QT,Queenstown,11,1.2222
+2026-10,weekend_holiday,9,SI,Southern Islands,RV,River Valley,396,44.0000
+2026-10,weekend_holiday,9,SI,Southern Islands,SI,Southern Islands,544,60.4444
+2026-10,weekend_holiday,9,SI,Southern Islands,SR,Singapore River,378,42.0000
+2026-10,weekend_holiday,9,SI,Southern Islands,TN,Tanglin,78,8.6667
+2026-10,weekend_holiday,9,SK,Sungei Kadut,BK,Bukit Batok,2306,256.2222
+2026-10,weekend_holiday,9,SK,Sungei Kadut,BL,Boon Lay,63,7.0000
+2026-10,weekend_holiday,9,SK,Sungei Kadut,BM,Bukit Merah,582,64.6667
+2026-10,weekend_holiday,9,SK,Sungei Kadut,BP,Bukit Panjang,23207,2578.5556
+2026-10,weekend_holiday,9,SK,Sungei Kadut,BT,Bukit Timah,1946,216.2222
+2026-10,weekend_holiday,9,SK,Sungei Kadut,CC,Central Water Catchment,2350,261.1111
+2026-10,weekend_holiday,9,SK,Sungei Kadut,CK,Choa Chu Kang,6283,698.1111
+2026-10,weekend_holiday,9,SK,Sungei Kadut,DT,Downtown Core,644,71.5556
+2026-10,weekend_holiday,9,SK,Sungei Kadut,JE,Jurong East,1109,123.2222
+2026-10,weekend_holiday,9,SK,Sungei Kadut,JW,Jurong West,143,15.8889
+2026-10,weekend_holiday,9,SK,Sungei Kadut,KL,Kallang,151,16.7778
+2026-10,weekend_holiday,9,SK,Sungei Kadut,LK,Lim Chu Kang,2037,226.3333
+2026-10,weekend_holiday,9,SK,Sungei Kadut,MD,Mandai,187,20.7778
+2026-10,weekend_holiday,9,SK,Sungei Kadut,MU,Museum,8,0.8889
+2026-10,weekend_holiday,9,SK,Sungei Kadut,NT,Newton,1,0.1111
+2026-10,weekend_holiday,9,SK,Sungei Kadut,NV,Novena,674,74.8889
+2026-10,weekend_holiday,9,SK,Sungei Kadut,OT,Outram,84,9.3333
+2026-10,weekend_holiday,9,SK,Sungei Kadut,OUTSIDE,Outside planning polygons,9,1.0000
+2026-10,weekend_holiday,9,SK,Sungei Kadut,QT,Queenstown,242,26.8889
+2026-10,weekend_holiday,9,SK,Sungei Kadut,RC,Rochor,4927,547.4444
+2026-10,weekend_holiday,9,SK,Sungei Kadut,SK,Sungei Kadut,66659,7406.5556
+2026-10,weekend_holiday,9,SK,Sungei Kadut,SR,Singapore River,22,2.4444
+2026-10,weekend_holiday,9,SK,Sungei Kadut,TN,Tanglin,168,18.6667
+2026-10,weekend_holiday,9,SK,Sungei Kadut,WD,Woodlands,114423,12713.6667
+2026-10,weekend_holiday,9,SL,Seletar,AM,Ang Mo Kio,907,100.7778
+2026-10,weekend_holiday,9,SL,Seletar,BD,Bedok,812,90.2222
+2026-10,weekend_holiday,9,SL,Seletar,CH,Changi,3429,381.0000
+2026-10,weekend_holiday,9,SL,Seletar,HG,Hougang,986,109.5556
+2026-10,weekend_holiday,9,SL,Seletar,MD,Mandai,19,2.1111
+2026-10,weekend_holiday,9,SL,Seletar,PG,Punggol,7778,864.2222
+2026-10,weekend_holiday,9,SL,Seletar,PR,Pasir Ris,462,51.3333
+2026-10,weekend_holiday,9,SL,Seletar,SB,Sembawang,466,51.7778
+2026-10,weekend_holiday,9,SL,Seletar,SE,Sengkang,11534,1281.5556
+2026-10,weekend_holiday,9,SL,Seletar,SG,Serangoon,931,103.4444
+2026-10,weekend_holiday,9,SL,Seletar,SL,Seletar,4935,548.3333
+2026-10,weekend_holiday,9,SL,Seletar,TM,Tampines,4056,450.6667
+2026-10,weekend_holiday,9,SL,Seletar,WD,Woodlands,5271,585.6667
+2026-10,weekend_holiday,9,SL,Seletar,YS,Yishun,7403,822.5556
+2026-10,weekend_holiday,9,SR,Singapore River,AM,Ang Mo Kio,599,66.5556
+2026-10,weekend_holiday,9,SR,Singapore River,BD,Bedok,1907,211.8889
+2026-10,weekend_holiday,9,SR,Singapore River,BK,Bukit Batok,734,81.5556
+2026-10,weekend_holiday,9,SR,Singapore River,BM,Bukit Merah,23643,2627.0000
+2026-10,weekend_holiday,9,SR,Singapore River,BP,Bukit Panjang,1111,123.4444
+2026-10,weekend_holiday,9,SR,Singapore River,BS,Bishan,781,86.7778
+2026-10,weekend_holiday,9,SR,Singapore River,BT,Bukit Timah,587,65.2222
+2026-10,weekend_holiday,9,SR,Singapore River,CC,Central Water Catchment,31,3.4444
+2026-10,weekend_holiday,9,SR,Singapore River,CH,Changi,90,10.0000
+2026-10,weekend_holiday,9,SR,Singapore River,CK,Choa Chu Kang,916,101.7778
+2026-10,weekend_holiday,9,SR,Singapore River,CL,Clementi,868,96.4444
+2026-10,weekend_holiday,9,SR,Singapore River,DT,Downtown Core,7411,823.4444
+2026-10,weekend_holiday,9,SR,Singapore River,GL,Geylang,7402,822.4444
+2026-10,weekend_holiday,9,SR,Singapore River,HG,Hougang,891,99.0000
+2026-10,weekend_holiday,9,SR,Singapore River,JE,Jurong East,185,20.5556
+2026-10,weekend_holiday,9,SR,Singapore River,JW,Jurong West,268,29.7778
+2026-10,weekend_holiday,9,SR,Singapore River,KL,Kallang,6438,715.3333
+2026-10,weekend_holiday,9,SR,Singapore River,MP,Marine Parade,667,74.1111
+2026-10,weekend_holiday,9,SR,Singapore River,MU,Museum,7395,821.6667
+2026-10,weekend_holiday,9,SR,Singapore River,NT,Newton,611,67.8889
+2026-10,weekend_holiday,9,SR,Singapore River,NV,Novena,2327,258.5556
+2026-10,weekend_holiday,9,SR,Singapore River,OR,Orchard,8739,971.0000
+2026-10,weekend_holiday,9,SR,Singapore River,OT,Outram,7936,881.7778
+2026-10,weekend_holiday,9,SR,Singapore River,PR,Pasir Ris,211,23.4444
+2026-10,weekend_holiday,9,SR,Singapore River,QT,Queenstown,3113,345.8889
+2026-10,weekend_holiday,9,SR,Singapore River,RC,Rochor,10259,1139.8889
+2026-10,weekend_holiday,9,SR,Singapore River,RV,River Valley,8132,903.5556
+2026-10,weekend_holiday,9,SR,Singapore River,SB,Sembawang,1,0.1111
+2026-10,weekend_holiday,9,SR,Singapore River,SE,Sengkang,101,11.2222
+2026-10,weekend_holiday,9,SR,Singapore River,SG,Serangoon,356,39.5556
+2026-10,weekend_holiday,9,SR,Singapore River,SI,Southern Islands,721,80.1111
+2026-10,weekend_holiday,9,SR,Singapore River,SK,Sungei Kadut,5,0.5556
+2026-10,weekend_holiday,9,SR,Singapore River,SR,Singapore River,7896,877.3333
+2026-10,weekend_holiday,9,SR,Singapore River,TM,Tampines,229,25.4444
+2026-10,weekend_holiday,9,SR,Singapore River,TN,Tanglin,3754,417.1111
+2026-10,weekend_holiday,9,SR,Singapore River,TP,Toa Payoh,885,98.3333
+2026-10,weekend_holiday,9,SR,Singapore River,WD,Woodlands,11,1.2222
+2026-10,weekend_holiday,9,SR,Singapore River,YS,Yishun,362,40.2222
+2026-10,weekend_holiday,9,SV,Straits View,DT,Downtown Core,634,70.4444
+2026-10,weekend_holiday,9,SV,Straits View,SV,Straits View,2035,226.1111
+2026-10,weekend_holiday,9,TH,Tengah,BK,Bukit Batok,43631,4847.8889
+2026-10,weekend_holiday,9,TH,Tengah,BM,Bukit Merah,1089,121.0000
+2026-10,weekend_holiday,9,TH,Tengah,BP,Bukit Panjang,10734,1192.6667
+2026-10,weekend_holiday,9,TH,Tengah,BS,Bishan,9,1.0000
+2026-10,weekend_holiday,9,TH,Tengah,BT,Bukit Timah,2837,315.2222
+2026-10,weekend_holiday,9,TH,Tengah,CC,Central Water Catchment,6,0.6667
+2026-10,weekend_holiday,9,TH,Tengah,CK,Choa Chu Kang,11133,1237.0000
+2026-10,weekend_holiday,9,TH,Tengah,CL,Clementi,435,48.3333
+2026-10,weekend_holiday,9,TH,Tengah,DT,Downtown Core,364,40.4444
+2026-10,weekend_holiday,9,TH,Tengah,JE,Jurong East,27652,3072.4444
+2026-10,weekend_holiday,9,TH,Tengah,JW,Jurong West,4145,460.5556
+2026-10,weekend_holiday,9,TH,Tengah,LK,Lim Chu Kang,2,0.2222
+2026-10,weekend_holiday,9,TH,Tengah,MU,Museum,6,0.6667
+2026-10,weekend_holiday,9,TH,Tengah,OR,Orchard,16,1.7778
+2026-10,weekend_holiday,9,TH,Tengah,OT,Outram,2,0.2222
+2026-10,weekend_holiday,9,TH,Tengah,QT,Queenstown,344,38.2222
+2026-10,weekend_holiday,9,TH,Tengah,SG,Serangoon,11,1.2222
+2026-10,weekend_holiday,9,TH,Tengah,SK,Sungei Kadut,940,104.4444
+2026-10,weekend_holiday,9,TH,Tengah,SR,Singapore River,2,0.2222
+2026-10,weekend_holiday,9,TH,Tengah,TH,Tengah,20958,2328.6667
+2026-10,weekend_holiday,9,TH,Tengah,TN,Tanglin,28,3.1111
+2026-10,weekend_holiday,9,TH,Tengah,TP,Toa Payoh,83,9.2222
+2026-10,weekend_holiday,9,TH,Tengah,WC,Western Water Catchment,440,48.8889
+2026-10,weekend_holiday,9,TH,Tengah,WD,Woodlands,3116,346.2222
+2026-10,weekend_holiday,9,TM,Tampines,AM,Ang Mo Kio,1040,115.5556
+2026-10,weekend_holiday,9,TM,Tampines,BD,Bedok,180847,20094.1111
+2026-10,weekend_holiday,9,TM,Tampines,BK,Bukit Batok,71,7.8889
+2026-10,weekend_holiday,9,TM,Tampines,BM,Bukit Merah,821,91.2222
+2026-10,weekend_holiday,9,TM,Tampines,BS,Bishan,471,52.3333
+2026-10,weekend_holiday,9,TM,Tampines,BT,Bukit Timah,93,10.3333
+2026-10,weekend_holiday,9,TM,Tampines,CH,Changi,86203,9578.1111
+2026-10,weekend_holiday,9,TM,Tampines,CK,Choa Chu Kang,176,19.5556
+2026-10,weekend_holiday,9,TM,Tampines,DT,Downtown Core,1877,208.5556
+2026-10,weekend_holiday,9,TM,Tampines,GL,Geylang,18696,2077.3333
+2026-10,weekend_holiday,9,TM,Tampines,HG,Hougang,13832,1536.8889
+2026-10,weekend_holiday,9,TM,Tampines,KL,Kallang,9948,1105.3333
+2026-10,weekend_holiday,9,TM,Tampines,MD,Mandai,853,94.7778
+2026-10,weekend_holiday,9,TM,Tampines,MP,Marine Parade,11147,1238.5556
+2026-10,weekend_holiday,9,TM,Tampines,MU,Museum,493,54.7778
+2026-10,weekend_holiday,9,TM,Tampines,NT,Newton,468,52.0000
+2026-10,weekend_holiday,9,TM,Tampines,NV,Novena,5029,558.7778
+2026-10,weekend_holiday,9,TM,Tampines,OR,Orchard,4589,509.8889
+2026-10,weekend_holiday,9,TM,Tampines,OT,Outram,307,34.1111
+2026-10,weekend_holiday,9,TM,Tampines,PG,Punggol,22894,2543.7778
+2026-10,weekend_holiday,9,TM,Tampines,PL,Paya Lebar,25745,2860.5556
+2026-10,weekend_holiday,9,TM,Tampines,PR,Pasir Ris,127031,14114.5556
+2026-10,weekend_holiday,9,TM,Tampines,QT,Queenstown,141,15.6667
+2026-10,weekend_holiday,9,TM,Tampines,RC,Rochor,6153,683.6667
+2026-10,weekend_holiday,9,TM,Tampines,RV,River Valley,109,12.1111
+2026-10,weekend_holiday,9,TM,Tampines,SE,Sengkang,42037,4670.7778
+2026-10,weekend_holiday,9,TM,Tampines,SG,Serangoon,1621,180.1111
+2026-10,weekend_holiday,9,TM,Tampines,SL,Seletar,2973,330.3333
+2026-10,weekend_holiday,9,TM,Tampines,SR,Singapore River,232,25.7778
+2026-10,weekend_holiday,9,TM,Tampines,TM,Tampines,1174966,130551.7778
+2026-10,weekend_holiday,9,TM,Tampines,TN,Tanglin,65,7.2222
+2026-10,weekend_holiday,9,TM,Tampines,TP,Toa Payoh,20277,2253.0000
+2026-10,weekend_holiday,9,TM,Tampines,WD,Woodlands,19363,2151.4444
+2026-10,weekend_holiday,9,TM,Tampines,YS,Yishun,23350,2594.4444
+2026-10,weekend_holiday,9,TN,Tanglin,AM,Ang Mo Kio,346,38.4444
+2026-10,weekend_holiday,9,TN,Tanglin,BD,Bedok,666,74.0000
+2026-10,weekend_holiday,9,TN,Tanglin,BK,Bukit Batok,1965,218.3333
+2026-10,weekend_holiday,9,TN,Tanglin,BL,Boon Lay,77,8.5556
+2026-10,weekend_holiday,9,TN,Tanglin,BM,Bukit Merah,22971,2552.3333
+2026-10,weekend_holiday,9,TN,Tanglin,BP,Bukit Panjang,10435,1159.4444
+2026-10,weekend_holiday,9,TN,Tanglin,BS,Bishan,414,46.0000
+2026-10,weekend_holiday,9,TN,Tanglin,BT,Bukit Timah,19746,2194.0000
+2026-10,weekend_holiday,9,TN,Tanglin,CC,Central Water Catchment,68,7.5556
+2026-10,weekend_holiday,9,TN,Tanglin,CH,Changi,202,22.4444
+2026-10,weekend_holiday,9,TN,Tanglin,CK,Choa Chu Kang,2019,224.3333
+2026-10,weekend_holiday,9,TN,Tanglin,CL,Clementi,4431,492.3333
+2026-10,weekend_holiday,9,TN,Tanglin,DT,Downtown Core,5401,600.1111
+2026-10,weekend_holiday,9,TN,Tanglin,GL,Geylang,1163,129.2222
+2026-10,weekend_holiday,9,TN,Tanglin,HG,Hougang,81,9.0000
+2026-10,weekend_holiday,9,TN,Tanglin,JE,Jurong East,734,81.5556
+2026-10,weekend_holiday,9,TN,Tanglin,JW,Jurong West,491,54.5556
+2026-10,weekend_holiday,9,TN,Tanglin,KL,Kallang,1927,214.1111
+2026-10,weekend_holiday,9,TN,Tanglin,MP,Marine Parade,345,38.3333
+2026-10,weekend_holiday,9,TN,Tanglin,MU,Museum,14350,1594.4444
+2026-10,weekend_holiday,9,TN,Tanglin,NT,Newton,1478,164.2222
+2026-10,weekend_holiday,9,TN,Tanglin,NV,Novena,3068,340.8889
+2026-10,weekend_holiday,9,TN,Tanglin,OR,Orchard,44036,4892.8889
+2026-10,weekend_holiday,9,TN,Tanglin,OT,Outram,2985,331.6667
+2026-10,weekend_holiday,9,TN,Tanglin,PR,Pasir Ris,52,5.7778
+2026-10,weekend_holiday,9,TN,Tanglin,QT,Queenstown,21477,2386.3333
+2026-10,weekend_holiday,9,TN,Tanglin,RC,Rochor,3251,361.2222
+2026-10,weekend_holiday,9,TN,Tanglin,RV,River Valley,7576,841.7778
+2026-10,weekend_holiday,9,TN,Tanglin,SG,Serangoon,417,46.3333
+2026-10,weekend_holiday,9,TN,Tanglin,SI,Southern Islands,167,18.5556
+2026-10,weekend_holiday,9,TN,Tanglin,SK,Sungei Kadut,219,24.3333
+2026-10,weekend_holiday,9,TN,Tanglin,SR,Singapore River,2442,271.3333
+2026-10,weekend_holiday,9,TN,Tanglin,TM,Tampines,129,14.3333
+2026-10,weekend_holiday,9,TN,Tanglin,TN,Tanglin,35696,3966.2222
+2026-10,weekend_holiday,9,TN,Tanglin,TP,Toa Payoh,2229,247.6667
+2026-10,weekend_holiday,9,TN,Tanglin,WD,Woodlands,940,104.4444
+2026-10,weekend_holiday,9,TP,Toa Payoh,AM,Ang Mo Kio,16047,1783.0000
+2026-10,weekend_holiday,9,TP,Toa Payoh,BD,Bedok,15544,1727.1111
+2026-10,weekend_holiday,9,TP,Toa Payoh,BK,Bukit Batok,4699,522.1111
+2026-10,weekend_holiday,9,TP,Toa Payoh,BM,Bukit Merah,4757,528.5556
+2026-10,weekend_holiday,9,TP,Toa Payoh,BP,Bukit Panjang,7,0.7778
+2026-10,weekend_holiday,9,TP,Toa Payoh,BS,Bishan,34979,3886.5556
+2026-10,weekend_holiday,9,TP,Toa Payoh,BT,Bukit Timah,2952,328.0000
+2026-10,weekend_holiday,9,TP,Toa Payoh,CC,Central Water Catchment,2270,252.2222
+2026-10,weekend_holiday,9,TP,Toa Payoh,CH,Changi,471,52.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,CL,Clementi,823,91.4444
+2026-10,weekend_holiday,9,TP,Toa Payoh,DT,Downtown Core,7254,806.0000
+2026-10,weekend_holiday,9,TP,Toa Payoh,GL,Geylang,55267,6140.7778
+2026-10,weekend_holiday,9,TP,Toa Payoh,HG,Hougang,29977,3330.7778
+2026-10,weekend_holiday,9,TP,Toa Payoh,JE,Jurong East,1926,214.0000
+2026-10,weekend_holiday,9,TP,Toa Payoh,JW,Jurong West,1369,152.1111
+2026-10,weekend_holiday,9,TP,Toa Payoh,KL,Kallang,57882,6431.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,MP,Marine Parade,4298,477.5556
+2026-10,weekend_holiday,9,TP,Toa Payoh,MU,Museum,635,70.5556
+2026-10,weekend_holiday,9,TP,Toa Payoh,NT,Newton,363,40.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,NV,Novena,72321,8035.6667
+2026-10,weekend_holiday,9,TP,Toa Payoh,OR,Orchard,3470,385.5556
+2026-10,weekend_holiday,9,TP,Toa Payoh,OT,Outram,2428,269.7778
+2026-10,weekend_holiday,9,TP,Toa Payoh,PG,Punggol,1036,115.1111
+2026-10,weekend_holiday,9,TP,Toa Payoh,PL,Paya Lebar,836,92.8889
+2026-10,weekend_holiday,9,TP,Toa Payoh,PR,Pasir Ris,985,109.4444
+2026-10,weekend_holiday,9,TP,Toa Payoh,QT,Queenstown,3078,342.0000
+2026-10,weekend_holiday,9,TP,Toa Payoh,RC,Rochor,14295,1588.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,RV,River Valley,756,84.0000
+2026-10,weekend_holiday,9,TP,Toa Payoh,SE,Sengkang,4800,533.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,SG,Serangoon,49526,5502.8889
+2026-10,weekend_holiday,9,TP,Toa Payoh,SR,Singapore River,398,44.2222
+2026-10,weekend_holiday,9,TP,Toa Payoh,TM,Tampines,11595,1288.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,TN,Tanglin,4031,447.8889
+2026-10,weekend_holiday,9,TP,Toa Payoh,TP,Toa Payoh,578366,64262.8889
+2026-10,weekend_holiday,9,TP,Toa Payoh,WD,Woodlands,12,1.3333
+2026-10,weekend_holiday,9,TP,Toa Payoh,YS,Yishun,646,71.7778
+2026-10,weekend_holiday,9,TS,Tuas,JW,Jurong West,3658,406.4444
+2026-10,weekend_holiday,9,TS,Tuas,PN,Pioneer,8785,976.1111
+2026-10,weekend_holiday,9,TS,Tuas,TS,Tuas,127246,14138.4444
+2026-10,weekend_holiday,9,TS,Tuas,WC,Western Water Catchment,130,14.4444
+2026-10,weekend_holiday,9,WC,Western Water Catchment,BP,Bukit Panjang,4829,536.5556
+2026-10,weekend_holiday,9,WC,Western Water Catchment,CK,Choa Chu Kang,26743,2971.4444
+2026-10,weekend_holiday,9,WC,Western Water Catchment,JW,Jurong West,56786,6309.5556
+2026-10,weekend_holiday,9,WC,Western Water Catchment,LK,Lim Chu Kang,747,83.0000
+2026-10,weekend_holiday,9,WC,Western Water Catchment,PN,Pioneer,562,62.4444
+2026-10,weekend_holiday,9,WC,Western Water Catchment,WC,Western Water Catchment,7864,873.7778
+2026-10,weekend_holiday,9,WD,Woodlands,AM,Ang Mo Kio,523,58.1111
+2026-10,weekend_holiday,9,WD,Woodlands,BD,Bedok,6613,734.7778
+2026-10,weekend_holiday,9,WD,Woodlands,BK,Bukit Batok,8983,998.1111
+2026-10,weekend_holiday,9,WD,Woodlands,BL,Boon Lay,46,5.1111
+2026-10,weekend_holiday,9,WD,Woodlands,BM,Bukit Merah,1110,123.3333
+2026-10,weekend_holiday,9,WD,Woodlands,BP,Bukit Panjang,34548,3838.6667
+2026-10,weekend_holiday,9,WD,Woodlands,BT,Bukit Timah,2075,230.5556
+2026-10,weekend_holiday,9,WD,Woodlands,CH,Changi,2361,262.3333
+2026-10,weekend_holiday,9,WD,Woodlands,CK,Choa Chu Kang,72,8.0000
+2026-10,weekend_holiday,9,WD,Woodlands,CL,Clementi,288,32.0000
+2026-10,weekend_holiday,9,WD,Woodlands,DT,Downtown Core,1731,192.3333
+2026-10,weekend_holiday,9,WD,Woodlands,GL,Geylang,515,57.2222
+2026-10,weekend_holiday,9,WD,Woodlands,HG,Hougang,6231,692.3333
+2026-10,weekend_holiday,9,WD,Woodlands,JE,Jurong East,3462,384.6667
+2026-10,weekend_holiday,9,WD,Woodlands,JW,Jurong West,1217,135.2222
+2026-10,weekend_holiday,9,WD,Woodlands,KL,Kallang,214,23.7778
+2026-10,weekend_holiday,9,WD,Woodlands,LK,Lim Chu Kang,472,52.4444
+2026-10,weekend_holiday,9,WD,Woodlands,MP,Marine Parade,592,65.7778
+2026-10,weekend_holiday,9,WD,Woodlands,NV,Novena,890,98.8889
+2026-10,weekend_holiday,9,WD,Woodlands,OT,Outram,200,22.2222
+2026-10,weekend_holiday,9,WD,Woodlands,OUTSIDE,Outside planning polygons,220511,24501.2222
+2026-10,weekend_holiday,9,WD,Woodlands,PG,Punggol,15509,1723.2222
+2026-10,weekend_holiday,9,WD,Woodlands,QT,Queenstown,293,32.5556
+2026-10,weekend_holiday,9,WD,Woodlands,RC,Rochor,3044,338.2222
+2026-10,weekend_holiday,9,WD,Woodlands,SB,Sembawang,70563,7840.3333
+2026-10,weekend_holiday,9,WD,Woodlands,SE,Sengkang,32187,3576.3333
+2026-10,weekend_holiday,9,WD,Woodlands,SK,Sungei Kadut,131157,14573.0000
+2026-10,weekend_holiday,9,WD,Woodlands,SL,Seletar,5598,622.0000
+2026-10,weekend_holiday,9,WD,Woodlands,SR,Singapore River,22,2.4444
+2026-10,weekend_holiday,9,WD,Woodlands,TM,Tampines,26368,2929.7778
+2026-10,weekend_holiday,9,WD,Woodlands,TN,Tanglin,130,14.4444
+2026-10,weekend_holiday,9,WD,Woodlands,TP,Toa Payoh,2353,261.4444
+2026-10,weekend_holiday,9,WD,Woodlands,WD,Woodlands,1549359,172151.0000
+2026-10,weekend_holiday,9,WD,Woodlands,YS,Yishun,31034,3448.2222
+2026-10,weekend_holiday,9,YS,Yishun,AM,Ang Mo Kio,34672,3852.4444
+2026-10,weekend_holiday,9,YS,Yishun,BD,Bedok,3388,376.4444
+2026-10,weekend_holiday,9,YS,Yishun,BK,Bukit Batok,278,30.8889
+2026-10,weekend_holiday,9,YS,Yishun,BM,Bukit Merah,2312,256.8889
+2026-10,weekend_holiday,9,YS,Yishun,BP,Bukit Panjang,9703,1078.1111
+2026-10,weekend_holiday,9,YS,Yishun,BS,Bishan,6207,689.6667
+2026-10,weekend_holiday,9,YS,Yishun,BT,Bukit Timah,587,65.2222
+2026-10,weekend_holiday,9,YS,Yishun,CC,Central Water Catchment,10152,1128.0000
+2026-10,weekend_holiday,9,YS,Yishun,CH,Changi,17763,1973.6667
+2026-10,weekend_holiday,9,YS,Yishun,DT,Downtown Core,2927,325.2222
+2026-10,weekend_holiday,9,YS,Yishun,GL,Geylang,210,23.3333
+2026-10,weekend_holiday,9,YS,Yishun,HG,Hougang,9546,1060.6667
+2026-10,weekend_holiday,9,YS,Yishun,KL,Kallang,11075,1230.5556
+2026-10,weekend_holiday,9,YS,Yishun,MD,Mandai,9658,1073.1111
+2026-10,weekend_holiday,9,YS,Yishun,MP,Marine Parade,37,4.1111
+2026-10,weekend_holiday,9,YS,Yishun,MU,Museum,580,64.4444
+2026-10,weekend_holiday,9,YS,Yishun,NT,Newton,19,2.1111
+2026-10,weekend_holiday,9,YS,Yishun,NV,Novena,1661,184.5556
+2026-10,weekend_holiday,9,YS,Yishun,OR,Orchard,167,18.5556
+2026-10,weekend_holiday,9,YS,Yishun,OT,Outram,962,106.8889
+2026-10,weekend_holiday,9,YS,Yishun,PG,Punggol,38089,4232.1111
+2026-10,weekend_holiday,9,YS,Yishun,PR,Pasir Ris,3404,378.2222
+2026-10,weekend_holiday,9,YS,Yishun,QT,Queenstown,849,94.3333
+2026-10,weekend_holiday,9,YS,Yishun,RC,Rochor,9619,1068.7778
+2026-10,weekend_holiday,9,YS,Yishun,SB,Sembawang,107440,11937.7778
+2026-10,weekend_holiday,9,YS,Yishun,SE,Sengkang,36016,4001.7778
+2026-10,weekend_holiday,9,YS,Yishun,SG,Serangoon,2352,261.3333
+2026-10,weekend_holiday,9,YS,Yishun,SL,Seletar,7564,840.4444
+2026-10,weekend_holiday,9,YS,Yishun,SR,Singapore River,86,9.5556
+2026-10,weekend_holiday,9,YS,Yishun,TM,Tampines,21727,2414.1111
+2026-10,weekend_holiday,9,YS,Yishun,TN,Tanglin,242,26.8889
+2026-10,weekend_holiday,9,YS,Yishun,TP,Toa Payoh,3474,386.0000
+2026-10,weekend_holiday,9,YS,Yishun,WD,Woodlands,32902,3655.7778
+2026-10,weekend_holiday,9,YS,Yishun,YS,Yishun,1181882,131320.2222
