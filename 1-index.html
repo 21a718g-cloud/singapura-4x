@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Singapura 4X: Singapore as a strategy map</title>
+  <meta name="description" content="Singapore drawn like a 4X strategy map from public data: 250 m hex terrain, the 55 URA planning areas as towns with yields, lenses, resources, MRT lines and wonders. A fork of usaciv.">
+  <meta name="theme-color" content="#131e2a">
+  <!-- The emblem is original: a red hex with a gold rim and a cream dot, the "little red dot", drawn for this map. -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23120d06' d='M32 1 58.85 16.5v31L32 63 5.15 47.5v-31z'/%3E%3Cpath fill='%23c9a45c' d='M32 4.5 55.82 18.25v27.5L32 59.5 8.18 45.75v-27.5z'/%3E%3Cpath fill='%23d8483f' d='M32 8 52.78 20v24L32 56 11.22 44V20z'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23f8f0d8'/%3E%3C/svg%3E">
+  <!-- Social cards. Crawlers need absolute URLs (og:url, og:image, canonical): add them once the site has a public
+       address of its own. No preview image ships with it yet. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Singapura 4X">
+  <meta property="og:title" content="Singapore as a strategy map">
+  <meta property="og:description" content="Singapore's 55 planning areas drawn like towns on a 4X strategy map: hex terrain, yields, lenses, resources and wonders, all from public data (SingStat, URA, HDB, LTA, NEA, NParks, NHB, OneMap, OpenStreetMap).">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Singapore as a strategy map">
+  <meta name="twitter:description" content="Singapore's 55 planning areas drawn like towns on a 4X strategy map, from public data.">
+  <link rel="stylesheet" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/css/style.css">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/app/preload.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/main.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/hex.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/terrain.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/color.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/icons.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/render/art/city.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/render/art/water.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/render/art/lod.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/format.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/app/urlstate.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/render/art/sprites.js">
+  <link rel="modulepreload" href="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/render/art/urban.js">
+</head>
+<body>
+  <header id="topbar">
+    <button type="button" id="btn-home" class="brand" title="Back to the default map view" aria-label="Singapore — back to default map view"><span class="brand-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" width="24" height="24" focusable="false"><path fill="#120d06" d="M32 1 58.85 16.5v31L32 63 5.15 47.5v-31z"/><path fill="#c9a45c" d="M32 4.5 55.82 18.25v27.5L32 59.5 8.18 45.75v-27.5z"/><path fill="#d8483f" d="M32 8 52.78 20v24L32 56 11.22 44V20z"/><circle cx="32" cy="32" r="7" fill="#f8f0d8"/></svg></span><span class="brand-text">Singapore</span></button>
+    <div id="yields" class="yields" aria-label="National yields"></div>
+    <div class="spacer"></div>
+    <div class="search" role="search">
+      <span class="search-ic" aria-hidden="true"></span>
+      <input id="search-input" type="search" placeholder="Search towns, places &amp; stations" autocomplete="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-options" aria-describedby="search-status" aria-label="Search towns, regions, subzones, constituencies, wonders and stations">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div id="turn" class="turn"></div>
+    <div class="tb-buttons">
+      <button id="btn-share" class="btn" aria-haspopup="dialog" aria-expanded="false" aria-label="Share this view" title="Share: copy a link or download an image"></button>
+      <button id="btn-help" class="btn btn-icon" aria-label="Keyboard and mouse help" title="Help (?)"></button>
+      <button id="btn-pedia" class="btn" aria-label="Open the Almanac" title="What every number means and where it comes from"></button>
+    </div>
+  </header>
+
+  <canvas id="map" role="img" aria-label="Hex map of Singapore"></canvas>
+  <canvas id="map-hover" aria-hidden="true"></canvas>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <aside id="city-panel" class="panel" hidden role="region" aria-label="Details"></aside>
+
+  <div id="lens-area">
+    <div id="lens-picker" class="panel lens-picker" hidden role="dialog" aria-modal="true" aria-label="Choose a lens"></div>
+    <div id="legend" class="panel legend" hidden role="group" aria-label="Lens legend"></div>
+    <div id="lens-dock" class="panel lens-dock" role="toolbar" aria-label="Map lenses">
+      <button id="btn-res" class="lens-btn res-toggle" aria-pressed="true" aria-label="Resources on tiles (R)" title="Show or hide resources on tiles (R)" hidden></button>
+      <div id="lens-quick" class="lens-quick"></div>
+      <button type="button" id="btn-hex-inspector" class="lens-btn" aria-expanded="false" aria-controls="hex-inspector" hidden>Inspect hex</button>
+      <button id="btn-lenses" class="lens-btn lens-more" aria-haspopup="dialog" aria-expanded="false" aria-controls="lens-picker"></button>
+    </div>
+  </div>
+
+  <section id="hex-inspector" class="panel hex-inspector" tabindex="-1" aria-labelledby="hex-inspector-title" aria-describedby="hex-inspector-help" hidden>
+    <header><h2 id="hex-inspector-title">Inspect hex</h2><button type="button" class="lens-btn" data-hex="close">Close</button></header>
+    <p id="hex-inspector-help">Use the arrow keys or direction buttons to move to a nearby hex.</p>
+    <div class="hex-inspector-controls">
+      <button type="button" class="lens-btn" data-hex="ArrowLeft" aria-label="Hex to the left">←</button>
+      <button type="button" class="lens-btn" data-hex="ArrowUp" aria-label="Hex above">↑</button>
+      <button type="button" class="lens-btn" data-hex="ArrowDown" aria-label="Hex below">↓</button>
+      <button type="button" class="lens-btn" data-hex="ArrowRight" aria-label="Hex to the right">→</button>
+      <button type="button" class="lens-btn" data-hex="confirm" hidden>Set home</button>
+    </div>
+    <div id="hex-inspector-reading" role="status" aria-atomic="true"></div>
+  </section>
+
+  <div id="search-results" class="panel search-results" hidden>
+    <div id="search-options" role="listbox" aria-label="Search results"></div>
+    <div id="search-status" class="sr-empty" role="status" hidden></div>
+    <button type="button" id="search-retry" class="btn" hidden>Retry unavailable places</button>
+  </div>
+  <div id="share-pop" class="panel share-pop" role="dialog" aria-modal="true" aria-label="Share" hidden></div>
+  <div id="yield-report" class="panel yield-report" role="dialog" aria-label="National report" tabindex="-1" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="pedia" class="modal" hidden>
+    <div class="modal-card panel" role="dialog" aria-modal="true" aria-label="Almanac">
+      <button class="close icon-btn" data-close aria-label="Close the Almanac">✕</button>
+      <nav id="pedia-nav" aria-label="Almanac pages"></nav>
+      <article id="pedia-body"></article>
+    </div>
+  </div>
+
+  <div id="help" class="modal" hidden>
+    <div class="help-card panel" role="dialog" aria-modal="true" aria-labelledby="help-title"></div>
+  </div>
+
+  <div id="loading">Surveying the island, hex by hex…</div>
+  <script type="module" src="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/app/preload.js"></script>
+  <script type="module" src="_release/28d940b03d89fdec81105bdd2f373ac0bdff438f/js/main.js"></script>
+</body>
+</html>
